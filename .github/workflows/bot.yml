@@ -30,6 +30,7 @@ jobs:
         run: |
           git config user.name "eishockey-bot"
           git config user.email "actions@users.noreply.github.com"
+          [ -f state/state.json ] || exit 0
           git add state/state.json
           git diff --cached --quiet || git commit -m "state update [skip ci]"
           git push || (git pull --rebase && git push)

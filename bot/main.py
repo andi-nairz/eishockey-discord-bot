@@ -27,7 +27,7 @@ STATE_FILE = os.path.join(ROOT, "state", "state.json")
 TZ = ZoneInfo("Europe/Berlin")
 API = "https://discord.com/api/v10"
 TOKEN = os.environ.get("DISCORD_TOKEN", "")
-DRY = os.environ.get("DRY_RUN") == "1"
+DRY = os.environ.get("DRY_RUN") == "1" or not TOKEN  # ohne Token nur Testlauf (nichts posten)
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                     "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
 NOW = datetime.now(timezone.utc)
@@ -600,8 +600,8 @@ def run_sofa(lk):
 
 # ---------------------------------------------------------------- main
 def main():
-    if not TOKEN and not DRY:
-        sys.exit("DISCORD_TOKEN fehlt")
+    if DRY:
+        log("TESTLAUF ohne Posten (DISCORD_TOKEN fehlt oder DRY_RUN=1)")
     steps = [("NHL", run_nhl)] + [(lk, (lambda k=lk: run_sofa(k))) for lk in ("DEL", "DEL2", "ICE", "NL", "SL")] + \
             [("Highlights", run_highlights), ("News", run_news)]
     only = os.environ.get("ONLY")
@@ -614,7 +614,8 @@ def main():
         except Exception as e:
             log("FEHLER in", name, repr(e))
     log(f"{posted} Nachrichten gepostet{' (erster Lauf)' if FIRST_RUN else ''}")
-    save_state()
+    if not DRY:
+        save_state()
 
 
 if __name__ == "__main__":
