@@ -157,7 +157,7 @@ GENERIC = {"tigers", "lions", "capitals", "panther", "pinguine", "eisbaeren", "d
 
 
 def find_teams(text, league=None):
-    n = " " + norm(text) + " "
+    n = " " + norm(text) + " " + norm(unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode()) + " "
     out = []
     for lk, t, keys in TEAMS:
         if league and lk != league:
@@ -251,7 +251,11 @@ def google_news(query, lang):
         url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}+when:2d&hl=en-US&gl=US&ceid=US:en"
     else:
         url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}+when:2d&hl=de&gl=DE&ceid=DE:de"
+    time.sleep(0.6)
     r = get(url)
+    if r is None:
+        time.sleep(5)
+        r = get(url)
     return parse_feed(r.text) if r else []
 
 
@@ -330,7 +334,7 @@ def post_transfer(it, lg):
 YT = {  # Liga -> Kanal-IDs oder @Handles
     "DEL": ["UCvXPupYUxWt5KeFgK1z0e3A", "@MAGENTASPORT"],
     "DEL2": ["@spradetv"],
-    "ICE": ["@icehockeyleague", "@ICEHockeyLeague"],
+    "ICE": [],
     "NHL": ["UCqFMzb-4AUf6WAIbl132QKA"],
     "NL": ["UC3gbVJf7c_mMEP473YeWTKA"],
     "SL": ["UC3gbVJf7c_mMEP473YeWTKA"],
@@ -538,71 +542,88 @@ def run_nhl():
     handle_games("NHL", games, st)
 
 
-# ---------------------------------------------------------------- Europa (SofaScore)
-SOFA = "https://api.sofascore.com/api/v1"
-SOFA_H = dict(UA, Accept="application/json", Origin="https://www.sofascore.com", Referer="https://www.sofascore.com/")
+# ---------------------------------------------------------------- Europa (LiveScore)
+LS = "https://prod-public-api.livescore.com/v1/api/app"
 
 
-def sofa(path):
-    r = get(SOFA + path, headers=SOFA_H)
-    try:
-        return r.json() if r else None
-    except Exception:
-        return None
+def ls_time(esd):
+    return datetime.strptime(str(esd), "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
 
 
-def run_sofa(lk):
+def run_livescore(lk):
     lg = CFG["leagues"][lk]
-    tid = lg.get("sofascore_id")
-    if not tid:
+    path = lg.get("livescore")
+    if not path:
         return
-    seasons = sofa(f"/unique-tournament/{tid}/seasons")
-    if not seasons or not seasons.get("seasons"):
-        log("SofaScore nicht erreichbar für", lk)
+    r = get(f"{LS}/stage/hockey/{path}/0?MD=1")
+    if not r:
+        log("LiveScore nicht erreichbar für", lk)
         return
-    sid = seasons["seasons"][0]["id"]
-    events = []
-    for part in ("last/0", "next/0"):
-        d = sofa(f"/unique-tournament/{tid}/season/{sid}/events/{part}") or {}
-        events += d.get("events", [])
+    stages = r.json().get("Stages", [])
+    events = [e for s in stages for e in s.get("Events", [])]
     games = []
     for ev in events:
-        stt = ev.get("status", {}).get("type")
-        status = "final" if stt == "finished" else "live" if stt == "inprogress" else "pre"
-        desc = (ev.get("status", {}).get("description") or "").lower()
-        extra = "n. V." if "overtime" in desc or "ot" == desc else "n. P." if "penalt" in desc or "shoot" in desc else None
-        games.append({"id": ev["id"], "league": lk, "start": datetime.fromtimestamp(ev["startTimestamp"], timezone.utc),
-                      "home": ev["homeTeam"]["name"], "away": ev["awayTeam"]["name"],
-                      "hs": ev.get("homeScore", {}).get("current"), "as": ev.get("awayScore", {}).get("current"),
-                      "status": status, "extra": extra,
-                      "url": f"https://www.sofascore.com/{ev.get('slug','')}/{ev.get('customId','')}"})
+        epr = ev.get("Epr", 0)
+        eps = (ev.get("Eps") or "").upper()
+        status = "final" if epr == 2 else "live" if epr == 1 else "pre"
+        if eps in ("POSTP", "CANC", "ABD"):
+            continue
+        extra = "n. V." if eps in ("OT", "AET") else "n. P." if eps in ("AP", "PEN", "SO", "AP.") else None
+        home = (ev.get("T1") or [{}])[0].get("Nm", "")
+        away = (ev.get("T2") or [{}])[0].get("Nm", "")
+        g = {"id": ev["Eid"], "league": lk, "start": ls_time(ev["Esd"]), "home": home, "away": away,
+             "hs": ev.get("Tr1"), "as": ev.get("Tr2"), "status": status, "extra": extra,
+             "url": f"https://www.livescore.com/en/hockey/{path}/"}
+        periods = [(ev.get(f"Tr1{p}"), ev.get(f"Tr2{p}")) for p in ("Pe1", "Pe2", "Pe3")]
+        if status == "final" and all(a is not None for a, b in periods):
+            g["details"] = [{"name": "Drittel", "value": " | ".join(f"{a}:{b}" for a, b in periods), "inline": True}]
+        games.append(g)
+    # Tabelle aus allen beendeten Spielen berechnen (3 Punkte Sieg, 2 Sieg n. V./P., 1 Niederlage n. V./P.)
+    tab = {}
+    for g in games:
+        if g["status"] != "final" or g["hs"] in (None, "") or g["as"] in (None, ""):
+            continue
+        try:
+            hs, as_ = int(g["hs"]), int(g["as"])
+        except ValueError:
+            continue
+        for name in (g["home"], g["away"]):
+            tab.setdefault(name, {"gp": 0, "pts": 0, "gf": 0, "ga": 0})
+        h, a = tab[g["home"]], tab[g["away"]]
+        h["gp"] += 1; a["gp"] += 1
+        h["gf"] += hs; h["ga"] += as_; a["gf"] += as_; a["ga"] += hs
+        ot = bool(g["extra"])
+        win, lose = (h, a) if hs > as_ else (a, h)
+        win["pts"] += 2 if ot else 3
+        lose["pts"] += 1 if ot else 0
     st = None
-    d = sofa(f"/unique-tournament/{tid}/season/{sid}/standings/total")
-    if d and d.get("standings"):
+    if tab:
+        order = sorted(tab.items(), key=lambda kv: (-kv[1]["pts"], -(kv[1]["gf"] - kv[1]["ga"]), -kv[1]["gf"]))
         rows = []
-        for row in d["standings"][0].get("rows", []):
-            rows.append({"pos": row["position"], "team": row["team"]["name"], "gp": row.get("matches", 0),
-                         "pts": row.get("points", 0), "gd": f"{row.get('scoresFor',0)}:{row.get('scoresAgainst',0)}"})
-        st = table_embed(lk, rows)
-        # Topscorer
-        ts = sofa(f"/unique-tournament/{tid}/season/{sid}/top-players/regularSeason") or {}
-        tops = (ts.get("topPlayers") or {})
-        lines = []
-        for cat, label in (("points", "Punkte"), ("goals", "Tore"), ("assists", "Assists")):
-            arr = tops.get(cat) or []
-            if arr:
-                lines.append({"name": f"🏅 Top {label}", "inline": True, "value": "\n".join(
-                    f"{i+1}. {p['player']['name']} ({p.get('statistics',{}).get(cat, '')})" for i, p in enumerate(arr[:5]))})
-        if lines:
-            st["fields"] = lines
-    handle_games(lk, games, st)
+        for i, (name, v) in enumerate(order):
+            t = team_obj(lk, name)
+            rows.append({"pos": i + 1, "team": t["name"] if t else name, "gp": v["gp"], "pts": v["pts"],
+                         "gd": f"{v['gf']}:{v['ga']}"})
+        st = table_embed(lk, rows, f"📊 Tabelle {lg['name']} (Hauptrunde, berechnet)")
+        # Form der letzten 5 Spiele + nächstes Spiel je Team in die Team-Kanäle? -> Formtabelle als Feld
+        last = sorted([g for g in games if g["status"] == "final"], key=lambda g: g["start"])[-8:]
+        nxt = sorted([g for g in games if g["status"] == "pre" and g["start"] > NOW], key=lambda g: g["start"])[:8]
+        if last:
+            st["fields"] = [{"name": "🏁 Letzte Ergebnisse", "inline": False, "value": "\n".join(
+                f"{fmt_team(lk, g['home'])} {g['hs']}:{g['as']} {fmt_team(lk, g['away'])}" for g in reversed(last))[:1024]}]
+        if nxt:
+            st.setdefault("fields", []).append({"name": "📅 Nächste Spiele", "inline": False, "value": "\n".join(
+                g["start"].astimezone(TZ).strftime("%d.%m. %H:%M") + f" {fmt_team(lk, g['home'])} – {fmt_team(lk, g['away'])}"
+                for g in nxt)[:1024]})
+    recent = [g for g in games if abs((g["start"] - NOW).days) <= 8]
+    handle_games(lk, recent, st)
 
 
 # ---------------------------------------------------------------- main
 def main():
     if DRY:
         log("TESTLAUF ohne Posten (DISCORD_TOKEN fehlt oder DRY_RUN=1)")
-    steps = [("NHL", run_nhl)] + [(lk, (lambda k=lk: run_sofa(k))) for lk in ("DEL", "DEL2", "ICE", "NL", "SL")] + \
+    steps = [("NHL", run_nhl)] + [(lk, (lambda k=lk: run_livescore(k))) for lk in ("DEL", "DEL2", "ICE", "NL", "SL")] + \
             [("Highlights", run_highlights), ("News", run_news)]
     only = os.environ.get("ONLY")
     for name, fn in steps:

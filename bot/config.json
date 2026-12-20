@@ -39,7 +39,6 @@
     "talk": "1584240627925651486",
     "stream": "1584240630698086580"
    },
-   "sofascore_id": 225,
    "news_lang": "de",
    "youtube": [],
    "feeds": [],
@@ -51,7 +50,13 @@
      "color": "#E30613",
      "role": "1584240290263339039",
      "channel": "1584240638361206966",
-     "aliases": []
+     "aliases": [
+      "Red Bull Muenchen",
+      "Red Bull Munich",
+      "EHC Muenchen",
+      "Muenchen",
+      "Munich"
+     ]
     },
     {
      "name": "Eisbären Berlin",
@@ -60,7 +65,10 @@
      "color": "#003D7C",
      "role": "1584240292465221762",
      "channel": "1584240639946661945",
-     "aliases": []
+     "aliases": [
+      "Eisbaren Berlin",
+      "Berlin"
+     ]
     },
     {
      "name": "Nürnberg Ice Tigers",
@@ -69,7 +77,12 @@
      "color": "#C8102E",
      "role": "1584240295141318748",
      "channel": "1584240642379358298",
-     "aliases": []
+     "aliases": [
+      "Nurnberg Ice Tigers",
+      "Nuernberg",
+      "Nurnberg",
+      "Nuremberg"
+     ]
     },
     {
      "name": "Adler Mannheim",
@@ -78,7 +91,9 @@
      "color": "#00205B",
      "role": "1584240297930530868",
      "channel": "1584240644753461308",
-     "aliases": []
+     "aliases": [
+      "Mannheim"
+     ]
     },
     {
      "name": "Straubing Tigers",
@@ -87,7 +102,9 @@
      "color": "#1A1A1A",
      "role": "1584240301424254997",
      "channel": "1584240646837768303",
-     "aliases": []
+     "aliases": [
+      "Straubing"
+     ]
     },
     {
      "name": "Augsburger Panther",
@@ -96,7 +113,10 @@
      "color": "#B5121B",
      "role": "1584240303379054602",
      "channel": "1584240649018806394",
-     "aliases": []
+     "aliases": [
+      "Augsburg",
+      "Augsburger"
+     ]
     },
     {
      "name": "Fischtown Pinguins",
@@ -105,7 +125,11 @@
      "color": "#0072CE",
      "role": "1584240305564286986",
      "channel": "1584240650918961302",
-     "aliases": []
+     "aliases": [
+      "Pinguins Bremerhaven",
+      "Bremerhaven",
+      "Fischtown"
+     ]
     },
     {
      "name": "Kölner Haie",
@@ -114,7 +138,12 @@
      "color": "#E2001A",
      "role": "1584240307598393514",
      "channel": "1584240653158588596",
-     "aliases": []
+     "aliases": [
+      "Kolner Haie",
+      "Koeln",
+      "Koln",
+      "Cologne"
+     ]
     },
     {
      "name": "ERC Ingolstadt",
@@ -123,7 +152,9 @@
      "color": "#005CA9",
      "role": "1584240312715448391",
      "channel": "1584240655503466626",
-     "aliases": []
+     "aliases": [
+      "Ingolstadt"
+     ]
     },
     {
      "name": "Schwenninger Wild Wings",
@@ -132,7 +163,10 @@
      "color": "#004B93",
      "role": "1584240315106336950",
      "channel": "1584240661547188244",
-     "aliases": []
+     "aliases": [
+      "Schwenningen",
+      "Schwenninger"
+     ]
     },
     {
      "name": "Iserlohn Roosters",
@@ -141,7 +175,9 @@
      "color": "#00A0E1",
      "role": "1584240317295493190",
      "channel": "1584240663753654402",
-     "aliases": []
+     "aliases": [
+      "Iserlohn"
+     ]
     },
     {
      "name": "Krefeld Pinguine",
@@ -150,7 +186,9 @@
      "color": "#FFD100",
      "role": "1584240319925583934",
      "channel": "1584240666077298818",
-     "aliases": []
+     "aliases": [
+      "Krefeld"
+     ]
     },
     {
      "name": "Grizzlys Wolfsburg",
@@ -159,7 +197,10 @@
      "color": "#007A3D",
      "role": "1584240322781773834",
      "channel": "1584240668715384924",
-     "aliases": []
+     "aliases": [
+      "Grizzly Wolfsburg",
+      "Wolfsburg"
+     ]
     },
     {
      "name": "Löwen Frankfurt",
@@ -168,9 +209,13 @@
      "color": "#C8102E",
      "role": "1584240325403091065",
      "channel": "1584240671957717002",
-     "aliases": []
+     "aliases": [
+      "Lowen Frankfurt",
+      "Frankfurt"
+     ]
     }
-   ]
+   ],
+   "livescore": "germany/del"
   },
   "DEL2": {
    "name": "DEL2",
@@ -185,7 +230,6 @@
     "talk": "1584240686847230102",
     "stream": "1584240689586376746"
    },
-   "sofascore_id": null,
    "news_lang": "de",
    "youtube": [],
    "feeds": [],
@@ -197,7 +241,12 @@
      "color": "#E30613",
      "role": "1584240330121945330",
      "channel": "1584240697802760367",
-     "aliases": []
+     "aliases": [
+      "Dusseldorfer EG",
+      "Duesseldorf",
+      "Dusseldorf",
+      "DEG"
+     ]
     },
     {
      "name": "Eisbären Regensburg",
@@ -206,7 +255,9 @@
      "color": "#C8102E",
      "role": "1584240333313806378",
      "channel": "1584240700197699615",
-     "aliases": []
+     "aliases": [
+      "Regensburg"
+     ]
     },
     {
      "name": "Dresdner Eislöwen",
@@ -215,7 +266,10 @@
      "color": "#002E6D",
      "role": "1584240335456837703",
      "channel": "1584240704153067611",
-     "aliases": []
+     "aliases": [
+      "Dresden",
+      "Dresdner"
+     ]
     },
     {
      "name": "Starbulls Rosenheim",
@@ -224,7 +278,9 @@
      "color": "#00519E",
      "role": "1584240337571024921",
      "channel": "1584240706543685693",
-     "aliases": []
+     "aliases": [
+      "Rosenheim"
+     ]
     },
     {
      "name": "EV Landshut",
@@ -233,7 +289,9 @@
      "color": "#C8102E",
      "role": "1584240343040401428",
      "channel": "1584240708959739995",
-     "aliases": []
+     "aliases": [
+      "Landshut"
+     ]
     },
     {
      "name": "Eispiraten Crimmitschau",
@@ -242,7 +300,9 @@
      "color": "#B30D21",
      "role": "1584240345879674923",
      "channel": "1584240711413407794",
-     "aliases": []
+     "aliases": [
+      "Crimmitschau"
+     ]
     },
     {
      "name": "Ravensburg Towerstars",
@@ -251,7 +311,9 @@
      "color": "#1E4A8C",
      "role": "1584240348803375278",
      "channel": "1584240713233866986",
-     "aliases": []
+     "aliases": [
+      "Ravensburg"
+     ]
     },
     {
      "name": "Kassel Huskies",
@@ -260,7 +322,9 @@
      "color": "#E30613",
      "role": "1584240351135146165",
      "channel": "1584240716169748500",
-     "aliases": []
+     "aliases": [
+      "Kassel"
+     ]
     },
     {
      "name": "Bietigheim Steelers",
@@ -269,7 +333,9 @@
      "color": "#FFCC00",
      "role": "1584240353429422153",
      "channel": "1584240718401241198",
-     "aliases": []
+     "aliases": [
+      "Bietigheim"
+     ]
     },
     {
      "name": "Lausitzer Füchse",
@@ -278,7 +344,11 @@
      "color": "#E3740F",
      "role": "1584240356088746136",
      "channel": "1584240720468906218",
-     "aliases": []
+     "aliases": [
+      "Lausitzer Fuchse",
+      "Weisswasser",
+      "Lausitz"
+     ]
     },
     {
      "name": "EHC Freiburg",
@@ -287,7 +357,11 @@
      "color": "#E30613",
      "role": "1584240361356656693",
      "channel": "1584240723023364294",
-     "aliases": []
+     "aliases": [
+      "Freiburg",
+      "Wolfe Freiburg",
+      "Woelfe Freiburg"
+     ]
     },
     {
      "name": "Memmingen Indians",
@@ -296,7 +370,9 @@
      "color": "#E3740F",
      "role": "1584240368109494395",
      "channel": "1584240725283971362",
-     "aliases": []
+     "aliases": [
+      "Memmingen"
+     ]
     },
     {
      "name": "Blue Devils Weiden",
@@ -305,7 +381,9 @@
      "color": "#0057B8",
      "role": "1584240371284713512",
      "channel": "1584240727817330853",
-     "aliases": []
+     "aliases": [
+      "Weiden"
+     ]
     },
     {
      "name": "EC Bad Nauheim",
@@ -314,9 +392,13 @@
      "color": "#C8102E",
      "role": "1584240373352370211",
      "channel": "1584240731143405651",
-     "aliases": []
+     "aliases": [
+      "Bad Nauheim",
+      "Nauheim"
+     ]
     }
-   ]
+   ],
+   "livescore": "germany/del2"
   },
   "ICE": {
    "name": "ICE",
@@ -331,7 +413,6 @@
     "talk": "1584240745609433119",
     "stream": "1584240747706843176"
    },
-   "sofascore_id": 256,
    "news_lang": "de",
    "youtube": [],
    "feeds": [
@@ -345,7 +426,10 @@
      "color": "#D6001C",
      "role": "1584240377647337563",
      "channel": "1584240755109666949",
-     "aliases": []
+     "aliases": [
+      "Red Bull Salzburg",
+      "Salzburg"
+     ]
     },
     {
      "name": "EC KAC",
@@ -354,7 +438,10 @@
      "color": "#C8102E",
      "role": "1584240379761270935",
      "channel": "1584240758633013259",
-     "aliases": []
+     "aliases": [
+      "Klagenfurt",
+      "KAC"
+     ]
     },
     {
      "name": "EC VSV",
@@ -363,7 +450,11 @@
      "color": "#003F87",
      "role": "1584240382156210338",
      "channel": "1584240760612462784",
-     "aliases": []
+     "aliases": [
+      "Villach",
+      "Villacher SV",
+      "VSV"
+     ]
     },
     {
      "name": "Graz99ers",
@@ -372,7 +463,10 @@
      "color": "#002F6C",
      "role": "1584240383855173633",
      "channel": "1584240764635058258",
-     "aliases": []
+     "aliases": [
+      "Graz",
+      "Graz 99ers"
+     ]
     },
     {
      "name": "Black Wings Linz",
@@ -381,7 +475,9 @@
      "color": "#1A1A1A",
      "role": "1584240386652774400",
      "channel": "1584240767076147401",
-     "aliases": []
+     "aliases": [
+      "Linz"
+     ]
     },
     {
      "name": "Vienna Capitals",
@@ -390,7 +486,10 @@
      "color": "#C8102E",
      "role": "1584240387940163719",
      "channel": "1584240769332678856",
-     "aliases": []
+     "aliases": [
+      "Vienna",
+      "Wien"
+     ]
     },
     {
      "name": "HC TWK Innsbruck",
@@ -399,7 +498,9 @@
      "color": "#007A3D",
      "role": "1584240390306009218",
      "channel": "1584240771949658292",
-     "aliases": []
+     "aliases": [
+      "Innsbruck"
+     ]
     },
     {
      "name": "Pioneers Vorarlberg",
@@ -408,7 +509,10 @@
      "color": "#E3740F",
      "role": "1584240392595972226",
      "channel": "1584240774021914705",
-     "aliases": []
+     "aliases": [
+      "Vorarlberg",
+      "Feldkirch"
+     ]
     },
     {
      "name": "HCB Südtirol",
@@ -417,7 +521,11 @@
      "color": "#C8102E",
      "role": "1584240394999173142",
      "channel": "1584240776802607268",
-     "aliases": []
+     "aliases": [
+      "Bolzano",
+      "Bozen",
+      "HCB Sudtirol"
+     ]
     },
     {
      "name": "HC Pustertal",
@@ -426,7 +534,11 @@
      "color": "#E30613",
      "role": "1584240397360566322",
      "channel": "1584240779633754366",
-     "aliases": []
+     "aliases": [
+      "Pustertal",
+      "Val Pusteria",
+      "Valpusteria"
+     ]
     },
     {
      "name": "Fehérvár AV19",
@@ -435,7 +547,11 @@
      "color": "#003F87",
      "role": "1584240399562575912",
      "channel": "1584240782481555496",
-     "aliases": []
+     "aliases": [
+      "Fehervar",
+      "Szekesfehervar",
+      "Hydro Fehervar"
+     ]
     },
     {
      "name": "FTC Ferencváros",
@@ -444,7 +560,9 @@
      "color": "#00843D",
      "role": "1584240400846164061",
      "channel": "1584240784851599471",
-     "aliases": []
+     "aliases": [
+      "Ferencvaros"
+     ]
     },
     {
      "name": "HK Olimpija Ljubljana",
@@ -453,7 +571,10 @@
      "color": "#00843D",
      "role": "1584240403404689519",
      "channel": "1584240787426643968",
-     "aliases": []
+     "aliases": [
+      "Olimpija",
+      "Ljubljana"
+     ]
     },
     {
      "name": "HC Milano",
@@ -462,9 +583,14 @@
      "color": "#C8102E",
      "role": "1584240405984313445",
      "channel": "1584240790698205347",
-     "aliases": []
+     "aliases": [
+      "Milano",
+      "Milan",
+      "Diavoli"
+     ]
     }
-   ]
+   ],
+   "livescore": "austria/ice-hockey-league"
   },
   "NHL": {
    "name": "NHL",
@@ -479,7 +605,6 @@
     "talk": "1584240805898489896",
     "stream": "1584240808859799745"
    },
-   "sofascore_id": null,
    "news_lang": "en",
    "youtube": [],
    "feeds": [],
@@ -772,7 +897,8 @@
      "channel": "1584240906977018048",
      "aliases": []
     }
-   ]
+   ],
+   "livescore": null
   },
   "NL": {
    "name": "National League",
@@ -787,7 +913,6 @@
     "talk": "1584240925679419435",
     "stream": "1584240929152172204"
    },
-   "sofascore_id": 128,
    "news_lang": "de",
    "youtube": [],
    "feeds": [],
@@ -799,7 +924,11 @@
      "color": "#00468B",
      "role": "1584240494215700666",
      "channel": "1584240935766593557",
-     "aliases": []
+     "aliases": [
+      "ZSC",
+      "Zurich",
+      "Zuerich"
+     ]
     },
     {
      "name": "SC Bern",
@@ -808,7 +937,10 @@
      "color": "#E30613",
      "role": "1584240497273348237",
      "channel": "1584240939889729568",
-     "aliases": []
+     "aliases": [
+      "Bern",
+      "SCB"
+     ]
     },
     {
      "name": "EV Zug",
@@ -817,7 +949,9 @@
      "color": "#0067B1",
      "role": "1584240499600920628",
      "channel": "1584240945694638101",
-     "aliases": []
+     "aliases": [
+      "Zug"
+     ]
     },
     {
      "name": "HC Ambrì-Piotta",
@@ -826,7 +960,10 @@
      "color": "#00428E",
      "role": "1584240502343999620",
      "channel": "1584240948651761684",
-     "aliases": []
+     "aliases": [
+      "Ambri",
+      "Ambri Piotta"
+     ]
     },
     {
      "name": "SCL Tigers",
@@ -835,7 +972,10 @@
      "color": "#FFCC00",
      "role": "1584240504466575494",
      "channel": "1584240952258732153",
-     "aliases": []
+     "aliases": [
+      "Langnau",
+      "SCL"
+     ]
     },
     {
      "name": "Genève-Servette HC",
@@ -844,7 +984,12 @@
      "color": "#8B1B2B",
      "role": "1584240506223722506",
      "channel": "1584240955412975736",
-     "aliases": []
+     "aliases": [
+      "Geneve",
+      "Servette",
+      "Geneve Servette",
+      "Geneva"
+     ]
     },
     {
      "name": "Lausanne HC",
@@ -853,7 +998,9 @@
      "color": "#C8102E",
      "role": "1584240509315190915",
      "channel": "1584240958453850244",
-     "aliases": []
+     "aliases": [
+      "Lausanne"
+     ]
     },
     {
      "name": "HC Lugano",
@@ -862,7 +1009,9 @@
      "color": "#1A1A1A",
      "role": "1584240511248498861",
      "channel": "1584240960567771228",
-     "aliases": []
+     "aliases": [
+      "Lugano"
+     ]
     },
     {
      "name": "HC Ajoie",
@@ -871,7 +1020,9 @@
      "color": "#FFCC00",
      "role": "1584240513702174814",
      "channel": "1584240962832568432",
-     "aliases": []
+     "aliases": [
+      "Ajoie"
+     ]
     },
     {
      "name": "HC Fribourg-Gottéron",
@@ -880,7 +1031,11 @@
      "color": "#1A1A1A",
      "role": "1584240515979812884",
      "channel": "1584240964669804779",
-     "aliases": []
+     "aliases": [
+      "Fribourg",
+      "Gotteron",
+      "Fribourg Gotteron"
+     ]
     },
     {
      "name": "SC Rapperswil-Jona Lakers",
@@ -889,7 +1044,11 @@
      "color": "#0067B1",
      "role": "1584240518240534548",
      "channel": "1584240967333183579",
-     "aliases": []
+     "aliases": [
+      "Rapperswil",
+      "Rapperswil Jona",
+      "Lakers"
+     ]
     },
     {
      "name": "EHC Kloten",
@@ -898,7 +1057,9 @@
      "color": "#E30613",
      "role": "1584240521117962280",
      "channel": "1584240970000764979",
-     "aliases": []
+     "aliases": [
+      "Kloten"
+     ]
     },
     {
      "name": "HC Davos",
@@ -907,7 +1068,9 @@
      "color": "#003F87",
      "role": "1584240523286159480",
      "channel": "1584240972848439449",
-     "aliases": []
+     "aliases": [
+      "Davos"
+     ]
     },
     {
      "name": "EHC Biel-Bienne",
@@ -916,9 +1079,14 @@
      "color": "#E30613",
      "role": "1584240525542690846",
      "channel": "1584240976770371776",
-     "aliases": []
+     "aliases": [
+      "Biel",
+      "Bienne",
+      "Biel Bienne"
+     ]
     }
-   ]
+   ],
+   "livescore": "switzerland/national-league"
   },
   "SL": {
    "name": "Swiss League",
@@ -933,7 +1101,6 @@
     "talk": "1584240993451118684",
     "stream": "1584240995531362304"
    },
-   "sofascore_id": null,
    "news_lang": "de",
    "youtube": [],
    "feeds": [],
@@ -945,7 +1112,9 @@
      "color": "#E30613",
      "role": "1584240529703571599",
      "channel": "1584241004125618377",
-     "aliases": []
+     "aliases": [
+      "Basel"
+     ]
     },
     {
      "name": "EHC Arosa",
@@ -954,7 +1123,9 @@
      "color": "#00428E",
      "role": "1584240533440565289",
      "channel": "1584241006549798912",
-     "aliases": []
+     "aliases": [
+      "Arosa"
+     ]
     },
     {
      "name": "GCK Lions",
@@ -963,7 +1134,9 @@
      "color": "#00468B",
      "role": "1584240536062140579",
      "channel": "1584241008546156686",
-     "aliases": []
+     "aliases": [
+      "GCK"
+     ]
     },
     {
      "name": "EHC Chur",
@@ -972,7 +1145,9 @@
      "color": "#1A1A1A",
      "role": "1584240537832136815",
      "channel": "1584241011096424448",
-     "aliases": []
+     "aliases": [
+      "Chur"
+     ]
     },
     {
      "name": "HC La Chaux-de-Fonds",
@@ -981,7 +1156,11 @@
      "color": "#FFCC00",
      "role": "1584240540453437491",
      "channel": "1584241013210222686",
-     "aliases": []
+     "aliases": [
+      "La Chaux de Fonds",
+      "Chaux de Fonds",
+      "HCC"
+     ]
     },
     {
      "name": "HC Sierre",
@@ -990,7 +1169,9 @@
      "color": "#E30613",
      "role": "1584240541946609796",
      "channel": "1584241016368529438",
-     "aliases": []
+     "aliases": [
+      "Sierre"
+     ]
     },
     {
      "name": "EHC Visp",
@@ -999,7 +1180,9 @@
      "color": "#E30613",
      "role": "1584240545180557515",
      "channel": "1584241019807867011",
-     "aliases": []
+     "aliases": [
+      "Visp"
+     ]
     },
     {
      "name": "EHC Olten",
@@ -1008,7 +1191,9 @@
      "color": "#FFCC00",
      "role": "1584240547571175595",
      "channel": "1584241022588944424",
-     "aliases": []
+     "aliases": [
+      "Olten"
+     ]
     },
     {
      "name": "Bellinzona Snakes",
@@ -1017,7 +1202,9 @@
      "color": "#00843D",
      "role": "1584240550503260400",
      "channel": "1584241028616163369",
-     "aliases": []
+     "aliases": [
+      "Bellinzona"
+     ]
     },
     {
      "name": "HC Thurgau",
@@ -1026,9 +1213,13 @@
      "color": "#00843D",
      "role": "1584240552746946720",
      "channel": "1584241035666522202",
-     "aliases": []
+     "aliases": [
+      "Thurgau",
+      "Weinfelden"
+     ]
     }
-   ]
+   ],
+   "livescore": "switzerland/swiss-league"
   }
  }
 }
