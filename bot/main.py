@@ -1,0 +1,621 @@
+"""Eishockey Community Discord-Automatik.
+
+Läuft alle 30 Minuten (GitHub Actions, siehe .github/workflows/bot.yml) oder
+überall sonst mit:  DISCORD_TOKEN=... python bot/main.py
+
+Holt News (RSS), Highlights (YouTube-RSS), Spielpläne, Ergebnisse und Tabellen
+und postet sie in die passenden Liga- und Team-Kanäle. Was schon gepostet wurde,
+merkt sich der Bot in state/state.json.
+"""
+import html
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+import urllib.parse
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+import requests
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CFG = json.load(open(os.path.join(ROOT, "bot", "config.json"), encoding="utf-8"))
+STATE_FILE = os.path.join(ROOT, "state", "state.json")
+TZ = ZoneInfo("Europe/Berlin")
+API = "https://discord.com/api/v10"
+TOKEN = os.environ.get("DISCORD_TOKEN", "")
+DRY = os.environ.get("DRY_RUN") == "1"
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                    "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+NOW = datetime.now(timezone.utc)
+MAX_POSTS_PER_RUN = 120         # Schutz vor Spam
+FIRST_RUN_ITEMS = 1             # beim allerersten Lauf nur der neueste Eintrag je Quelle
+posted = 0
+log_lines = []
+
+
+def log(*a):
+    s = " ".join(str(x) for x in a)
+    log_lines.append(s)
+    print(s, flush=True)
+
+
+# ---------------------------------------------------------------- state
+def load_state():
+    try:
+        return json.load(open(STATE_FILE, encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+S = load_state()
+S.setdefault("seen", {})          # key -> timestamp
+S.setdefault("games", {})         # game key -> status already posted
+S.setdefault("msgs", {})          # key -> discord message id (for edits)
+S.setdefault("daily", {})         # key -> date string
+S.setdefault("yt", {})            # handle -> channel id
+FIRST_RUN = not S.get("initialized")
+
+
+def save_state():
+    cutoff = (NOW - timedelta(days=21)).timestamp()
+    S["seen"] = {k: v for k, v in S["seen"].items() if v > cutoff}
+    S["games"] = {k: v for k, v in S["games"].items() if v.get("t", 0) > cutoff}
+    S["initialized"] = True
+    os.makedirs(os.path.dirname(STATE_FILE), exist_ok=True)
+    with open(STATE_FILE, "w", encoding="utf-8") as f:
+        json.dump(S, f, ensure_ascii=False, indent=0, sort_keys=True)
+
+
+def seen(key):
+    return key in S["seen"]
+
+
+def mark(key):
+    S["seen"][key] = NOW.timestamp()
+
+
+# ---------------------------------------------------------------- discord
+def dapi(method, path, body=None):
+    if DRY:
+        log("DRY", method, path, json.dumps(body, ensure_ascii=False)[:200] if body else "")
+        return {"id": "dry"}
+    for _ in range(6):
+        r = requests.request(method, API + path, json=body, timeout=30,
+                             headers={"Authorization": "Bot " + TOKEN,
+                                      "User-Agent": "DiscordBot (https://github.com, 1.0) EishockeyCommunity"})
+        if r.status_code == 429:
+            time.sleep(float(r.json().get("retry_after", 1)) + 0.3)
+            continue
+        if r.status_code >= 400:
+            log("Discord-Fehler", r.status_code, path, r.text[:300])
+            return None
+        return r.json() if r.text else {}
+    return None
+
+
+def full():
+    return posted >= MAX_POSTS_PER_RUN
+
+
+def send(channel, content=None, embed=None):
+    global posted
+    if full():
+        return None
+    body = {"allowed_mentions": {"parse": ["roles"]}}
+    if content:
+        body["content"] = content[:2000]
+    if embed:
+        body["embeds"] = [embed]
+    m = dapi("POST", f"/channels/{channel}/messages", body)
+    if m:
+        posted += 1
+        if m.get("id") and m["id"] != "dry":
+            # Ankündigungskanäle: Nachricht veröffentlichen, damit andere Server folgen können
+            pass
+    return m
+
+
+def upsert(key, channel, embed):
+    """Eine feste Nachricht pro Kanal pflegen (z. B. Tabelle) statt immer neu zu posten."""
+    mid = S["msgs"].get(key)
+    if mid:
+        r = dapi("PATCH", f"/channels/{channel}/messages/{mid}", {"embeds": [embed]})
+        if r:
+            return
+    m = send(channel, embed=embed)
+    if m and m.get("id"):
+        S["msgs"][key] = m["id"]
+        dapi("PUT", f"/channels/{channel}/pins/{m['id']}")
+
+
+# ---------------------------------------------------------------- helpers
+def norm(s):
+    s = (s or "").lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+STOP = {"ec", "ehc", "hc", "sc", "ev", "erc", "eg", "hk", "fc", "ftc", "the", "av19", "twk", "hcb", "de"}
+TEAMS = []  # (league, team)
+for lk, lg in CFG["leagues"].items():
+    for t in lg["teams"]:
+        words = [w for w in norm(t["name"]).split() if w not in STOP and len(w) > 2]
+        keys = {norm(t["name"])} | {norm(a) for a in t.get("aliases", [])}
+        # eindeutige Kurzformen, z. B. "Mannheim", "Haie", "Kraken"
+        keys |= {w for w in words if len(w) >= 4}
+        TEAMS.append((lk, t, keys))
+# Wörter, die in mehreren Teamnamen vorkommen, sind nicht eindeutig
+from collections import Counter
+_cnt = Counter(k for _, _, ks in TEAMS for k in ks)
+TEAMS = [(lk, t, {k for k in ks if _cnt[k] == 1 or k == norm(t["name"])}) for lk, t, ks in TEAMS]
+GENERIC = {"tigers", "lions", "capitals", "panther", "pinguine", "eisbaeren", "devils", "red bull", "stars",
+           "wings", "kings", "wild", "blues", "jets", "flames", "sharks", "haie", "loewen", "indians"}
+
+
+def find_teams(text, league=None):
+    n = " " + norm(text) + " "
+    out = []
+    for lk, t, keys in TEAMS:
+        if league and lk != league:
+            continue
+        for k in keys:
+            if k in GENERIC and k != norm(t["name"]):
+                continue
+            if f" {k} " in n:
+                out.append((lk, t))
+                break
+    return out
+
+
+def get(url, **kw):
+    try:
+        r = requests.get(url, headers=kw.pop("headers", UA), timeout=25, **kw)
+        if r.status_code != 200:
+            log("HTTP", r.status_code, url[:120])
+            return None
+        return r
+    except Exception as e:
+        log("Fehler", url[:120], e)
+        return None
+
+
+def parse_feed(xml_text):
+    items = []
+    try:
+        root = ET.fromstring(xml_text)
+    except Exception:
+        return items
+    ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
+          "media": "http://search.yahoo.com/mrss/"}
+    for it in root.iter("item"):
+        items.append({"title": html.unescape(it.findtext("title") or "").strip(),
+                      "link": (it.findtext("link") or "").strip(),
+                      "id": (it.findtext("guid") or it.findtext("link") or "").strip(),
+                      "date": it.findtext("pubDate") or "",
+                      "source": (it.find("source").text if it.find("source") is not None else ""),
+                      "desc": re.sub("<[^>]+>", "", html.unescape(it.findtext("description") or ""))[:300]})
+    for e in root.findall("a:entry", ns):
+        link = e.find("a:link", ns)
+        items.append({"title": html.unescape(e.findtext("a:title", "", ns)).strip(),
+                      "link": link.get("href") if link is not None else "",
+                      "id": e.findtext("yt:videoId", "", ns) or e.findtext("a:id", "", ns),
+                      "date": e.findtext("a:published", "", ns),
+                      "source": "", "desc": "",
+                      "thumb": (e.find("media:group/media:thumbnail", ns).get("url")
+                                if e.find("media:group/media:thumbnail", ns) is not None else None)})
+    return items
+
+
+def fresh(items, n_default=8):
+    return items[:FIRST_RUN_ITEMS] if FIRST_RUN else items[:n_default]
+
+
+# ---------------------------------------------------------------- transfers
+TRANSFER_WORDS = ["transfer", "verpflichtet", "verpflichtung", "wechselt", "wechsel", "unterschreibt",
+                  "verlaengert", "vertrag", "neuzugang", "abgang", "holt ", "trennt sich", "signs", "signed",
+                  "trade", "traded", "acquire", "acquired", "waivers", "extension", "contract", "geruecht"]
+NAME_RE = re.compile(r"\b([A-ZÄÖÜ][a-zäöüéèáíóúçšžćčñ'\-]+(?:\s+(?:van|von|de|der|af)\s+)?\s+[A-ZÄÖÜ][a-zäöüéèáíóúçšžćčñ'\-]{2,})\b")
+NOT_NAMES = set(norm(t["name"]) for _, t, _ in TEAMS) | {"red bull", "ice hockey", "hockey league", "national league",
+                                                       "swiss league", "penny del", "stanley cup"}
+
+
+def is_transfer(title):
+    n = " " + norm(title) + " "
+    return any((" " + norm(w).strip() + " ") in n or norm(w) in n for w in TRANSFER_WORDS)
+
+
+def ep_links(title):
+    links = []
+    for m in NAME_RE.finditer(title):
+        name = m.group(1)
+        if norm(name) in NOT_NAMES or any(norm(name) in k for _, _, ks in TEAMS for k in ks):
+            continue
+        if any(norm(w) in {"der", "die", "das", "und", "mit", "nach", "the", "for", "new", "stuermer", "verteidiger",
+                            "torhueter", "goalie", "angreifer", "center", "trainer", "coach", "kapitaen",
+                            "forward", "defenseman", "goaltender", "neuer", "neuzugang"} for w in name.split()):
+            continue
+        q = urllib.parse.quote(name)
+        links.append(f"[{name} auf Eliteprospects](https://www.eliteprospects.com/search/player?q={q})")
+        if len(links) >= 3:
+            break
+    return links
+
+
+# ---------------------------------------------------------------- news
+def google_news(query, lang):
+    if lang == "en":
+        url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}+when:2d&hl=en-US&gl=US&ceid=US:en"
+    else:
+        url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}+when:2d&hl=de&gl=DE&ceid=DE:de"
+    r = get(url)
+    return parse_feed(r.text) if r else []
+
+
+def news_embed(item, color, league, team=None):
+    title = item["title"]
+    src = item.get("source") or ""
+    if src and title.endswith(" - " + src):
+        title = title[: -len(src) - 3]
+    e = {"title": title[:250], "url": item["link"], "color": color,
+         "footer": {"text": f"{league['flag']} {league['name']}" + (f" · {team['name']}" if team else "") +
+                    (f" · Quelle: {src}" if src else "")}}
+    if item.get("desc") and not item["link"].startswith("https://news.google.com"):
+        e["description"] = item["desc"][:280]
+    return e
+
+
+def run_news():
+    for lk, lg in CFG["leagues"].items():
+        lcolor = 0x1D6FB8
+        # 1) Liga-Feeds (z. B. hockey-news.info für die ICE) + Google News zur Liga
+        items = []
+        for f in lg.get("feeds", []):
+            r = get(f)
+            if r:
+                items += [dict(i, source=i.get("source") or urllib.parse.urlparse(f).netloc.replace("www.", ""))
+                          for i in parse_feed(r.text)]
+        q = {"DEL": '"PENNY DEL" OR "DEL" Eishockey', "DEL2": "DEL2 Eishockey", "ICE": '"ICE Hockey League" OR ICEHL',
+             "NHL": "NHL", "NL": '"National League" Eishockey', "SL": '"Swiss League" Eishockey'}[lk]
+        items += google_news(q, lg["news_lang"])
+        for it in fresh(items, 10):
+            if full():
+                return
+            key = "n:" + (it["link"] or it["title"])
+            tkey = "t:" + norm(it["title"])[:80]
+            if seen(key) or seen(tkey):
+                continue
+            mark(key); mark(tkey)
+            send(lg["channels"]["news"], embed=news_embed(it, lcolor, lg))
+            for tlk, t in find_teams(it["title"], lk):
+                send(t["channel"], embed=news_embed(it, int(t["color"][1:], 16), lg, t))
+            post_transfer(it, lg)
+        # 2) Team-News über Google News (nur jede volle Stunde, spart GitHub-Minuten)
+        if NOW.minute >= 30 and not FIRST_RUN and os.environ.get("ALL_NEWS") != "1":
+            continue
+        for t in lg["teams"]:
+            q = f'"{t["name"]}"' + ("" if lk == "NHL" else " Eishockey")
+            for it in fresh(google_news(q, lg["news_lang"]), 5):
+                if full():
+                    return
+                key = "n:" + it["link"]
+                tkey = "t:" + norm(it["title"])[:80]
+                tk = f"{tkey}:{t['slug']}"
+                if seen(key + t["slug"]) or seen(tk):
+                    continue
+                mark(key + t["slug"]); mark(tk)
+                send(t["channel"], embed=news_embed(it, int(t["color"][1:], 16), lg, t))
+                post_transfer(it, lg)
+
+
+def post_transfer(it, lg):
+    if not is_transfer(it["title"]):
+        return
+    key = "tr:" + norm(it["title"])[:80]
+    if seen(key):
+        return
+    mark(key)
+    links = ep_links(it["title"])
+    e = news_embed(it, 0xF59E0B, lg)
+    e["title"] = "🔁 " + e["title"]
+    e["description"] = ("👤 " + " · ".join(links)) if links else "👤 Spielerprofil: [Eliteprospects-Suche](https://www.eliteprospects.com/search)"
+    role = CFG["roles"].get("transfer")
+    send(CFG["channels"]["tr"], content=f"<@&{role}>" if role else None, embed=e)
+
+
+# ---------------------------------------------------------------- youtube highlights
+YT = {  # Liga -> Kanal-IDs oder @Handles
+    "DEL": ["UCvXPupYUxWt5KeFgK1z0e3A", "@MAGENTASPORT"],
+    "DEL2": ["@spradetv"],
+    "ICE": ["@icehockeyleague", "@ICEHockeyLeague"],
+    "NHL": ["UCqFMzb-4AUf6WAIbl132QKA"],
+    "NL": ["UC3gbVJf7c_mMEP473YeWTKA"],
+    "SL": ["UC3gbVJf7c_mMEP473YeWTKA"],
+}
+HL_WORDS = ["highlight", "tore", "goals", "recap", "zusammenfassung", "best of", "spielbericht", "game recap", "top 10"]
+LEAGUE_WORDS = {"DEL": ["del", "penny"], "DEL2": ["del2"], "ICE": ["ice", "icehl", "win2day"], "NHL": [""],
+                "NL": ["national league", "nl "], "SL": ["swiss league", "sl "]}
+
+
+def yt_id(x):
+    if x.startswith("UC"):
+        return x
+    if x in S["yt"]:
+        return S["yt"][x]
+    r = get(f"https://www.youtube.com/{x}")
+    if not r:
+        return None
+    m = re.search(r'"(?:channelId|externalId)":"(UC[\w-]{22})"', r.text)
+    if m:
+        S["yt"][x] = m.group(1)
+        return m.group(1)
+    return None
+
+
+def run_highlights():
+    for lk, lg in CFG["leagues"].items():
+        for src in YT.get(lk, []):
+            cid = yt_id(src)
+            if not cid:
+                continue
+            r = get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}")
+            if not r:
+                continue
+            for it in fresh(parse_feed(r.text), 6):
+                if full():
+                    return
+                title = it["title"]
+                n = norm(title)
+                if not any(w in n for w in HL_WORDS):
+                    continue
+                teams = find_teams(title, lk)
+                # Gemischte Kanäle (z. B. MySports zeigt NL und SL): nur posten, wenn ein Team der Liga erkannt wird
+                if src in ("UC3gbVJf7c_mMEP473YeWTKA", "@MAGENTASPORT") and not teams:
+                    continue
+                key = f"yt:{lk}:{it['id']}"
+                if seen(key):
+                    continue
+                mark(key)
+                e = {"title": "🎥 " + title[:240], "url": it["link"], "color": 0xE63946,
+                     "footer": {"text": f"{lg['flag']} {lg['name']} · Highlights"}}
+                if it.get("thumb"):
+                    e["image"] = {"url": it["thumb"]}
+                send(lg["channels"]["news"], embed=e)
+                for _, t in teams:
+                    send(t["channel"], embed=dict(e, color=int(t["color"][1:], 16)))
+
+
+# ---------------------------------------------------------------- Spiele: gemeinsame Ausgabe
+def team_obj(lk, name):
+    hits = find_teams(name, lk)
+    return hits[0][1] if hits else None
+
+
+def fmt_team(lk, name):
+    t = team_obj(lk, name)
+    return f"{t['emoji']} {t['name']}" if t else name
+
+
+def game_line(g):
+    tm = g["start"].astimezone(TZ).strftime("%H:%M")
+    return f"`{tm}` {fmt_team(g['league'], g['home'])} – {fmt_team(g['league'], g['away'])}"
+
+
+def handle_games(lk, games, standings=None):
+    """games: Liste von dicts mit id, start (datetime), home, away, hs, as, status (pre/live/final), extra"""
+    lg = CFG["leagues"][lk]
+    ch = lg["channels"]
+    today = NOW.astimezone(TZ).date()
+    # Tagesvorschau einmal am Tag (ab 7 Uhr)
+    dkey = f"plan:{lk}:{today.isoformat()}"
+    if NOW.astimezone(TZ).hour >= 7 and S["daily"].get(dkey) != "1":
+        todays = sorted([g for g in games if g["start"].astimezone(TZ).date() == today], key=lambda g: g["start"])
+        if todays:
+            e = {"title": f"📅 Heute in der {lg['name']} – {today.strftime('%d.%m.%Y')}",
+                 "description": "\n".join(game_line(g) for g in todays), "color": 0x1D6FB8,
+                 "footer": {"text": "Alle Zeiten in deutscher Zeit (MEZ)"}}
+            send(ch["plan"], embed=e)
+            for g in todays:
+                for side in (g["home"], g["away"]):
+                    t = team_obj(lk, side)
+                    if t:
+                        send(t["channel"], embed={"title": "📅 Heute ist Spieltag!",
+                                                  "description": game_line(g), "color": int(t["color"][1:], 16)})
+        S["daily"][dkey] = "1"
+    # Wochenvorschau montags
+    wkey = f"week:{lk}:{today.isocalendar()[0]}-{today.isocalendar()[1]}"
+    if today.weekday() == 0 and NOW.astimezone(TZ).hour >= 7 and S["daily"].get(wkey) != "1":
+        week = sorted([g for g in games if 0 <= (g["start"].astimezone(TZ).date() - today).days < 7],
+                      key=lambda g: g["start"])
+        if week:
+            lines, last = [], None
+            for g in week:
+                d = g["start"].astimezone(TZ).strftime("%A, %d.%m.")
+                if d != last:
+                    lines.append(f"\n**{d}**")
+                    last = d
+                lines.append(game_line(g))
+            send(ch["plan"], embed={"title": f"🗓️ Spielplan dieser Woche – {lg['name']}",
+                                    "description": "\n".join(lines)[:4000], "color": 0x0A1628})
+        S["daily"][wkey] = "1"
+    # Live: Spielbeginn und Endergebnis
+    for g in games:
+        gk = f"{lk}:{g['id']}"
+        prev = S["games"].get(gk, {}).get("s")
+        if g["status"] == "live" and prev not in ("live", "final"):
+            S["games"][gk] = {"s": "live", "t": NOW.timestamp()}
+            if not FIRST_RUN:
+                msg = f"🟢 **Spielbeginn!** {fmt_team(lk, g['home'])} – {fmt_team(lk, g['away'])}"
+                live = CFG["roles"].get("live")
+                send(ch["res"], content=(f"<@&{live}> " if live else "") + msg)
+                for side in (g["home"], g["away"]):
+                    t = team_obj(lk, side)
+                    if t:
+                        send(t["channel"], content=msg)
+        if g["status"] == "final" and prev != "final":
+            S["games"][gk] = {"s": "final", "t": NOW.timestamp()}
+            if FIRST_RUN or (NOW - g["start"]).days > 1:
+                continue
+            res = f"{fmt_team(lk, g['home'])} **{g['hs']} : {g['as']}** {fmt_team(lk, g['away'])}"
+            if g.get("extra"):
+                res += f" ({g['extra']})"
+            e = {"title": "🏁 Endergebnis", "description": res, "color": 0x22C55E,
+                 "footer": {"text": f"{lg['flag']} {lg['name']}"}}
+            if g.get("details"):
+                e["fields"] = g["details"][:6]
+            if g.get("url"):
+                e["url"] = g["url"]
+            send(ch["res"], embed=e)
+            for side in (g["home"], g["away"]):
+                t = team_obj(lk, side)
+                if t:
+                    send(t["channel"], embed=dict(e, color=int(t["color"][1:], 16)))
+    if standings:
+        upsert(f"table:{lk}", ch["stats"], standings)
+
+
+def table_embed(lk, rows, title=None, extra_fields=None):
+    lg = CFG["leagues"][lk]
+    lines = ["`#  Team                      Sp  Pkt  Tore`"]
+    for r in rows:
+        name = r["team"][:24]
+        lines.append(f"`{r['pos']:>2} {name:<25} {r['gp']:>3} {r['pts']:>4} {r.get('gd',''):>5}`")
+    e = {"title": title or f"📊 Tabelle {lg['name']}", "description": "\n".join(lines)[:4000], "color": 0x1D6FB8,
+         "footer": {"text": "Wird automatisch aktualisiert · Stand " + NOW.astimezone(TZ).strftime("%d.%m.%Y %H:%M")}}
+    if extra_fields:
+        e["fields"] = extra_fields
+    return e
+
+
+# ---------------------------------------------------------------- NHL (offizielle API)
+def run_nhl():
+    games = []
+    for day in (NOW.astimezone(ZoneInfo("America/New_York")).date() - timedelta(days=1),):
+        r = get(f"https://api-web.nhle.com/v1/schedule/{day.isoformat()}", headers={})
+        if not r:
+            return
+        for wk in r.json().get("gameWeek", []):
+            for g in wk.get("games", []):
+                st = g.get("gameState")
+                status = "final" if st in ("FINAL", "OFF") else "live" if st in ("LIVE", "CRIT") else "pre"
+                extra = (g.get("gameOutcome") or {}).get("lastPeriodType")
+                games.append({"id": g["id"], "league": "NHL",
+                              "start": datetime.fromisoformat(g["startTimeUTC"].replace("Z", "+00:00")),
+                              "home": g["homeTeam"].get("placeName", {}).get("default", "") + " " +
+                                      g["homeTeam"].get("commonName", {}).get("default", ""),
+                              "away": g["awayTeam"].get("placeName", {}).get("default", "") + " " +
+                                      g["awayTeam"].get("commonName", {}).get("default", ""),
+                              "hs": g["homeTeam"].get("score"), "as": g["awayTeam"].get("score"),
+                              "status": status, "extra": {"OT": "n. V.", "SO": "n. P."}.get(extra),
+                              "url": f"https://www.nhl.com/gamecenter/{g['id']}"})
+    # Endergebnisse mit Torschützen
+    for g in games:
+        if g["status"] == "final" and S["games"].get(f"NHL:{g['id']}", {}).get("s") != "final" and not FIRST_RUN:
+            r = get(f"https://api-web.nhle.com/v1/gamecenter/{g['id']}/landing", headers={})
+            if r:
+                fields = []
+                for p in r.json().get("summary", {}).get("scoring", []):
+                    goals = [f"{x.get('teamAbbrev',{}).get('default','')} {x.get('firstName',{}).get('default','')[:1]}. "
+                             f"{x.get('lastName',{}).get('default','')} ({x.get('timeInPeriod','')})"
+                             for x in p.get("goals", [])]
+                    if goals:
+                        fields.append({"name": f"{p.get('periodDescriptor',{}).get('number','')}. Drittel" if
+                                       p.get('periodDescriptor', {}).get('periodType') == 'REG' else
+                                       p.get('periodDescriptor', {}).get('periodType', ''),
+                                       "value": "\n".join(goals)[:1000], "inline": False})
+                g["details"] = fields
+    st = None
+    r = get("https://api-web.nhle.com/v1/standings/now", headers={})
+    if r:
+        rows = []
+        for i, t in enumerate(sorted(r.json().get("standings", []), key=lambda x: (-x["points"], x["gamesPlayed"]))):
+            rows.append({"pos": i + 1, "team": t["teamName"]["default"], "gp": t["gamesPlayed"], "pts": t["points"],
+                         "gd": f"{t['goalDifferential']:+d}"})
+        st = table_embed("NHL", rows, "📊 NHL – Gesamttabelle (Punkte)")
+    handle_games("NHL", games, st)
+
+
+# ---------------------------------------------------------------- Europa (SofaScore)
+SOFA = "https://api.sofascore.com/api/v1"
+SOFA_H = dict(UA, Accept="application/json", Origin="https://www.sofascore.com", Referer="https://www.sofascore.com/")
+
+
+def sofa(path):
+    r = get(SOFA + path, headers=SOFA_H)
+    try:
+        return r.json() if r else None
+    except Exception:
+        return None
+
+
+def run_sofa(lk):
+    lg = CFG["leagues"][lk]
+    tid = lg.get("sofascore_id")
+    if not tid:
+        return
+    seasons = sofa(f"/unique-tournament/{tid}/seasons")
+    if not seasons or not seasons.get("seasons"):
+        log("SofaScore nicht erreichbar für", lk)
+        return
+    sid = seasons["seasons"][0]["id"]
+    events = []
+    for part in ("last/0", "next/0"):
+        d = sofa(f"/unique-tournament/{tid}/season/{sid}/events/{part}") or {}
+        events += d.get("events", [])
+    games = []
+    for ev in events:
+        stt = ev.get("status", {}).get("type")
+        status = "final" if stt == "finished" else "live" if stt == "inprogress" else "pre"
+        desc = (ev.get("status", {}).get("description") or "").lower()
+        extra = "n. V." if "overtime" in desc or "ot" == desc else "n. P." if "penalt" in desc or "shoot" in desc else None
+        games.append({"id": ev["id"], "league": lk, "start": datetime.fromtimestamp(ev["startTimestamp"], timezone.utc),
+                      "home": ev["homeTeam"]["name"], "away": ev["awayTeam"]["name"],
+                      "hs": ev.get("homeScore", {}).get("current"), "as": ev.get("awayScore", {}).get("current"),
+                      "status": status, "extra": extra,
+                      "url": f"https://www.sofascore.com/{ev.get('slug','')}/{ev.get('customId','')}"})
+    st = None
+    d = sofa(f"/unique-tournament/{tid}/season/{sid}/standings/total")
+    if d and d.get("standings"):
+        rows = []
+        for row in d["standings"][0].get("rows", []):
+            rows.append({"pos": row["position"], "team": row["team"]["name"], "gp": row.get("matches", 0),
+                         "pts": row.get("points", 0), "gd": f"{row.get('scoresFor',0)}:{row.get('scoresAgainst',0)}"})
+        st = table_embed(lk, rows)
+        # Topscorer
+        ts = sofa(f"/unique-tournament/{tid}/season/{sid}/top-players/regularSeason") or {}
+        tops = (ts.get("topPlayers") or {})
+        lines = []
+        for cat, label in (("points", "Punkte"), ("goals", "Tore"), ("assists", "Assists")):
+            arr = tops.get(cat) or []
+            if arr:
+                lines.append({"name": f"🏅 Top {label}", "inline": True, "value": "\n".join(
+                    f"{i+1}. {p['player']['name']} ({p.get('statistics',{}).get(cat, '')})" for i, p in enumerate(arr[:5]))})
+        if lines:
+            st["fields"] = lines
+    handle_games(lk, games, st)
+
+
+# ---------------------------------------------------------------- main
+def main():
+    if not TOKEN and not DRY:
+        sys.exit("DISCORD_TOKEN fehlt")
+    steps = [("NHL", run_nhl)] + [(lk, (lambda k=lk: run_sofa(k))) for lk in ("DEL", "DEL2", "ICE", "NL", "SL")] + \
+            [("Highlights", run_highlights), ("News", run_news)]
+    only = os.environ.get("ONLY")
+    for name, fn in steps:
+        if only and name not in only.split(","):
+            continue
+        try:
+            fn()
+            log("ok", name)
+        except Exception as e:
+            log("FEHLER in", name, repr(e))
+    log(f"{posted} Nachrichten gepostet{' (erster Lauf)' if FIRST_RUN else ''}")
+    save_state()
+
+
+if __name__ == "__main__":
+    main()

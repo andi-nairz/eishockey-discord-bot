@@ -1,0 +1,35 @@
+name: Eishockey-Bot
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # alle 30 Minuten (GitHub kann sich um einige Minuten verspäten)
+  workflow_dispatch: {}       # manuell starten: Actions -> Eishockey-Bot -> Run workflow
+
+concurrency:
+  group: eishockey-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Bot ausführen
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+        run: python bot/main.py
+      - name: Gedächtnis (state) speichern
+        run: |
+          git config user.name "eishockey-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/state.json
+          git diff --cached --quiet || git commit -m "state update [skip ci]"
+          git push || (git pull --rebase && git push)

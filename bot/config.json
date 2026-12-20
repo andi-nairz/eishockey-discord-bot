@@ -1,0 +1,1034 @@
+{
+ "guild": "1584237795222753472",
+ "channels": {
+  "welcome": "1584240557264470040",
+  "rules": "1584240560003350529",
+  "roles": "1584240562461220896",
+  "news": "1584240564830998619",
+  "help": "1584240567918002317",
+  "general": "1584240572695052309",
+  "intro": "1584240574930624663",
+  "talk": "1584240577011261453",
+  "hl": "1584240580245061813",
+  "tr": "1584240582962847744",
+  "tipp": "1584240585341149286",
+  "memes": "1584240588595925114",
+  "stadion": "1584240591313567904",
+  "mod": "1584241039525285892",
+  "modlog": "1584241046437494815"
+ },
+ "roles": {
+  "admin": "1584240266842218668",
+  "mod": "1584240269040156705",
+  "member": "1584240274157076611",
+  "live": "1584240278435528775",
+  "transfer": "1584240281975390372",
+  "highlights": "1584240284621865030"
+ },
+ "leagues": {
+  "DEL": {
+   "name": "DEL",
+   "flag": "🇩🇪",
+   "full": "Deutsche Eishockey Liga",
+   "role": "1584240287306223769",
+   "channels": {
+    "news": "1584240617959985314",
+    "plan": "1584240621646913676",
+    "res": "1584240623790334064",
+    "stats": "1584240625694408844",
+    "talk": "1584240627925651486",
+    "stream": "1584240630698086580"
+   },
+   "sofascore_id": 225,
+   "news_lang": "de",
+   "youtube": [],
+   "feeds": [],
+   "teams": [
+    {
+     "name": "EHC Red Bull München",
+     "slug": "ehc-red-bull-muenchen",
+     "emoji": "🐂",
+     "color": "#E30613",
+     "role": "1584240290263339039",
+     "channel": "1584240638361206966",
+     "aliases": []
+    },
+    {
+     "name": "Eisbären Berlin",
+     "slug": "eisbaeren-berlin",
+     "emoji": "🐻‍❄️",
+     "color": "#003D7C",
+     "role": "1584240292465221762",
+     "channel": "1584240639946661945",
+     "aliases": []
+    },
+    {
+     "name": "Nürnberg Ice Tigers",
+     "slug": "nuernberg-ice-tigers",
+     "emoji": "🐯",
+     "color": "#C8102E",
+     "role": "1584240295141318748",
+     "channel": "1584240642379358298",
+     "aliases": []
+    },
+    {
+     "name": "Adler Mannheim",
+     "slug": "adler-mannheim",
+     "emoji": "🦅",
+     "color": "#00205B",
+     "role": "1584240297930530868",
+     "channel": "1584240644753461308",
+     "aliases": []
+    },
+    {
+     "name": "Straubing Tigers",
+     "slug": "straubing-tigers",
+     "emoji": "🐅",
+     "color": "#1A1A1A",
+     "role": "1584240301424254997",
+     "channel": "1584240646837768303",
+     "aliases": []
+    },
+    {
+     "name": "Augsburger Panther",
+     "slug": "augsburger-panther",
+     "emoji": "🐆",
+     "color": "#B5121B",
+     "role": "1584240303379054602",
+     "channel": "1584240649018806394",
+     "aliases": []
+    },
+    {
+     "name": "Fischtown Pinguins",
+     "slug": "fischtown-pinguins",
+     "emoji": "🐧",
+     "color": "#0072CE",
+     "role": "1584240305564286986",
+     "channel": "1584240650918961302",
+     "aliases": []
+    },
+    {
+     "name": "Kölner Haie",
+     "slug": "koelner-haie",
+     "emoji": "🦈",
+     "color": "#E2001A",
+     "role": "1584240307598393514",
+     "channel": "1584240653158588596",
+     "aliases": []
+    },
+    {
+     "name": "ERC Ingolstadt",
+     "slug": "erc-ingolstadt",
+     "emoji": "🐆",
+     "color": "#005CA9",
+     "role": "1584240312715448391",
+     "channel": "1584240655503466626",
+     "aliases": []
+    },
+    {
+     "name": "Schwenninger Wild Wings",
+     "slug": "schwenninger-wild-wings",
+     "emoji": "🪽",
+     "color": "#004B93",
+     "role": "1584240315106336950",
+     "channel": "1584240661547188244",
+     "aliases": []
+    },
+    {
+     "name": "Iserlohn Roosters",
+     "slug": "iserlohn-roosters",
+     "emoji": "🐓",
+     "color": "#00A0E1",
+     "role": "1584240317295493190",
+     "channel": "1584240663753654402",
+     "aliases": []
+    },
+    {
+     "name": "Krefeld Pinguine",
+     "slug": "krefeld-pinguine",
+     "emoji": "🐧",
+     "color": "#FFD100",
+     "role": "1584240319925583934",
+     "channel": "1584240666077298818",
+     "aliases": []
+    },
+    {
+     "name": "Grizzlys Wolfsburg",
+     "slug": "grizzlys-wolfsburg",
+     "emoji": "🐻",
+     "color": "#007A3D",
+     "role": "1584240322781773834",
+     "channel": "1584240668715384924",
+     "aliases": []
+    },
+    {
+     "name": "Löwen Frankfurt",
+     "slug": "loewen-frankfurt",
+     "emoji": "🦁",
+     "color": "#C8102E",
+     "role": "1584240325403091065",
+     "channel": "1584240671957717002",
+     "aliases": []
+    }
+   ]
+  },
+  "DEL2": {
+   "name": "DEL2",
+   "flag": "🇩🇪",
+   "full": "DEL2",
+   "role": "1584240327840112640",
+   "channels": {
+    "news": "1584240677024305324",
+    "plan": "1584240679406534807",
+    "res": "1584240681763868743",
+    "stats": "1584240684121194612",
+    "talk": "1584240686847230102",
+    "stream": "1584240689586376746"
+   },
+   "sofascore_id": null,
+   "news_lang": "de",
+   "youtube": [],
+   "feeds": [],
+   "teams": [
+    {
+     "name": "Düsseldorfer EG",
+     "slug": "duesseldorfer-eg",
+     "emoji": "🔴",
+     "color": "#E30613",
+     "role": "1584240330121945330",
+     "channel": "1584240697802760367",
+     "aliases": []
+    },
+    {
+     "name": "Eisbären Regensburg",
+     "slug": "eisbaeren-regensburg",
+     "emoji": "🐻‍❄️",
+     "color": "#C8102E",
+     "role": "1584240333313806378",
+     "channel": "1584240700197699615",
+     "aliases": []
+    },
+    {
+     "name": "Dresdner Eislöwen",
+     "slug": "dresdner-eisloewen",
+     "emoji": "🦁",
+     "color": "#002E6D",
+     "role": "1584240335456837703",
+     "channel": "1584240704153067611",
+     "aliases": []
+    },
+    {
+     "name": "Starbulls Rosenheim",
+     "slug": "starbulls-rosenheim",
+     "emoji": "🐂",
+     "color": "#00519E",
+     "role": "1584240337571024921",
+     "channel": "1584240706543685693",
+     "aliases": []
+    },
+    {
+     "name": "EV Landshut",
+     "slug": "ev-landshut",
+     "emoji": "🏰",
+     "color": "#C8102E",
+     "role": "1584240343040401428",
+     "channel": "1584240708959739995",
+     "aliases": []
+    },
+    {
+     "name": "Eispiraten Crimmitschau",
+     "slug": "eispiraten-crimmitschau",
+     "emoji": "🏴‍☠️",
+     "color": "#B30D21",
+     "role": "1584240345879674923",
+     "channel": "1584240711413407794",
+     "aliases": []
+    },
+    {
+     "name": "Ravensburg Towerstars",
+     "slug": "ravensburg-towerstars",
+     "emoji": "⭐",
+     "color": "#1E4A8C",
+     "role": "1584240348803375278",
+     "channel": "1584240713233866986",
+     "aliases": []
+    },
+    {
+     "name": "Kassel Huskies",
+     "slug": "kassel-huskies",
+     "emoji": "🐺",
+     "color": "#E30613",
+     "role": "1584240351135146165",
+     "channel": "1584240716169748500",
+     "aliases": []
+    },
+    {
+     "name": "Bietigheim Steelers",
+     "slug": "bietigheim-steelers",
+     "emoji": "⚙️",
+     "color": "#FFCC00",
+     "role": "1584240353429422153",
+     "channel": "1584240718401241198",
+     "aliases": []
+    },
+    {
+     "name": "Lausitzer Füchse",
+     "slug": "lausitzer-fuechse",
+     "emoji": "🦊",
+     "color": "#E3740F",
+     "role": "1584240356088746136",
+     "channel": "1584240720468906218",
+     "aliases": []
+    },
+    {
+     "name": "EHC Freiburg",
+     "slug": "ehc-freiburg",
+     "emoji": "🐺",
+     "color": "#E30613",
+     "role": "1584240361356656693",
+     "channel": "1584240723023364294",
+     "aliases": []
+    },
+    {
+     "name": "Memmingen Indians",
+     "slug": "memmingen-indians",
+     "emoji": "🪶",
+     "color": "#E3740F",
+     "role": "1584240368109494395",
+     "channel": "1584240725283971362",
+     "aliases": []
+    },
+    {
+     "name": "Blue Devils Weiden",
+     "slug": "blue-devils-weiden",
+     "emoji": "😈",
+     "color": "#0057B8",
+     "role": "1584240371284713512",
+     "channel": "1584240727817330853",
+     "aliases": []
+    },
+    {
+     "name": "EC Bad Nauheim",
+     "slug": "ec-bad-nauheim",
+     "emoji": "🔴",
+     "color": "#C8102E",
+     "role": "1584240373352370211",
+     "channel": "1584240731143405651",
+     "aliases": []
+    }
+   ]
+  },
+  "ICE": {
+   "name": "ICE",
+   "flag": "🇦🇹",
+   "full": "ICE Hockey League",
+   "role": "1584240375541796884",
+   "channels": {
+    "news": "1584240735589240905",
+    "plan": "1584240738278056098",
+    "res": "1584240740614279289",
+    "stats": "1584240742853906676",
+    "talk": "1584240745609433119",
+    "stream": "1584240747706843176"
+   },
+   "sofascore_id": 256,
+   "news_lang": "de",
+   "youtube": [],
+   "feeds": [
+    "https://www.hockey-news.info/feed/"
+   ],
+   "teams": [
+    {
+     "name": "EC Red Bull Salzburg",
+     "slug": "ec-red-bull-salzburg",
+     "emoji": "🐂",
+     "color": "#D6001C",
+     "role": "1584240377647337563",
+     "channel": "1584240755109666949",
+     "aliases": []
+    },
+    {
+     "name": "EC KAC",
+     "slug": "ec-kac",
+     "emoji": "🔴",
+     "color": "#C8102E",
+     "role": "1584240379761270935",
+     "channel": "1584240758633013259",
+     "aliases": []
+    },
+    {
+     "name": "EC VSV",
+     "slug": "ec-vsv",
+     "emoji": "🦅",
+     "color": "#003F87",
+     "role": "1584240382156210338",
+     "channel": "1584240760612462784",
+     "aliases": []
+    },
+    {
+     "name": "Graz99ers",
+     "slug": "graz99ers",
+     "emoji": "9️⃣",
+     "color": "#002F6C",
+     "role": "1584240383855173633",
+     "channel": "1584240764635058258",
+     "aliases": []
+    },
+    {
+     "name": "Black Wings Linz",
+     "slug": "black-wings-linz",
+     "emoji": "🖤",
+     "color": "#1A1A1A",
+     "role": "1584240386652774400",
+     "channel": "1584240767076147401",
+     "aliases": []
+    },
+    {
+     "name": "Vienna Capitals",
+     "slug": "vienna-capitals",
+     "emoji": "🏛️",
+     "color": "#C8102E",
+     "role": "1584240387940163719",
+     "channel": "1584240769332678856",
+     "aliases": []
+    },
+    {
+     "name": "HC TWK Innsbruck",
+     "slug": "hc-twk-innsbruck",
+     "emoji": "🦈",
+     "color": "#007A3D",
+     "role": "1584240390306009218",
+     "channel": "1584240771949658292",
+     "aliases": []
+    },
+    {
+     "name": "Pioneers Vorarlberg",
+     "slug": "pioneers-vorarlberg",
+     "emoji": "🧭",
+     "color": "#E3740F",
+     "role": "1584240392595972226",
+     "channel": "1584240774021914705",
+     "aliases": []
+    },
+    {
+     "name": "HCB Südtirol",
+     "slug": "hcb-suedtirol",
+     "emoji": "🦊",
+     "color": "#C8102E",
+     "role": "1584240394999173142",
+     "channel": "1584240776802607268",
+     "aliases": []
+    },
+    {
+     "name": "HC Pustertal",
+     "slug": "hc-pustertal",
+     "emoji": "🐺",
+     "color": "#E30613",
+     "role": "1584240397360566322",
+     "channel": "1584240779633754366",
+     "aliases": []
+    },
+    {
+     "name": "Fehérvár AV19",
+     "slug": "fehervar-av19",
+     "emoji": "🔵",
+     "color": "#003F87",
+     "role": "1584240399562575912",
+     "channel": "1584240782481555496",
+     "aliases": []
+    },
+    {
+     "name": "FTC Ferencváros",
+     "slug": "ftc-ferencvaros",
+     "emoji": "🦅",
+     "color": "#00843D",
+     "role": "1584240400846164061",
+     "channel": "1584240784851599471",
+     "aliases": []
+    },
+    {
+     "name": "HK Olimpija Ljubljana",
+     "slug": "hk-olimpija-ljubljana",
+     "emoji": "🐉",
+     "color": "#00843D",
+     "role": "1584240403404689519",
+     "channel": "1584240787426643968",
+     "aliases": []
+    },
+    {
+     "name": "HC Milano",
+     "slug": "hc-milano",
+     "emoji": "😈",
+     "color": "#C8102E",
+     "role": "1584240405984313445",
+     "channel": "1584240790698205347",
+     "aliases": []
+    }
+   ]
+  },
+  "NHL": {
+   "name": "NHL",
+   "flag": "🇺🇸",
+   "full": "National Hockey League",
+   "role": "1584240407964029072",
+   "channels": {
+    "news": "1584240794921992253",
+    "plan": "1584240797497425972",
+    "res": "1584240800156360716",
+    "stats": "1584240802853425263",
+    "talk": "1584240805898489896",
+    "stream": "1584240808859799745"
+   },
+   "sofascore_id": null,
+   "news_lang": "en",
+   "youtube": [],
+   "feeds": [],
+   "teams": [
+    {
+     "name": "Anaheim Ducks",
+     "slug": "anaheim-ducks",
+     "emoji": "🦆",
+     "color": "#F47A38",
+     "role": "1584240410505773076",
+     "channel": "1584240819106349108",
+     "aliases": []
+    },
+    {
+     "name": "Boston Bruins",
+     "slug": "boston-bruins",
+     "emoji": "🐻",
+     "color": "#FFB81C",
+     "role": "1584240417166065796",
+     "channel": "1584240823019503746",
+     "aliases": []
+    },
+    {
+     "name": "Buffalo Sabres",
+     "slug": "buffalo-sabres",
+     "emoji": "⚔️",
+     "color": "#003087",
+     "role": "1584240418969878578",
+     "channel": "1584240825557057668",
+     "aliases": []
+    },
+    {
+     "name": "Calgary Flames",
+     "slug": "calgary-flames",
+     "emoji": "🔥",
+     "color": "#C8102E",
+     "role": "1584240420869636226",
+     "channel": "1584240827931033811",
+     "aliases": []
+    },
+    {
+     "name": "Carolina Hurricanes",
+     "slug": "carolina-hurricanes",
+     "emoji": "🌀",
+     "color": "#CE1126",
+     "role": "1584240422958407690",
+     "channel": "1584240830636368027",
+     "aliases": []
+    },
+    {
+     "name": "Chicago Blackhawks",
+     "slug": "chicago-blackhawks",
+     "emoji": "🪶",
+     "color": "#CF0A2C",
+     "role": "1584240425072599102",
+     "channel": "1584240833580892160",
+     "aliases": []
+    },
+    {
+     "name": "Colorado Avalanche",
+     "slug": "colorado-avalanche",
+     "emoji": "🏔️",
+     "color": "#6F263D",
+     "role": "1584240427400171520",
+     "channel": "1584240836248473660",
+     "aliases": []
+    },
+    {
+     "name": "Columbus Blue Jackets",
+     "slug": "columbus-blue-jackets",
+     "emoji": "💣",
+     "color": "#002654",
+     "role": "1584240429837324328",
+     "channel": "1584240838110740620",
+     "aliases": []
+    },
+    {
+     "name": "Dallas Stars",
+     "slug": "dallas-stars",
+     "emoji": "⭐",
+     "color": "#006847",
+     "role": "1584240431841935481",
+     "channel": "1584240841407602900",
+     "aliases": []
+    },
+    {
+     "name": "Detroit Red Wings",
+     "slug": "detroit-red-wings",
+     "emoji": "🪽",
+     "color": "#CE1126",
+     "role": "1584240433318338660",
+     "channel": "1584240844028911617",
+     "aliases": []
+    },
+    {
+     "name": "Edmonton Oilers",
+     "slug": "edmonton-oilers",
+     "emoji": "🛢️",
+     "color": "#FF4C00",
+     "role": "1584240434681614427",
+     "channel": "1584240846511939784",
+     "aliases": []
+    },
+    {
+     "name": "Florida Panthers",
+     "slug": "florida-panthers",
+     "emoji": "🐆",
+     "color": "#C8102E",
+     "role": "1584240440054386789",
+     "channel": "1584240849208742008",
+     "aliases": []
+    },
+    {
+     "name": "Los Angeles Kings",
+     "slug": "los-angeles-kings",
+     "emoji": "👑",
+     "color": "#A2AAAD",
+     "role": "1584240442361254040",
+     "channel": "1584240851838832640",
+     "aliases": []
+    },
+    {
+     "name": "Minnesota Wild",
+     "slug": "minnesota-wild",
+     "emoji": "🌲",
+     "color": "#154734",
+     "role": "1584240446207434812",
+     "channel": "1584240855575961754",
+     "aliases": []
+    },
+    {
+     "name": "Montréal Canadiens",
+     "slug": "montreal-canadiens",
+     "emoji": "🇨🇦",
+     "color": "#AF1E2D",
+     "role": "1584240448455577681",
+     "channel": "1584240858348261517",
+     "aliases": []
+    },
+    {
+     "name": "Nashville Predators",
+     "slug": "nashville-predators",
+     "emoji": "🐯",
+     "color": "#FFB81C",
+     "role": "1584240450716307456",
+     "channel": "1584240860940476671",
+     "aliases": []
+    },
+    {
+     "name": "New Jersey Devils",
+     "slug": "new-jersey-devils",
+     "emoji": "😈",
+     "color": "#CE1126",
+     "role": "1584240453203525652",
+     "channel": "1584240863586943036",
+     "aliases": []
+    },
+    {
+     "name": "New York Islanders",
+     "slug": "new-york-islanders",
+     "emoji": "🏝️",
+     "color": "#00539B",
+     "role": "1584240455535824946",
+     "channel": "1584240865931432000",
+     "aliases": []
+    },
+    {
+     "name": "New York Rangers",
+     "slug": "new-york-rangers",
+     "emoji": "🗽",
+     "color": "#0038A8",
+     "role": "1584240456580206706",
+     "channel": "1584240867814801488",
+     "aliases": []
+    },
+    {
+     "name": "Ottawa Senators",
+     "slug": "ottawa-senators",
+     "emoji": "🏛️",
+     "color": "#C52032",
+     "role": "1584240459251712131",
+     "channel": "1584240870000033876",
+     "aliases": []
+    },
+    {
+     "name": "Philadelphia Flyers",
+     "slug": "philadelphia-flyers",
+     "emoji": "🟠",
+     "color": "#F74902",
+     "role": "1584240460707274883",
+     "channel": "1584240872726339747",
+     "aliases": []
+    },
+    {
+     "name": "Pittsburgh Penguins",
+     "slug": "pittsburgh-penguins",
+     "emoji": "🐧",
+     "color": "#FCB514",
+     "role": "1584240462737318010",
+     "channel": "1584240876404609044",
+     "aliases": []
+    },
+    {
+     "name": "San Jose Sharks",
+     "slug": "san-jose-sharks",
+     "emoji": "🦈",
+     "color": "#006D75",
+     "role": "1584240465337778316",
+     "channel": "1584240879902920757",
+     "aliases": []
+    },
+    {
+     "name": "Seattle Kraken",
+     "slug": "seattle-kraken",
+     "emoji": "🦑",
+     "color": "#99D9D9",
+     "role": "1584240467489333372",
+     "channel": "1584240882792669326",
+     "aliases": []
+    },
+    {
+     "name": "St. Louis Blues",
+     "slug": "st-louis-blues",
+     "emoji": "🎵",
+     "color": "#002F87",
+     "role": "1584240469964230696",
+     "channel": "1584240885103599626",
+     "aliases": []
+    },
+    {
+     "name": "Tampa Bay Lightning",
+     "slug": "tampa-bay-lightning",
+     "emoji": "⚡",
+     "color": "#002868",
+     "role": "1584240473629917244",
+     "channel": "1584240887263924397",
+     "aliases": []
+    },
+    {
+     "name": "Toronto Maple Leafs",
+     "slug": "toronto-maple-leafs",
+     "emoji": "🍁",
+     "color": "#00205B",
+     "role": "1584240476306014260",
+     "channel": "1584240889377718365",
+     "aliases": []
+    },
+    {
+     "name": "Utah Mammoth",
+     "slug": "utah-mammoth",
+     "emoji": "🦣",
+     "color": "#6CACE4",
+     "role": "1584240478663221328",
+     "channel": "1584240892913385482",
+     "aliases": []
+    },
+    {
+     "name": "Vancouver Canucks",
+     "slug": "vancouver-canucks",
+     "emoji": "🐳",
+     "color": "#00843D",
+     "role": "1584240482387492884",
+     "channel": "1584240894784311572",
+     "aliases": []
+    },
+    {
+     "name": "Vegas Golden Knights",
+     "slug": "vegas-golden-knights",
+     "emoji": "⚔️",
+     "color": "#B4975A",
+     "role": "1584240484488970453",
+     "channel": "1584240899045458083",
+     "aliases": []
+    },
+    {
+     "name": "Washington Capitals",
+     "slug": "washington-capitals",
+     "emoji": "🦅",
+     "color": "#C8102E",
+     "role": "1584240487810859169",
+     "channel": "1584240902208098406",
+     "aliases": []
+    },
+    {
+     "name": "Winnipeg Jets",
+     "slug": "winnipeg-jets",
+     "emoji": "✈️",
+     "color": "#041E42",
+     "role": "1584240489455030434",
+     "channel": "1584240906977018048",
+     "aliases": []
+    }
+   ]
+  },
+  "NL": {
+   "name": "National League",
+   "flag": "🇨🇭",
+   "full": "National League (Schweiz)",
+   "role": "1584240491682336859",
+   "channels": {
+    "news": "1584240916200169492",
+    "plan": "1584240918381330432",
+    "res": "1584240920692531402",
+    "stats": "1584240923158651012",
+    "talk": "1584240925679419435",
+    "stream": "1584240929152172204"
+   },
+   "sofascore_id": 128,
+   "news_lang": "de",
+   "youtube": [],
+   "feeds": [],
+   "teams": [
+    {
+     "name": "ZSC Lions",
+     "slug": "zsc-lions",
+     "emoji": "🦁",
+     "color": "#00468B",
+     "role": "1584240494215700666",
+     "channel": "1584240935766593557",
+     "aliases": []
+    },
+    {
+     "name": "SC Bern",
+     "slug": "sc-bern",
+     "emoji": "🐻",
+     "color": "#E30613",
+     "role": "1584240497273348237",
+     "channel": "1584240939889729568",
+     "aliases": []
+    },
+    {
+     "name": "EV Zug",
+     "slug": "ev-zug",
+     "emoji": "🔷",
+     "color": "#0067B1",
+     "role": "1584240499600920628",
+     "channel": "1584240945694638101",
+     "aliases": []
+    },
+    {
+     "name": "HC Ambrì-Piotta",
+     "slug": "hc-ambri-piotta",
+     "emoji": "🏔️",
+     "color": "#00428E",
+     "role": "1584240502343999620",
+     "channel": "1584240948651761684",
+     "aliases": []
+    },
+    {
+     "name": "SCL Tigers",
+     "slug": "scl-tigers",
+     "emoji": "🐯",
+     "color": "#FFCC00",
+     "role": "1584240504466575494",
+     "channel": "1584240952258732153",
+     "aliases": []
+    },
+    {
+     "name": "Genève-Servette HC",
+     "slug": "geneve-servette-hc",
+     "emoji": "🦅",
+     "color": "#8B1B2B",
+     "role": "1584240506223722506",
+     "channel": "1584240955412975736",
+     "aliases": []
+    },
+    {
+     "name": "Lausanne HC",
+     "slug": "lausanne-hc",
+     "emoji": "🦁",
+     "color": "#C8102E",
+     "role": "1584240509315190915",
+     "channel": "1584240958453850244",
+     "aliases": []
+    },
+    {
+     "name": "HC Lugano",
+     "slug": "hc-lugano",
+     "emoji": "⚫",
+     "color": "#1A1A1A",
+     "role": "1584240511248498861",
+     "channel": "1584240960567771228",
+     "aliases": []
+    },
+    {
+     "name": "HC Ajoie",
+     "slug": "hc-ajoie",
+     "emoji": "🐉",
+     "color": "#FFCC00",
+     "role": "1584240513702174814",
+     "channel": "1584240962832568432",
+     "aliases": []
+    },
+    {
+     "name": "HC Fribourg-Gottéron",
+     "slug": "hc-fribourg-gotteron",
+     "emoji": "🐉",
+     "color": "#1A1A1A",
+     "role": "1584240515979812884",
+     "channel": "1584240964669804779",
+     "aliases": []
+    },
+    {
+     "name": "SC Rapperswil-Jona Lakers",
+     "slug": "sc-rapperswil-jona-lakers",
+     "emoji": "🌊",
+     "color": "#0067B1",
+     "role": "1584240518240534548",
+     "channel": "1584240967333183579",
+     "aliases": []
+    },
+    {
+     "name": "EHC Kloten",
+     "slug": "ehc-kloten",
+     "emoji": "✈️",
+     "color": "#E30613",
+     "role": "1584240521117962280",
+     "channel": "1584240970000764979",
+     "aliases": []
+    },
+    {
+     "name": "HC Davos",
+     "slug": "hc-davos",
+     "emoji": "⛷️",
+     "color": "#003F87",
+     "role": "1584240523286159480",
+     "channel": "1584240972848439449",
+     "aliases": []
+    },
+    {
+     "name": "EHC Biel-Bienne",
+     "slug": "ehc-biel-bienne",
+     "emoji": "🔴",
+     "color": "#E30613",
+     "role": "1584240525542690846",
+     "channel": "1584240976770371776",
+     "aliases": []
+    }
+   ]
+  },
+  "SL": {
+   "name": "Swiss League",
+   "flag": "🇨🇭",
+   "full": "Swiss League (Schweiz)",
+   "role": "1584240527736442901",
+   "channels": {
+    "news": "1584240983812612260",
+    "plan": "1584240986211618877",
+    "res": "1584240988896108597",
+    "stats": "1584240991685320855",
+    "talk": "1584240993451118684",
+    "stream": "1584240995531362304"
+   },
+   "sofascore_id": null,
+   "news_lang": "de",
+   "youtube": [],
+   "feeds": [],
+   "teams": [
+    {
+     "name": "EHC Basel",
+     "slug": "ehc-basel",
+     "emoji": "🦈",
+     "color": "#E30613",
+     "role": "1584240529703571599",
+     "channel": "1584241004125618377",
+     "aliases": []
+    },
+    {
+     "name": "EHC Arosa",
+     "slug": "ehc-arosa",
+     "emoji": "🏔️",
+     "color": "#00428E",
+     "role": "1584240533440565289",
+     "channel": "1584241006549798912",
+     "aliases": []
+    },
+    {
+     "name": "GCK Lions",
+     "slug": "gck-lions",
+     "emoji": "🦁",
+     "color": "#00468B",
+     "role": "1584240536062140579",
+     "channel": "1584241008546156686",
+     "aliases": []
+    },
+    {
+     "name": "EHC Chur",
+     "slug": "ehc-chur",
+     "emoji": "🐐",
+     "color": "#1A1A1A",
+     "role": "1584240537832136815",
+     "channel": "1584241011096424448",
+     "aliases": []
+    },
+    {
+     "name": "HC La Chaux-de-Fonds",
+     "slug": "hc-la-chaux-de-fonds",
+     "emoji": "🐝",
+     "color": "#FFCC00",
+     "role": "1584240540453437491",
+     "channel": "1584241013210222686",
+     "aliases": []
+    },
+    {
+     "name": "HC Sierre",
+     "slug": "hc-sierre",
+     "emoji": "☀️",
+     "color": "#E30613",
+     "role": "1584240541946609796",
+     "channel": "1584241016368529438",
+     "aliases": []
+    },
+    {
+     "name": "EHC Visp",
+     "slug": "ehc-visp",
+     "emoji": "🔴",
+     "color": "#E30613",
+     "role": "1584240545180557515",
+     "channel": "1584241019807867011",
+     "aliases": []
+    },
+    {
+     "name": "EHC Olten",
+     "slug": "ehc-olten",
+     "emoji": "🐭",
+     "color": "#FFCC00",
+     "role": "1584240547571175595",
+     "channel": "1584241022588944424",
+     "aliases": []
+    },
+    {
+     "name": "Bellinzona Snakes",
+     "slug": "bellinzona-snakes",
+     "emoji": "🐍",
+     "color": "#00843D",
+     "role": "1584240550503260400",
+     "channel": "1584241028616163369",
+     "aliases": []
+    },
+    {
+     "name": "HC Thurgau",
+     "slug": "hc-thurgau",
+     "emoji": "🍎",
+     "color": "#00843D",
+     "role": "1584240552746946720",
+     "channel": "1584241035666522202",
+     "aliases": []
+    }
+   ]
+  }
+ }
+}
