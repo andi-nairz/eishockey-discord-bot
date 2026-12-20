@@ -308,8 +308,8 @@
 "t": 1797784608.583879
 },
 "NHL:2026020576": {
-"s": "live",
-"t": 1797789986.471418
+"s": "final",
+"t": 1797799087.913169
 },
 "NHL:2026020577": {
 "s": "final",
@@ -461,7 +461,7 @@
 "live:ICE:2026-12-20": "1584249580940165142",
 "live:ICE:2026-12-20:sig": "✅ 🦅 FTC Ferencváros **5 : 6** 🦅 EC VSV\n✅ 🔵 Fehérvár AV19 **1 : 5** 🐺 HC Pustertal\n✅ 🏛️ Vienna Capitals **4 : 3** 🐂 EC Red Bull Salzburg\n✅ 😈 HC Milano **1 : 2** (n. V.) 9️⃣ Graz99ers\n✅ 🖤 Black Wings Linz **4 : 3** (n. P.) 🦈 HC TWK Innsbruck\n✅ 🔴 EC KAC **1 : 5** 🧭 Pioneers Vorarlberg\n✅ 🦊 HCB Südtirol **2 : 5** 🐉 HK Olimpija Ljubljana",
 "live:NHL:2026-12-20": "1584249579363373249",
-"live:NHL:2026-12-20:sig": "✅ 🪶 Chicago Blackhawks **2 : 5** 🏛️ Ottawa Senators\n🔴 🐻 Boston Bruins **1 : 4**  `3. Drittel 02:31` 🟠 Philadelphia Flyers\n⏳ Red Wings `23:00` ⚡ Tampa Bay Lightning\n⏳ Jets `23:00` Stars",
+"live:NHL:2026-12-20:sig": "✅ 🪶 Chicago Blackhawks **2 : 5** 🏛️ Ottawa Senators\n✅ 🐻 Boston Bruins **1 : 4** 🟠 Philadelphia Flyers\n⏳ Red Wings `23:00` ⚡ Tampa Bay Lightning\n⏳ Jets `23:00` Stars",
 "live:SL:2026-12-20": "1584249584119586978",
 "live:SL:2026-12-20:sig": "✅ 🦁 GCK Lions **0 : 2** 🦈 EHC Basel\n✅ ☀️ HC Sierre **4 : 3** (n. P.) 🐭 EHC Olten\n✅ 🐍 Bellinzona Snakes **3 : 5** 🐝 HC La Chaux-de-Fonds\n✅ 🔴 EHC Visp **1 : 0** 🐐 EHC Chur",
 "score:DEL2:1818326": "3:2",
