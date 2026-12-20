@@ -128,7 +128,7 @@ def hook(channel):
     return HOOKS[channel]
 
 
-def send(channel, content=None, embed=None, kind=None):
+def send(channel, content=None, embed=None, kind=None, embeds=None):
     global posted
     if full():
         return None
@@ -137,6 +137,8 @@ def send(channel, content=None, embed=None, kind=None):
         body["content"] = content[:2000]
     if embed:
         body["embeds"] = [embed]
+    if embeds:
+        body["embeds"] = embeds[:10]
     m = None
     h = hook(channel) if (kind and not DRY) else None
     if h:
@@ -814,6 +816,165 @@ def commit_state():
             sh("git pull --rebase -X ours && git push")
 
 
+
+# ---------------------------------------------------------------- Top-Spieler / MVP
+def ep_url(name):
+    return "https://www.eliteprospects.com/search/player?q=" + urllib.parse.quote(name)
+
+
+def mvp_embed(icon, title, p, value_txt, text, color, thumb=None, team_line=""):
+    e = {"title": f"{icon} {title}", "color": color,
+         "description": f"**[{p['n']}]({ep_url(p['n'])})**{team_line}\n{value_txt}\n\n{text}\n\n"
+                        f"🔎 [Profil auf Eliteprospects]({ep_url(p['n'])})"}
+    if thumb:
+        e["thumbnail"] = {"url": thumb}
+    return e
+
+
+def top_list(players, key, n=5):
+    rows = sorted(players, key=lambda x: (-x[key], -x["g"], x["n"]))[:n]
+    medals = ["🥇", "🥈", "🥉", "4.", "5."]
+    return "\n".join(f"{medals[i]} [{r['n']}]({ep_url(r['n'])}) – {r['t']} · **{r[key]}**" for i, r in enumerate(rows))
+
+
+def post_mvp(lk, players, day_players, thumbs, stand):
+    lg = CFG["leagues"][lk]
+    ch = lg["channels"].get("mvp")
+    if not ch or not players:
+        return
+    for x in players:
+        x["p"] = x["g"] + x["a"]
+    best = max(players, key=lambda x: (x["p"], x["g"]))
+    gs = max(players, key=lambda x: (x["g"], x["p"]))
+    ast = max(players, key=lambda x: (x["a"], x["p"]))
+    tl = lambda x: f"  ·  {fmt_team(lk, x['t'])}"
+    embeds = [
+        {"title": f"⭐ Top-Spieler {lg['flag']} {lg['name']} – Stand {stand}", "color": 0xF4C430,
+         "description": "Die besten Scorer der Saison – nach jedem Spieltag neu. "
+                        "Namen anklicken = Eliteprospects-Profil.",
+         "fields": [{"name": "🏆 Top 5 Scorer (Punkte)", "value": top_list(players, "p")[:1024], "inline": False},
+                    {"name": "🎯 Top 5 Torschützen", "value": top_list(players, "g")[:1024], "inline": False},
+                    {"name": "🅰️ Top 5 Vorlagengeber", "value": top_list(players, "a")[:1024], "inline": False}]},
+        mvp_embed("👑", "MVP – Topscorer", best, f"**{best['p']} Punkte** ({best['g']} Tore, {best['a']} Vorlagen)",
+                  f"{best['n']} führt die Scorerliste der {lg['name']} an und ist damit aktuell der wertvollste Spieler der Liga.",
+                  0xF4C430, thumbs.get(best["n"]) or thumbs.get(best["t"]), tl(best)),
+        mvp_embed("🎯", "Bester Torschütze", gs, f"**{gs['g']} Tore**",
+                  f"Niemand hat in der {lg['name']} öfter getroffen als {gs['n']}.", 0xE63946,
+                  thumbs.get(gs["n"]) or thumbs.get(gs["t"]), tl(gs)),
+        mvp_embed("🅰️", "Bester Vorlagengeber", ast, f"**{ast['a']} Vorlagen**",
+                  f"{ast['n']} ist der beste Vorbereiter der {lg['name']}.", 0x1D6FB8,
+                  thumbs.get(ast["n"]) or thumbs.get(ast["t"]), tl(ast)),
+    ]
+    if day_players:
+        for x in day_players:
+            x["p"] = x["g"] + x["a"]
+        d = max(day_players, key=lambda x: (x["p"], x["g"]))
+        if d["p"] > 0:
+            embeds.append(mvp_embed("🔥", "Spieler des Spieltags", d, f"**{d['p']} Punkte** heute ({d['g']} Tore, {d['a']} Vorlagen)",
+                                    f"{d['n']} war am Spieltag der auffälligste Scorer.", 0xFF8C00,
+                                    thumbs.get(d["n"]) or thumbs.get(d["t"]), tl(d)))
+    send(ch, embeds=embeds, kind="stats")
+
+
+def run_mvp_nhl():
+    st = S.setdefault("mvp", {}).setdefault("NHL", {})
+    today = NOW.astimezone(TZ).date().isoformat()
+    if st.get("posted") == today or NOW.astimezone(TZ).hour < 9:
+        return
+    r = get("https://api-web.nhle.com/v1/skater-stats-leaders/current?categories=points,goals,assists&limit=50", headers={})
+    if not r:
+        return
+    d = r.json()
+    pl, thumbs = {}, {}
+    for cat, key in (("points", "p"), ("goals", "g"), ("assists", "a")):
+        for x in d.get(cat, []):
+            n = f"{x['firstName']['default']} {x['lastName']['default']}"
+            t = f"{x.get('teamName', {}).get('default', '')}"
+            team = next((tt["name"] for tt in CFG["leagues"]["NHL"]["teams"] if t and t in tt["name"]), t)
+            e = pl.setdefault(n, {"n": n, "t": team, "g": 0, "a": 0, "pp": None})
+            if key == "p":
+                e["pp"] = x["value"]
+            else:
+                e[key] = x["value"]
+            thumbs[n] = x.get("headshot")
+    players = list(pl.values())
+    for x in players:   # fehlende Werte aus Punkten ergänzen
+        if x["pp"] is not None and x["g"] + x["a"] < x["pp"]:
+            if x["a"] == 0:
+                x["a"] = x["pp"] - x["g"]
+            elif x["g"] == 0:
+                x["g"] = x["pp"] - x["a"]
+    post_mvp("NHL", players, None, thumbs, NOW.astimezone(TZ).strftime("%d.%m.%Y"))
+    st["posted"] = today
+
+
+LS_IMG = "https://lsm-static-prod.livescore.com/medium/"
+
+
+def run_mvp_europe(lk):
+    lg = CFG["leagues"][lk]
+    path = lg.get("livescore")
+    if not path or not lg["channels"].get("mvp"):
+        return
+    st = S.setdefault("mvp", {}).setdefault(lk, {"done": [], "p": {}, "day": {}})
+    r = get(f"{LS}/stage/hockey/{path}/0?MD=1")
+    if not r:
+        return
+    events = [e for s in r.json().get("Stages", []) for e in s.get("Events", [])]
+    thumbs = {}
+    for ev in events:
+        for k in ("T1", "T2"):
+            t = (ev.get(k) or [{}])[0]
+            if t.get("Img"):
+                thumbs[t["Nm"]] = LS_IMG + t["Img"]
+    done = set(st["done"])
+    finished = [e for e in events if e.get("Epr") == 2]
+    todo = [e for e in finished if e["Eid"] not in done]
+    today = NOW.astimezone(TZ).date()
+    budget = 80
+    for ev in todo[:budget]:
+        rr = get(f"{LS}/incidents/hockey/{ev['Eid']}?locale=en&MD=1", headers={})
+        time.sleep(0.15)
+        if not rr:
+            continue
+        names = {1: (ev.get("T1") or [{}])[0].get("Nm", ""), 2: (ev.get("T2") or [{}])[0].get("Nm", "")}
+        day = ls_time(ev["Esd"]).astimezone(TZ).date().isoformat()
+        for per, groups in (rr.json().get("Incs") or {}).items():
+            if per not in ("10", "11", "12", "13"):   # 14+ = Penaltyschießen (zählt nicht)
+                continue
+            for gr in groups:
+                subs = gr.get("Incs")
+                if not subs:
+                    continue
+                team = names.get(gr.get("Nm"), "")
+                for i in subs:
+                    n = i.get("Pn")
+                    if not n:
+                        continue
+                    key = "a" if i.get("IT") in (63, 64) else "g"
+                    for bucket in (st["p"], st["day"].setdefault(day, {})):
+                        e = bucket.setdefault(n, {"n": n, "t": team, "g": 0, "a": 0})
+                        e["t"] = team
+                        e[key] += 1
+        st["done"].append(ev["Eid"])
+    # nur die letzten 10 Spieltage merken
+    for k in sorted(st["day"])[:-10]:
+        del st["day"][k]
+    if len(todo) > budget:
+        log("MVP", lk, "holt noch", len(todo) - budget, "Spiele nach")
+        return
+    # Posten, wenn heute gespielt wurde und alle Spiele des Tages beendet sind (bzw. beim ersten Mal sofort)
+    todays = [e for e in events if ls_time(e["Esd"]).astimezone(TZ).date() == today]
+    tkey = today.isoformat()
+    first = not st.get("posted")
+    if first or (todays and all(e.get("Epr") == 2 for e in todays) and st.get("posted") != tkey):
+        lastday = tkey if todays else (sorted(st["day"])[-1] if st["day"] else None)
+        dayp = list(st["day"].get(lastday, {}).values()) if lastday else None
+        post_mvp(lk, [dict(v) for v in st["p"].values()], [dict(v) for v in dayp] if dayp else None, thumbs,
+                 NOW.astimezone(TZ).strftime("%d.%m.%Y"))
+        st["posted"] = tkey
+
+
 # ---------------------------------------------------------------- main
 def main():
     global NOW
@@ -821,7 +982,8 @@ def main():
     if DRY:
         log("TESTLAUF ohne Posten (DISCORD_TOKEN fehlt oder DRY_RUN=1)")
     steps = [("NHL", run_nhl)] + [(lk, (lambda k=lk: run_livescore(k))) for lk in ("DEL", "DEL2", "ICE", "NL", "SL")] + \
-            [("Highlights", run_highlights), ("News", run_news)]
+            [("Highlights", run_highlights), ("News", run_news), ("MVP-NHL", run_mvp_nhl)] + \
+            [("MVP-" + lk, (lambda k=lk: run_mvp_europe(k))) for lk in ("DEL", "DEL2", "ICE", "NL", "SL")]
     only = os.environ.get("ONLY")
     for name, fn in steps:
         if only and name not in only.split(","):
