@@ -48,12 +48,12 @@
 "t": 1797784608.583879
 },
 "DEL2:1818328": {
-"s": "live",
-"t": 1797784608.583879
+"s": "final",
+"t": 1797790803.80222
 },
 "DEL2:1818330": {
-"s": "live",
-"t": 1797784608.583879
+"s": "final",
+"t": 1797790803.80222
 },
 "DEL2:1818332": {
 "s": "live",
@@ -455,13 +455,13 @@
 "initialized": true,
 "msgs": {
 "live:DEL2:2026-12-20": "1584249582295060514",
-"live:DEL2:2026-12-20:sig": "✅ 🐺 Kassel Huskies **5 : 1** 🏴‍☠️ Eispiraten Crimmitschau\n✅ 🦁 Dresdner Eislöwen **3 : 2** ⚙️ Bietigheim Steelers\n🔴 ⭐ Ravensburg Towerstars **1 : 4**  `P3` 🔴 EC Bad Nauheim\n🔴 🦊 Lausitzer Füchse **5 : 3**  `P3` 🪶 Memmingen Indians\n🔴 🐂 Starbulls Rosenheim **3 : 1**  `P3` 🔴 Düsseldorfer EG\n🔴 😈 Blue Devils Weiden **1 : 0**  `live` 🐻‍❄️ Eisbären Regensburg\n🔴 🐺 EHC Freiburg **0 : 1**  `live` 🏰 EV Landshut",
+"live:DEL2:2026-12-20:sig": "✅ 🐺 Kassel Huskies **5 : 1** 🏴‍☠️ Eispiraten Crimmitschau\n✅ 🦁 Dresdner Eislöwen **3 : 2** ⚙️ Bietigheim Steelers\n✅ ⭐ Ravensburg Towerstars **1 : 4** 🔴 EC Bad Nauheim\n✅ 🦊 Lausitzer Füchse **5 : 3** 🪶 Memmingen Indians\n🔴 🐂 Starbulls Rosenheim **3 : 1**  `P3` 🔴 Düsseldorfer EG\n🔴 😈 Blue Devils Weiden **1 : 0**  `live` 🐻‍❄️ Eisbären Regensburg\n🔴 🐺 EHC Freiburg **0 : 1**  `live` 🏰 EV Landshut",
 "live:DEL:2026-12-20": "1584249580017557597",
-"live:DEL:2026-12-20:sig": "✅ 🐆 Augsburger Panther **3 : 2** (n. V.) 🐧 Fischtown Pinguins\n✅ 🐻‍❄️ Eisbären Berlin **3 : 4** 🐆 ERC Ingolstadt\n✅ 🦈 Kölner Haie **2 : 1** (n. V.) 🦅 Adler Mannheim\n✅ 🐂 EHC Red Bull München **2 : 0** 🐧 Krefeld Pinguine\n✅ 🐯 Nürnberg Ice Tigers **4 : 2** 🐅 Straubing Tigers\n✅ 🪽 Schwenninger Wild Wings **4 : 2** 🐓 Iserlohn Roosters\n🔴 🦁 Löwen Frankfurt **1 : 0**  `P1` 🐻 Grizzlys Wolfsburg",
+"live:DEL:2026-12-20:sig": "✅ 🐆 Augsburger Panther **3 : 2** (n. V.) 🐧 Fischtown Pinguins\n✅ 🐻‍❄️ Eisbären Berlin **3 : 4** 🐆 ERC Ingolstadt\n✅ 🦈 Kölner Haie **2 : 1** (n. V.) 🦅 Adler Mannheim\n✅ 🐂 EHC Red Bull München **2 : 0** 🐧 Krefeld Pinguine\n✅ 🐯 Nürnberg Ice Tigers **4 : 2** 🐅 Straubing Tigers\n✅ 🪽 Schwenninger Wild Wings **4 : 2** 🐓 Iserlohn Roosters\n🔴 🦁 Löwen Frankfurt **1 : 1**  `P1` 🐻 Grizzlys Wolfsburg",
 "live:ICE:2026-12-20": "1584249580940165142",
-"live:ICE:2026-12-20:sig": "✅ 🦅 FTC Ferencváros **5 : 6** 🦅 EC VSV\n✅ 🔵 Fehérvár AV19 **1 : 5** 🐺 HC Pustertal\n✅ 🏛️ Vienna Capitals **4 : 3** 🐂 EC Red Bull Salzburg\n✅ 😈 HC Milano **1 : 2** (n. V.) 9️⃣ Graz99ers\n🔴 🖤 Black Wings Linz **3 : 3**  `P3` 🦈 HC TWK Innsbruck\n🔴 🔴 EC KAC **1 : 4**  `P3` 🧭 Pioneers Vorarlberg\n🔴 🦊 HCB Südtirol **0 : 2**  `P2` 🐉 HK Olimpija Ljubljana",
+"live:ICE:2026-12-20:sig": "✅ 🦅 FTC Ferencváros **5 : 6** 🦅 EC VSV\n✅ 🔵 Fehérvár AV19 **1 : 5** 🐺 HC Pustertal\n✅ 🏛️ Vienna Capitals **4 : 3** 🐂 EC Red Bull Salzburg\n✅ 😈 HC Milano **1 : 2** (n. V.) 9️⃣ Graz99ers\n🔴 🖤 Black Wings Linz **3 : 3**  `P3` 🦈 HC TWK Innsbruck\n🔴 🔴 EC KAC **1 : 4**  `P3` 🧭 Pioneers Vorarlberg\n🔴 🦊 HCB Südtirol **1 : 4**  `P2` 🐉 HK Olimpija Ljubljana",
 "live:NHL:2026-12-20": "1584249579363373249",
-"live:NHL:2026-12-20:sig": "✅ 🪶 Chicago Blackhawks **2 : 5** 🏛️ Ottawa Senators\n🔴 🐻 Boston Bruins **0 : 0**  `1. Drittel 15:21` 🟠 Philadelphia Flyers\n⏳ Red Wings `23:00` ⚡ Tampa Bay Lightning\n⏳ Jets `23:00` Stars",
+"live:NHL:2026-12-20:sig": "✅ 🪶 Chicago Blackhawks **2 : 5** 🏛️ Ottawa Senators\n🔴 🐻 Boston Bruins **0 : 0**  `1. Drittel 12:43` 🟠 Philadelphia Flyers\n⏳ Red Wings `23:00` ⚡ Tampa Bay Lightning\n⏳ Jets `23:00` Stars",
 "live:SL:2026-12-20": "1584249584119586978",
 "live:SL:2026-12-20:sig": "✅ 🦁 GCK Lions **0 : 2** 🦈 EHC Basel\n✅ ☀️ HC Sierre **4 : 3** (n. P.) 🐭 EHC Olten\n✅ 🐍 Bellinzona Snakes **3 : 5** 🐝 HC La Chaux-de-Fonds\n✅ 🔴 EHC Visp **1 : 0** 🐐 EHC Chur",
 "score:DEL2:1818326": "3:2",
@@ -472,14 +472,14 @@
 "score:DEL2:1818337": "1:0",
 "score:DEL:1807793": "2:0",
 "score:DEL:1807795": "4:2",
-"score:DEL:1807803": "1:0",
+"score:DEL:1807803": "1:1",
 "score:DEL:1807809": "4:2",
 "score:ICE:1856846": "5:6",
 "score:ICE:1856851": "4:3",
 "score:ICE:1856852": "1:2",
 "score:ICE:1856857": "3:3",
 "score:ICE:1856861": "1:4",
-"score:ICE:1856862": "0:2",
+"score:ICE:1856862": "1:4",
 "score:ICE:1856864": "1:5",
 "score:NHL:2026020576": "0:0",
 "score:SL:1820195": "0:2",
