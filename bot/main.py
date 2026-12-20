@@ -792,6 +792,9 @@ def loop():
     global posted, FIRST_RUN
     minutes = float(os.environ.get("RUN_MINUTES", "0"))
     end = time.time() + minutes * 60
+    if minutes > 0:
+        import assistant  # Klick-Menüs in #team-auswahl (nur im Dauerbetrieb)
+        assistant.start(S.setdefault("assistant", {}))
     last_full = 0
     last_save = time.time()
     while True:
