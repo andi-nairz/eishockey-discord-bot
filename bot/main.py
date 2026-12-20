@@ -375,7 +375,9 @@ def post_transfer(it, lg):
     e["title"] = "🔁 " + e["title"]
     e["description"] = ("👤 " + " · ".join(links)) if links else "👤 Spielerprofil: [Eliteprospects-Suche](https://www.eliteprospects.com/search)"
     role = CFG["roles"].get("transfer")
-    send(CFG["channels"]["tr"], content=f"<@&{role}>" if role else None, embed=e, kind="transfer")
+    # Transfer-Meldungen pro Liga (Fallback: allgemeiner Transfer-Kanal)
+    send(lg["channels"].get("tr") or CFG["channels"]["tr"], content=f"<@&{role}>" if role else None, embed=e,
+         kind="transfer")
 
 
 # ---------------------------------------------------------------- youtube highlights
