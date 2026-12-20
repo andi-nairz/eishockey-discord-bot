@@ -1,0 +1,519 @@
+{
+"daily": {
+"plan:DEL2:2026-12-20": "1",
+"plan:DEL:2026-12-20": "1",
+"plan:ICE:2026-12-20": "1",
+"plan:NHL:2026-12-20": "1",
+"plan:NL:2026-12-20": "1",
+"plan:SL:2026-12-20": "1"
+},
+"games": {
+"DEL2:1818304": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL2:1818306": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL2:1818307": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL2:1818312": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL2:1818314": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL2:1818316": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL2:1818325": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL2:1818326": {
+"s": "live",
+"t": 1797784608.583879
+},
+"DEL2:1818327": {
+"s": "live",
+"t": 1797784608.583879
+},
+"DEL2:1818328": {
+"s": "live",
+"t": 1797784608.583879
+},
+"DEL2:1818330": {
+"s": "live",
+"t": 1797784608.583879
+},
+"DEL2:1818348": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL2:1818356": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL2:1818359": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL2:1818360": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL2:1818361": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL2:1818369": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL2:1818373": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807788": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807791": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807793": {
+"s": "live",
+"t": 1797784608.583879
+},
+"DEL:1807794": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807795": {
+"s": "live",
+"t": 1797784608.583879
+},
+"DEL:1807808": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807809": {
+"s": "live",
+"t": 1797784608.583879
+},
+"DEL:1807810": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807812": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807813": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807815": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807816": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807817": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807818": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807819": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807820": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807821": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807825": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807828": {
+"s": "final",
+"t": 1797784608.583879
+},
+"DEL:1807829": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856734": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856810": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856811": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856813": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856818": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856820": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856822": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856824": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856827": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856837": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856842": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856844": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856846": {
+"s": "live",
+"t": 1797784608.583879
+},
+"ICE:1856848": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856850": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856851": {
+"s": "live",
+"t": 1797784608.583879
+},
+"ICE:1856852": {
+"s": "live",
+"t": 1797784608.583879
+},
+"ICE:1856853": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1856857": {
+"s": "live",
+"t": 1797784608.583879
+},
+"ICE:1856861": {
+"s": "live",
+"t": 1797784608.583879
+},
+"ICE:1856864": {
+"s": "live",
+"t": 1797784608.583879
+},
+"ICE:1856930": {
+"s": "final",
+"t": 1797784608.583879
+},
+"ICE:1857464": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NHL:2026020567": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NHL:2026020568": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NHL:2026020569": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NHL:2026020570": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NHL:2026020571": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NHL:2026020572": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NHL:2026020573": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NHL:2026020574": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NHL:2026020575": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NHL:2026020577": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791223": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791224": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791225": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791226": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791228": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791230": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791231": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791232": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791233": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791234": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791235": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791236": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791238": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791241": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791242": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791248": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791251": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791258": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791259": {
+"s": "final",
+"t": 1797784608.583879
+},
+"NL:1791261": {
+"s": "final",
+"t": 1797784608.583879
+},
+"SL:1820185": {
+"s": "final",
+"t": 1797784608.583879
+},
+"SL:1820186": {
+"s": "final",
+"t": 1797784608.583879
+},
+"SL:1820187": {
+"s": "final",
+"t": 1797784608.583879
+},
+"SL:1820188": {
+"s": "final",
+"t": 1797784608.583879
+},
+"SL:1820189": {
+"s": "final",
+"t": 1797784608.583879
+},
+"SL:1820190": {
+"s": "final",
+"t": 1797784608.583879
+},
+"SL:1820192": {
+"s": "final",
+"t": 1797784608.583879
+},
+"SL:1820193": {
+"s": "final",
+"t": 1797784608.583879
+},
+"SL:1820194": {
+"s": "final",
+"t": 1797784608.583879
+},
+"SL:1820195": {
+"s": "live",
+"t": 1797784608.583879
+},
+"SL:1820196": {
+"s": "live",
+"t": 1797784608.583879
+},
+"SL:1820197": {
+"s": "live",
+"t": 1797784608.583879
+},
+"SL:1820198": {
+"s": "live",
+"t": 1797784608.583879
+},
+"SL:1820218": {
+"s": "final",
+"t": 1797784608.583879
+}
+},
+"initialized": true,
+"msgs": {
+"table:DEL": "1584248258749014120",
+"table:DEL2": "1584248274640961649",
+"table:ICE": "1584248294916366458",
+"table:NHL": "1584248239975309385",
+"table:NL": "1584248297420226743",
+"table:SL": "1584248307117723839"
+},
+"seen": {
+"n:https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc2I3MGRSMFNweTdsTURhSFozbDBvaTMtWm8yU2JWN0FSbHUzMG43SVFzeFdzYWtOc1Z2V0NzRzVDQzl1SktxZUpwY0hZSktuOHVJd1B5Y01qSW5GN1ZnanowemFnOHNvTjlzSWxIRjJVRDNpRkVwYW5YcUxHYzZERXB5T05UZThmcWx2SWtCYnlHS1A0VG9zQlNHakdiX09YSElsTS11aWh2ZEpzdjl3TmtwRkdnSUNzR1ZWbEE2c0VQV2tqd2o5ek42OTRjQzk2QVNF?oc=5graz99ers": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMi0wFBVV95cUxQREMxcFVvd3NzbTVrQk5LX1pVVlJCSVBXd1ZkbVBiUFpUY0ZBbS1BaVoxcGtyeDhfM2lOWm5SWlh0cENLSkdKcldLeWxkaE8wS1RubTR4RG9OWk5rNWRzM3piRm5QQmFjV3NYakZDR0VkYklpcUc5cWstenBiRHJRM1h1VzlCaU1TWHlwOU13b1NSSnR2VFc1LTJEQTZmdHRZZnFNS01OaXEwUFA0SFdzUnhMaWdBWnJneEZ5X2pDLWdGdGFFenVYejNYNDNLeXEwZmtZ?oc=5ec-bad-nauheim": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOGd2eHVibGVTMGNScnFyUTlNUnlIWEhpZjI2STlEdHJPaUpkUXRjX3hpQ2xhT3lDanBUemVCWlZJTEt6aDF0Zjd6cmJPYkFfT0NpQmdGWXYzQThrN1hNQVp4cVJYOFFrNHBybG1tRGJfbGhfYkhpUFNxWEl6OEJ0emRSYWliX0JQNEdBQnZFQUJiQlNFVTVZSldWOVBuT2ZSYVNoYjZMa2FGeXRCaS1Gc0lQSGEwbE1NcHk1WktDZktoYVcyeVhBV3M5TWdSdzg4N0FmclFZSl94d00?oc=5": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd0JaZ05yWnV6RHUtcE5wdEtiTW85bm9TVzhHMzM0N1d5WW8xcDlBaWhfZHZ4LXFYaXVONmNwajNHcnQzaW9aNENLbUhWR3QxU1RxSGRzeUtaanRqVXNnY2FNdTh0cXl5c183TmRQSEJKcndPWnRaM05zVlowVFNfNXpwa1N2TURjMkRsN1dEUFhrVlliTGtoVkVUb0lYRmoxcFRnRzdQMlh6bDR2UkdVaUVyOUhJNjdEdVlFdjI0LVZoM3p4RDhHT3Ntemxvc0MtOFFERlA5YTBRT25H?oc=5ehc-freiburg": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeHQ2Q3Ntc1h6UkZUVUJWaldhQmN4dW9PeWhOM1dyMkdlOUJUaGFVbVViTGl1Tjl0R3dESUNoUWozTDNXZXlLdmZkdU9wOWR4ODBQdHdaU21DbGxOVC1pOU5DeTcxMFVadWhCb09JTkswSEpWVGFmYXE1cmc3eGJlM3lTeG1Vd2I5eDNPbWlsX0tHZ1N6djdCMDl0eXhscG41Wnp5ZEI3M0FnWDhuSThZX3BvQUZTM0VJUndfak8tWWpUbnlpbGs2VmhpYS10ZXJVaWxKcFlGYUNPSTlITW8tREJUS29tdw?oc=5": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeHQ2Q3Ntc1h6UkZUVUJWaldhQmN4dW9PeWhOM1dyMkdlOUJUaGFVbVViTGl1Tjl0R3dESUNoUWozTDNXZXlLdmZkdU9wOWR4ODBQdHdaU21DbGxOVC1pOU5DeTcxMFVadWhCb09JTkswSEpWVGFmYXE1cmc3eGJlM3lTeG1Vd2I5eDNPbWlsX0tHZ1N6djdCMDl0eXhscG41Wnp5ZEI3M0FnWDhuSThZX3BvQUZTM0VJUndfak8tWWpUbnlpbGs2VmhpYS10ZXJVaWxKcFlGYUNPSTlITW8tREJUS29tdw?oc=5duesseldorfer-eg": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ3BPa2dJRkdGNkh4ZnVfZnp4LXNNdDdib3dRR1FvdndoSUtGdDkyMXdlZUluMDRFeGV5bzA0ajF4SzZHUE1sbjRQZ19MdEpfZDdkVEg4THNsaWVNMHpqajVmeGlfQU9Fa3JkV3FvQlhyNmlCUHRxQ0JVOWpxbUlWMlpYLXhqWUZaN0JIX0prQ00tTkwydTN5RUdKSDBYX1F5Q0Y3QUhiSzBBZHU5OHlSWlpWZzJmTVZ1TlRhUjJxUVAtblRwMHNqRmlBNnRrd2RDelpEVGJtVlZoT2w5WmN2aEdRb1A2cG8?oc=5ravensburg-towerstars": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMiakFVX3lxTFB3Zk5sbHBMdWRMWHA1Q2NsTFZBalhCS0JYdTYyUUZMSkp6ZVlNRl81eUNFTnNWOEQ5WWhnOU5oUEFlUkdjUjZHek03di1sOTVJN0hqZEJiYUZXeHFwSUlwVDBjWGJCMHFXSFE?oc=5starbulls-rosenheim": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMib0FVX3lxTE1KOVZqUmJoeEdtUWFRUVhBQnQzOGRnZGJVWllteTRwZVg3eFUtZHdjaHRpQUd2aUR3SGEwaWVhWDRRTVpCdEptWWVPMS1XbEtOLXRnajlQODJTU21jTTgydTFCUGJHb1dtcXNMMnJvOA?oc=5ec-red-bull-salzburg": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMibEFVX3lxTE9lYzZuOVBMWTRtRDAydThCcHh2MzlWN0tZZ0ZuRmNEQlBNSDVTTW1pTXBBdjg5X3VGbmJ1aFF1S2tZNl9wWFk3cXlMRk1TZ0ZyZ1NDM2RRM1Rob0JQaFU1VFBLNVlfWTd2cWg2aQ?oc=5eisbaeren-regensburg": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMidkFVX3lxTE9FTmUyVEFPOFlBYVI3clVQUnZ2SGpqbXdPdmdkZ09NLUxFMGoycC1hXy1pRlJ0UUNwOGd2NjNsUVJ5R0xmTUFQbDJMNnVCbkhxX3cxNUxqS1FaOUcwanZDQ1NmYU5FQnBsRElINlB3ek1CbUVjQmc?oc=5ev-landshut": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMidkFVX3lxTFAyNVpFSjQzMzFXc21mbGRYZWpQcjZLV2JpVlVrMGJFOU44dno0NHBuYW0zWG9DWGNONnBhNVF4YlFQbkNBb0xNNTdwMEV4SWtuRUpsdk9Ic2JaeVB1RFpCdHk1VGl6NWQzWi1SdE1MQ3RNMnBuSVE?oc=5erc-ingolstadt": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMie0FVX3lxTE14Yi01ajhPRmJQZ2NJVGR3bHhlcDlIRFoxMHF4RnNjLWpaZjVBNldKUnVIWnlrYjRtMlExVUVfd28tQm5QZGJoYUw2YWpOZER3N1ZkeWtROFJ5anZkYWktSkdxZFM5MzVTTEU2V0x4SHFEUVJEdTJBMDl4Yw?oc=5ec-kac": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMiggFBVV95cUxQVDNHUTVkenJuenYtVkZ1RzJ3OFpOX05pMlhTSXk1QU9EU2lSQ0ZHcFRUV1dlLU5lc0s2TW9KNDJuVl9pNGk3dnB5TUxRS09KNmxWb1dSR0V5SUFadmdUcDZuN0szR3dMUkU0RkxWNlVHc3dGbVhZc2N0am1oRGNDazh3?oc=5ec-vsv": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMihgJBVV95cUxQRXB6ZFZaNXdDdTltVjVRRDFxckNwbERxTHZKc1pYUTh0alRXZ3VIMUVDQmpSUDlwOWg1NkZOdnl3SWZyZ0xpckdoRlE3QmZSWTZLZjVwWFZ6RjZfTjZoLUpzWHh5WTNvZnhsWUdhaml2TG9RN1A5bDFYTmY3cFU3bWtYWmI1WlZnUUJLdzQzS1dCeGFqLXJVV2xpem4tLVQwcGtPNUV2QWlGMXhXY1l3OVhJVVVBQWpjUTA5UmFuSlBuMnYxRnhhNEV4RFZRUlZmVGkwZmVqdjZUdFBPM0hnMXVEY1ZWbURVTFBCSUlzSkVJRGxSM3BFVjdxUU5wYkp5ZGFlV2hn?oc=5eispiraten-crimmitschau": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeC1jLXFBZldDWm9jSnltT3dUVVRDNlBfVHdwRDVDY3ZxdG5TdUs4eGN4WmxXMW5jWkc3UVNQSmExWS1HS0N3a0EzVWRjMEJjYkNhQ19VZWtvUnNyNFdLR0Y3TXdsM1Z2dDFRbHBzVmFiM3hKSHFFYTY5a1VFSHJieHhDTDhYTEw4a0xr?oc=5fischtown-pinguins": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0JVcTNwbk5DeW0ySGNqSVZZck5XcFVqZDhMNUMwNHVvTWItNzIzY0paaUZDRzFMXzVRN2R5eEh0RmVVSVBqSjk5a1ItMWttTjRKODZGdFJWZFVjR3RsYU9ZcXF1WkdWenQ3LWRrNUE2YkdoeU5Ddkpwa3VsNDJjT3ZTTGhLZ1ZJYm1adg?oc=5nuernberg-ice-tigers": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMijwJBVV95cUxQTFdDc1hJaUxuMm40eEJPbEtnLTNLTGh0OVdZemxheVM1OFZHMzgwU0pXR3kzcmxTek1IdVFCc2FvVTAxcUhsVU92bG9UNHZiV1JLNjBWbW9WMkZkREMta2RyWGFUenl5YXBWck9nVHZYWllGT25BbXJvc1pDSFRtbzBaaG1pNTRuTWtzU1h2OXdqbl8yU2tmOXJxV3NQWXpwR3pYRUtBRXktS0FjYlRGX2tuVkpYSE51RVZLMjBnZFpEQzI0Uk5TOEZFYkN5UDlUUV9zNll1V193djZkY3NraDhHSFRtcVQzcGpVaE1ZQVFYSW9vOVJWWDEtTzRZVVNhN2NQRGJKTUlZbl9IdWln?oc=5kassel-huskies": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMilAFBVV95cUxPU3Vmbm9HWk91NW5pM0MtaTBwMHAxMXFWOVpxd3lXaGFTUW84dlRzNVFqREF4QUVTdTN6ZU1EYmdRZnpTNDl2NEMtODJzMGduaDl5M1p0MDBncHZVU3VOckxXVXp1aEF6dGExTzYtMG0tOE5OYk9FS01jLTRkVjMzRmc1MHNfUVdKNE1SZWJncE9LV1pq?oc=5iserlohn-roosters": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWZHTklPdEVkcXk3THdjSUUtVGw1TGZtSTd4S3Bna3Y4bnF2WVBERkxlZ0stWC1YMzd5dk01bHdWT0hXbkNSREhNSVpFMWYzVzFXdWxfMThDblgtOFBsY1JnVmw1UWNja0dtTU9CRzhDUGJaazlYcHRvSllyU1VJblNVaHpybnBnRnRuUXZSUHNnRGVxa0E0?oc=5eisbaeren-berlin": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMimAFBVV95cUxPdWZJX3NmYnJzUmowdkdwYkd6b3lIbGJ1eHlhU29LaGI1enNVOVJId0xxckdnMTZuZG43eWhBQlE0NWQ1TkFvaC1tNlRWbGd3eGhmMldHWXI0ck9PNWZSOVhjTUdRSnBmd3Rmejl3ajBlNElhdFdNQkdkSGMyc09zVEVTUGFCcFJnZzZqZG5MNVpPQ0RoVkJidQ?oc=5bietigheim-steelers": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3o0ZnJSZXc0XzlfUTRVVXUyMWJ4cGRyTXVzWERieEdKMUQwVzFESnp1U3dtdG1TRC1iWVI3R2phWmlSbGRFNDluTlVwU1drZ2ZuSGVVdjFqUW1QSUUxN1pkV0ctT0gwSHMzaGVDeEFJbzhGRkxnTWJYZFVFSDA0ZzNhai1GZjlHTXhaeXNhSVlIWXZmMWZZSnZyLWd6UVJydTBR?oc=5blue-devils-weiden": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMiowFBVV95cUxOWktqdUlSOHZna3FFeTJKd0xKSHM0N1hnMmtNaEp3V3FjbHZ6TURwdk96T09PS2RqSlp0cEpiN0RMcEVJakxLSHQ3OXdxMDNTbVdnZExqc2RNT0lDbl9fbjJLOFNPRmJHUGtqdjc3WGZqRG41bUV3VUhKV010TVNQMmNlN2t4ZGhKR0ZxWkpfRElBTVBNYWhuT1hMSkE4eUE4U2Jr?oc=5schwenninger-wild-wings": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDBXWEpVa1VUMlJEdDZYTzBDLUQ4b3hyN3djNjM5MXBJYmd6MEZOY2pIZFNxcGo5N1hfN3d0NWx3WEFxeFo4QUVlZEhhbk94cUUwOTFBUEp3SzNFTlJJN3lkdmhJWTNmS182bG12WnZQcXQ5YWx0aXZuTEZBQlYzelNkYlpwSG4xMV9aTW5sYU02ck5kOFFfZWhwSjBlOVEzaFNOUw?oc=5adler-mannheim": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeHNfai1rVFZxUldHdnRBLXIwMVZaRnhwQklXNllZdld3WlhTQmp0aGlZOFl4RWM2TDB3U2thaUJnSjBKRW43b3Z0NS1GeVg3eEltSVNVay15N0M1ald4NUEwLWJJRzdaY3BVbjhScy1CdmlBQnZhZDUtaDdBd0xHbk1Fa2wyQVhDdmtJaXNIUThkT1NyRS0tLUt6NU1JRngzNkNvV2VNZGs?oc=5augsburger-panther": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaElrNzUxNktmQW1abFlaMHd2RVEzc1JSQkNjRGVYNTNrcnVvbVNoaVVWUmRnenV6YU9Qam9YTkt6VFNzX0dmX2lJN0dtcGdoa2pLbTZ2ako2eWRYdGg4dFE1MXJ2dDFReHpueG53V2o2cXBIdjczYUFfcW9wVjEzN1R4R2NaZlpTdV9HdFd1SmhoMDVUSXlkRXpJdy1INXJ0dFZqMHIyYlE?oc=5grizzlys-wolfsburg": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaElrNzUxNktmQW1abFlaMHd2RVEzc1JSQkNjRGVYNTNrcnVvbVNoaVVWUmRnenV6YU9Qam9YTkt6VFNzX0dmX2lJN0dtcGdoa2pLbTZ2ako2eWRYdGg4dFE1MXJ2dDFReHpueG53V2o2cXBIdjczYUFfcW9wVjEzN1R4R2NaZlpTdV9HdFd1SmhoMDVUSXlkRXpJdy1INXJ0dFZqMHIyYlE?oc=5loewen-frankfurt": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLVBlbVlrNnFiYXFQdTVTODNHTXZ2ZUNVZEdXV2hBM0hUb1dXTXNqd056amlER2UwU3c3cWpSZldrMmZnWThBcGNYVzNqZ0ZydlJkTEhZekNvcWo2a080eXNzYm1aWDQwM2tPUWxvRm9wc3E0dnVhYzk2TGIyUXByUU1rYWdkM2tjY3R2Z1VYSFdlbFE2UW0ta2FGdTl2aVBKUWpjbExDMnZJbTg?oc=5black-wings-linz": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMirgJBVV95cUxPVVRzWDR2UDFiZjJodnl3b1pYRHc5d1hsZnRNcFVya1FpMzcwaFRFQ0xiR0tKRHlIMEo2aS13YldvMy14QWhIa1ZuRGl3TEdxV1FrVUVNcno5ZksyWWJXU3FkdGo2Z2VhQ2tSeWI0WGhncjl2MHpUMU5yNS1rOElUUFk2WGF3MDdTQldncW9QVHJVeWZSZHcxeDdnX3NQVDAwT1BLRk1tcmZTOC1Ha1V2ektpZ0JyVE82ZjZSdmMxNVhOUHNEWjRmYVJjblJ1bUVtVTVjRDNDZDlCTkpBQldfc2xXSUZHV3FHWk0wRGN3RDQzcmg5SGR4RkF5N0hMdjNqQzZoNHIyLUhVZEdKa2I2bTBRWHA0b2d5NXlmLXYySmhlSXdBVGpydkhaSENUUQ?oc=5memmingen-indians": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGNLLTBGYkNHYnVTZ3J0akVrai10SDd4STZsU2p3TW9YS1BPWUxDWWZRd01RUGVoZkVqTHJMQlpfTFdTU3RfVkJ3eW9sdl9UZTdGbWJhNjkyaGxnMUYyWVlRQWRvYlE1MHVuYmpSQWdkc1FWQjQ4ZG9xUWNZcmNMU2YwdFBpTzlodzY3TmJISjhCVVNxb2JSOXJ6bXFsLXJlLVBfQ0QtTXlTN1k2QlBua0ZQTQ?oc=5dresdner-eisloewen": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGNLLTBGYkNHYnVTZ3J0akVrai10SDd4STZsU2p3TW9YS1BPWUxDWWZRd01RUGVoZkVqTHJMQlpfTFdTU3RfVkJ3eW9sdl9UZTdGbWJhNjkyaGxnMUYyWVlRQWRvYlE1MHVuYmpSQWdkc1FWQjQ4ZG9xUWNZcmNMU2YwdFBpTzlodzY3TmJISjhCVVNxb2JSOXJ6bXFsLXJlLVBfQ0QtTXlTN1k2QlBua0ZQTQ?oc=5lausitzer-fuechse": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMitgFBVV95cUxQdDlIQ3BxZE5kdEgxVmlPX3RtRXNaMDZwRnB2cC1JeE5FNWZzc1lUSExWcm9yYXltMnZ4WXdQamxvbDZsa0VFV2U4MERjSC1FTEp2ejdxSXE1SWhYUzNEQV9mUThrV3JJdUN3UGlTM1d5aFpDSVFlOHRXMk5nQ2lhSU5PY0djV1lCNE1rcmZUT1g2SG4zclFobjBZaVFTUS1pTGZSc2ZodEctTGlGMmxfMkE0QW1jZw?oc=5straubing-tigers": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEd3Wl9BQmJxS0JnOUpRNGpsdWtHZHh1bnJmTG9nOTVCcWxqbllNckNWcEo5b091Ynp3R2FYdXh3al9Od2RmWmt1OUxWd01IVVJzT3dqZTJmQXU5TmZyWURsYk5rbllxOXBlb2ttaHlrSGY5cDBSbmVhTUtURmQ5dk9JRFlPekJNRTBnd0JPSHBGdGV5VE1rX2RtR0hYQll6anMtczBDemlxSzFHVWlZT0huckU3RG5nWVE?oc=5koelner-haie": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMixAFBVV95cUxNcHNsYUJUZjVJTkZVdU9VbkVZVkY2T2s5cEJqVGNqQUoyaFVLQWFUMkczWmJ3QS1uZ2lLekthSElIRkRrZDViSkxza0JaR2ZfR3I3YTFhZzZxWUpyeTNaRTYyelhqMlJ3eHQ5RHhmWGhpRUFaeW5oS0d5aFNPcXRRb1lpWFE0MF9MNzNUY0lackRlcElrRExvMHJmdlVSQ2QyaWtzUGJTUDZfRnRwOEdtZ3FRUERwaHI1WFhaQWJfUUhaakxX?oc=5ehc-red-bull-muenchen": 1797784608.583879,
+"n:https://news.google.com/rss/articles/CBMixAFBVV95cUxNcHNsYUJUZjVJTkZVdU9VbkVZVkY2T2s5cEJqVGNqQUoyaFVLQWFUMkczWmJ3QS1uZ2lLekthSElIRkRrZDViSkxza0JaR2ZfR3I3YTFhZzZxWUpyeTNaRTYyelhqMlJ3eHQ5RHhmWGhpRUFaeW5oS0d5aFNPcXRRb1lpWFE0MF9MNzNUY0lackRlcElrRExvMHJmdlVSQ2QyaWtzUGJTUDZfRnRwOEdtZ3FRUERwaHI1WFhaQWJfUUhaakxX?oc=5krefeld-pinguine": 1797784608.583879,
+"n:https://www.hockey-news.info/icehl-preview-runde-31-bringt-ein-absolutes-topspiel/": 1797784608.583879,
+"t:18 12 2026 pressekonferenz bietigheim steelers vs ec kassel huskies bietigheim s:bietigheim-steelers": 1797784608.583879,
+"t:49 strafminuten pinguins verlieren ruppiges spiel nach verlaengerung buten un bi:fischtown-pinguins": 1797784608.583879,
+"t:big points in berlin erc ingolstadt:erc-ingolstadt": 1797784608.583879,
+"t:del 2 blue devils weiden ohne chance gegen den spitzenreiter oberpfalzecho:blue-devils-weiden": 1797784608.583879,
+"t:del ehc red bull muenchen vs krefeld pinguine alle infos hier westdeutsche zeitu:ehc-red-bull-muenchen": 1797784608.583879,
+"t:del ehc red bull muenchen vs krefeld pinguine alle infos hier westdeutsche zeitu:krefeld-pinguine": 1797784608.583879,
+"t:del live bei df1 heute nuernberg ice tigers vs straubing tigers live ab 16 15 uh:straubing-tigers": 1797784608.583879,
+"t:del2 jetzt im liveticker starbulls kracher gegen die deg wann fliegen die kusche": 1797784608.583879,
+"t:del2 jetzt im liveticker starbulls kracher gegen die deg wann fliegen die kusche:duesseldorfer-eg": 1797784608.583879,
+"t:del2 kassel huskies vs ravensburg towerstars eishockey magazin com:ravensburg-towerstars": 1797784608.583879,
+"t:drei rot weisse zaehler in innsbruck ec kac klagenfurt:ec-kac": 1797784608.583879,
+"t:ebr vs sbr 0 0 matchcenter starbulls rosenheim:starbulls-rosenheim": 1797784608.583879,
+"t:ec red bull salzburg vs steinbach black wings linz red bull eishockey:ec-red-bull-salzburg": 1797784608.583879,
+"t:eishockey del nuernberg eishockey magazin com": 1797784608.583879,
+"t:eishockey del2 freiburger woelfe zahlen fuer fehlstart in regensburg schwarzwael:ehc-freiburg": 1797784608.583879,
+"t:eispiraten crimmitschau heimserie reisst im derby fans protestieren mit plakat g:eispiraten-crimmitschau": 1797784608.583879,
+"t:erfolgserlebnis fuer haie koeln triumphiert gegen adler mannheim in overtime spo:adler-mannheim": 1797784608.583879,
+"t:graz99ers feiern komfortablen auswaertssieg in mailand laola1:graz99ers": 1797784608.583879,
+"t:haben alle hart gekaempft macleod trifft ins glueck haie schlagen mannheim expre:koelner-haie": 1797784608.583879,
+"t:highlights von iserlohn roosters ehc red bull muenchen eishockey highlights by m:iserlohn-roosters": 1797784608.583879,
+"t:icehl preview runde 31 bringt ein absolutes topspiel": 1797784608.583879,
+"t:icehl verletzungsbedingter ausfall beim ec vsv hockey news info:ec-vsv": 1797784608.583879,
+"t:joel lowry kassel huskies s schardt eishockey magazin com:kassel-huskies": 1797784608.583879,
+"t:lausitzer fuechse drehen derby im sahnpark dresdner eisloewen verlieren mdr de:dresdner-eisloewen": 1797784608.583879,
+"t:lausitzer fuechse drehen derby im sahnpark dresdner eisloewen verlieren mdr de:lausitzer-fuechse": 1797784608.583879,
+"t:liveticker hc dynamo pardubice vs eisbaeren berlin viertelfinale eishockey champ:eisbaeren-berlin": 1797784608.583879,
+"t:liveticker loewen frankfurt grizzlys wolfsburg 28 spieltag del 2026 2027 sport d:grizzlys-wolfsburg": 1797784608.583879,
+"t:liveticker loewen frankfurt grizzlys wolfsburg 28 spieltag del 2026 2027 sport d:loewen-frankfurt": 1797784608.583879,
+"t:panther bezwingen eisbaeren mit 4 3 eishockey net:eisbaeren-regensburg": 1797784608.583879,
+"t:schwenninger wild wings die hoechsten siege und groessten rekorde suedkurier:schwenninger-wild-wings": 1797784608.583879,
+"t:spieldetails saison 2026 2027 augsburger panther gg pinguins bremerhaven am 20 1:augsburger-panther": 1797784608.583879,
+"t:testspiel zur del 2 ecdc indians memmingen gegen starbulls rosenheim eishockey m:memmingen-indians": 1797784608.583879,
+"t:tolle teamleistung beim 4 2 gegen dresden ev landshut:ev-landshut": 1797784608.583879,
+"t:verletzungspech bei den black wings topscorer faellt auf unbestimmte zeit aus ho:black-wings-linz": 1797784608.583879,
+"t:wilder schlagabtausch nuernberg ice tigers schlagen die adler mannheim swr:nuernberg-ice-tigers": 1797784608.583879,
+"t:zweimal zurueck trotzdem gejubelt so drehen die starbulls die del2 partie in bad:ec-bad-nauheim": 1797784608.583879
+},
+"yt": {
+"@MAGENTASPORT": "UChr7ZXDFiPOEl543HM4Aj8g",
+"@spradetv": "UC6C9G2Gfsr0a3z3XHCBQcmw"
+}
+}
