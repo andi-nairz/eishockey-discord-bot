@@ -615,6 +615,9 @@ def run_livescore(lk):
             st.setdefault("fields", []).append({"name": "📅 Nächste Spiele", "inline": False, "value": "\n".join(
                 g["start"].astimezone(TZ).strftime("%d.%m. %H:%M") + f" {fmt_team(lk, g['home'])} – {fmt_team(lk, g['away'])}"
                 for g in nxt)[:1024]})
+    unknown = sorted({n for g in games for n in (g["home"], g["away"]) if not team_obj(lk, n)})
+    if unknown:
+        log("Unbekannte Teamnamen", lk, unknown)
     recent = [g for g in games if abs((g["start"] - NOW).days) <= 8]
     handle_games(lk, recent, st)
 
