@@ -101,7 +101,34 @@ def full():
     return posted >= MAX_POSTS_PER_RUN
 
 
-def send(channel, content=None, embed=None):
+# Absender-Namen je Bereich (per Webhook), damit man sofort sieht, worum es geht
+NAMES = {
+    "news": "📰 Hockey-News",
+    "transfer": "🔁 Transfer-Ticker",
+    "highlights": "🎬 Highlights",
+    "plan": "📅 Spielplan",
+    "live": "🚨 Live-Ticker",
+    "result": "🏁 Ergebnisse",
+    "stats": "📊 Statistik",
+}
+AVATAR = "https://raw.githubusercontent.com/andi-nairz/eishockey-discord-bot/main/assets/logo.png"
+HOOKS = {}   # channel -> (id, token); nur im Speicher, nie in state.json (Repo ist öffentlich)
+
+
+def hook(channel):
+    if channel in HOOKS:
+        return HOOKS[channel]
+    HOOKS[channel] = None
+    hs = dapi("GET", f"/channels/{channel}/webhooks") or []
+    h = next((x for x in hs if isinstance(x, dict) and x.get("name") == "Hockeybot" and x.get("token")), None)
+    if not h:
+        h = dapi("POST", f"/channels/{channel}/webhooks", {"name": "Hockeybot"})
+    if h and h.get("token"):
+        HOOKS[channel] = (h["id"], h["token"])
+    return HOOKS[channel]
+
+
+def send(channel, content=None, embed=None, kind=None):
     global posted
     if full():
         return None
@@ -110,24 +137,43 @@ def send(channel, content=None, embed=None):
         body["content"] = content[:2000]
     if embed:
         body["embeds"] = [embed]
-    m = dapi("POST", f"/channels/{channel}/messages", body)
+    m = None
+    h = hook(channel) if (kind and not DRY) else None
+    if h:
+        m = dapi("POST", f"/webhooks/{h[0]}/{h[1]}?wait=true",
+                 dict(body, username=NAMES.get(kind, "Hockeybot"), avatar_url=AVATAR))
+        if m:
+            m["_hook"] = True
+    if not m:
+        m = dapi("POST", f"/channels/{channel}/messages", body)
     if m:
         posted += 1
-        if m.get("id") and m["id"] != "dry":
-            # Ankündigungskanäle: Nachricht veröffentlichen, damit andere Server folgen können
-            pass
     return m
 
 
-def upsert(key, channel, embed):
+def edit(channel, mid, body):
+    """Nachricht bearbeiten – egal ob vom Bot selbst oder per Webhook gepostet."""
+    h = HOOKS.get(channel) if channel in HOOKS else hook(channel)
+    if h and str(S["msgs"].get("hook:" + mid)) == "1":
+        return dapi("PATCH", f"/webhooks/{h[0]}/{h[1]}/messages/{mid}", body)
+    return dapi("PATCH", f"/channels/{channel}/messages/{mid}", body)
+
+
+def remember_hook(m):
+    if m and m.get("_hook") and m.get("id"):
+        S["msgs"]["hook:" + m["id"]] = 1
+
+
+def upsert(key, channel, embed, kind="stats"):
     """Eine feste Nachricht pro Kanal pflegen (z. B. Tabelle) statt immer neu zu posten."""
     mid = S["msgs"].get(key)
     if mid:
-        r = dapi("PATCH", f"/channels/{channel}/messages/{mid}", {"embeds": [embed]})
+        r = edit(channel, mid, {"embeds": [embed]})
         if r:
             return
-    m = send(channel, embed=embed)
+    m = send(channel, embed=embed, kind=kind)
     if m and m.get("id"):
+        remember_hook(m)
         S["msgs"][key] = m["id"]
         dapi("PUT", f"/channels/{channel}/pins/{m['id']}")
 
@@ -293,9 +339,9 @@ def run_news():
             if seen(key) or seen(tkey):
                 continue
             mark(key); mark(tkey)
-            send(lg["channels"]["news"], embed=news_embed(it, lcolor, lg))
+            send(lg["channels"]["news"], embed=news_embed(it, lcolor, lg), kind="news")
             for tlk, t in find_teams(it["title"], lk):
-                send(t["channel"], embed=news_embed(it, int(t["color"][1:], 16), lg, t))
+                send(t["channel"], embed=news_embed(it, int(t["color"][1:], 16), lg, t), kind="news")
             post_transfer(it, lg)
         # 2) Team-News über Google News (nur jede volle Stunde, spart GitHub-Minuten)
         if NOW.minute >= 30 and not FIRST_RUN and os.environ.get("ALL_NEWS") != "1":
@@ -311,7 +357,7 @@ def run_news():
                 if seen(key + t["slug"]) or seen(tk):
                     continue
                 mark(key + t["slug"]); mark(tk)
-                send(t["channel"], embed=news_embed(it, int(t["color"][1:], 16), lg, t))
+                send(t["channel"], embed=news_embed(it, int(t["color"][1:], 16), lg, t), kind="news")
                 post_transfer(it, lg)
 
 
@@ -327,7 +373,7 @@ def post_transfer(it, lg):
     e["title"] = "🔁 " + e["title"]
     e["description"] = ("👤 " + " · ".join(links)) if links else "👤 Spielerprofil: [Eliteprospects-Suche](https://www.eliteprospects.com/search)"
     role = CFG["roles"].get("transfer")
-    send(CFG["channels"]["tr"], content=f"<@&{role}>" if role else None, embed=e)
+    send(CFG["channels"]["tr"], content=f"<@&{role}>" if role else None, embed=e, kind="transfer")
 
 
 # ---------------------------------------------------------------- youtube highlights
@@ -387,9 +433,9 @@ def run_highlights():
                      "footer": {"text": f"{lg['flag']} {lg['name']} · Highlights"}}
                 if it.get("thumb"):
                     e["image"] = {"url": it["thumb"]}
-                send(lg["channels"]["news"], embed=e)
+                send(lg["channels"]["news"], embed=e, kind="highlights")
                 for _, t in teams:
-                    send(t["channel"], embed=dict(e, color=int(t["color"][1:], 16)))
+                    send(t["channel"], embed=dict(e, color=int(t["color"][1:], 16)), kind="highlights")
 
 
 # ---------------------------------------------------------------- Spiele: gemeinsame Ausgabe
@@ -421,13 +467,13 @@ def handle_games(lk, games, standings=None):
             e = {"title": f"📅 Heute in der {lg['name']} – {today.strftime('%d.%m.%Y')}",
                  "description": "\n".join(game_line(g) for g in todays), "color": 0x1D6FB8,
                  "footer": {"text": "Alle Zeiten in deutscher Zeit (MEZ)"}}
-            send(ch["plan"], embed=e)
+            send(ch["plan"], embed=e, kind="plan")
             for g in todays:
                 for side in (g["home"], g["away"]):
                     t = team_obj(lk, side)
                     if t:
                         send(t["channel"], embed={"title": "📅 Heute ist Spieltag!",
-                                                  "description": game_line(g), "color": int(t["color"][1:], 16)})
+                                                  "description": game_line(g), "color": int(t["color"][1:], 16)}, kind="plan")
         S["daily"][dkey] = "1"
     # Wochenvorschau montags
     wkey = f"week:{lk}:{today.isocalendar()[0]}-{today.isocalendar()[1]}"
@@ -443,7 +489,7 @@ def handle_games(lk, games, standings=None):
                     last = d
                 lines.append(game_line(g))
             send(ch["plan"], embed={"title": f"🗓️ Spielplan dieser Woche – {lg['name']}",
-                                    "description": "\n".join(lines)[:4000], "color": 0x0A1628})
+                                    "description": "\n".join(lines)[:4000], "color": 0x0A1628}, kind="plan")
         S["daily"][wkey] = "1"
     # Live: Spielbeginn und Endergebnis
     for g in games:
@@ -454,11 +500,11 @@ def handle_games(lk, games, standings=None):
             if not FIRST_RUN:
                 msg = f"🟢 **Spielbeginn!** {fmt_team(lk, g['home'])} – {fmt_team(lk, g['away'])}"
                 live = CFG["roles"].get("live")
-                send(ch["res"], content=(f"<@&{live}> " if live else "") + msg)
+                send(ch["res"], content=(f"<@&{live}> " if live else "") + msg, kind="live")
                 for side in (g["home"], g["away"]):
                     t = team_obj(lk, side)
                     if t:
-                        send(t["channel"], content=msg)
+                        send(t["channel"], content=msg, kind="live")
         if g["status"] == "final" and prev != "final":
             S["games"][gk] = {"s": "final", "t": NOW.timestamp()}
             if FIRST_RUN or (NOW - g["start"]).days > 1:
@@ -472,11 +518,11 @@ def handle_games(lk, games, standings=None):
                 e["fields"] = g["details"][:6]
             if g.get("url"):
                 e["url"] = g["url"]
-            send(ch["res"], embed=e)
+            send(ch["res"], embed=e, kind="result")
             for side in (g["home"], g["away"]):
                 t = team_obj(lk, side)
                 if t:
-                    send(t["channel"], embed=dict(e, color=int(t["color"][1:], 16)))
+                    send(t["channel"], embed=dict(e, color=int(t["color"][1:], 16)), kind="result")
     if standings:
         upsert(f"table:{lk}", ch["stats"], standings)
 
@@ -649,10 +695,11 @@ def live_board(lk, games):
         return
     S["msgs"][key + ":sig"] = e["description"]
     mid = S["msgs"].get(key)
-    if mid and dapi("PATCH", f"/channels/{lg['channels']['res']}/messages/{mid}", {"embeds": [e]}):
+    if mid and edit(lg["channels"]["res"], mid, {"embeds": [e]}):
         return
-    m = send(lg["channels"]["res"], embed=e)
+    m = send(lg["channels"]["res"], embed=e, kind="live")
     if m and m.get("id"):
+        remember_hook(m)
         S["msgs"][key] = m["id"]
 
 
@@ -680,7 +727,7 @@ def goal_alerts(lk, games):
         for side in (g["home"], g["away"]):
             t = team_obj(lk, side)
             if t:
-                send(t["channel"], content=msg)
+                send(t["channel"], content=msg, kind="live")
 
 
 def live_nhl():
