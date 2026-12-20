@@ -21,7 +21,8 @@ HDR = {"Authorization": "Bot " + TOKEN,
        "User-Agent": "DiscordBot (https://github.com, 1.0) EishockeyCommunity"}
 EPHEMERAL = 64
 LEAGUE_ORDER = ["DEL", "DEL2", "ICE", "NHL", "NL", "SL"]
-NOTIF = [("live", "🔴", "Live-Ticker", "Ping bei Spielbeginn"),
+NOTIF = [("goal", "🚨", "Tor-Alarm", "Ping bei jedem Tor deiner gewählten Teams"),
+         ("live", "🔴", "Live-Ticker", "Ping bei Spielbeginn"),
          ("transfer", "🔁", "Transfer-News", "Ping bei neuen Transfers"),
          ("highlights", "🎬", "Highlights", "Ping bei neuen Highlight-Videos")]
 

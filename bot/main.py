@@ -724,10 +724,12 @@ def goal_alerts(lk, games):
         st = team_obj(lk, scorer)
         msg = (f"🚨 **TOR für {fmt_team(lk, scorer)}!**  {fmt_team(lk, g['home'])} **{hs} : {as_}** "
                f"{fmt_team(lk, g['away'])}" + (f"  `{g['clock']}`" if g.get("clock") else ""))
+        ping = CFG["roles"].get("goal")
         for side in (g["home"], g["away"]):
             t = team_obj(lk, side)
             if t:
-                send(t["channel"], content=msg, kind="live")
+                # Ping erreicht nur, wer Tor-Alarm an hat UND dieses Team gewählt hat (sonst sieht man den Kanal nicht)
+                send(t["channel"], content=(f"<@&{ping}> " if ping else "") + msg, kind="live")
 
 
 def live_nhl():
