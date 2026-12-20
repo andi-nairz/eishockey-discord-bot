@@ -622,8 +622,153 @@ def run_livescore(lk):
     handle_games(lk, recent, st)
 
 
+# ---------------------------------------------------------------- Live-Ticker
+def live_board(lk, games):
+    """Ein Live-Spielstand pro Liga und Tag im Ergebnis-Kanal, wird laufend bearbeitet."""
+    lg = CFG["leagues"][lk]
+    today = NOW.astimezone(TZ).date().isoformat()
+    todays = sorted([g for g in games if g["start"].astimezone(TZ).date().isoformat() == today
+                     or g["status"] == "live"], key=lambda g: g["start"])
+    if not todays:
+        return
+    lines = []
+    for g in todays:
+        if g["status"] == "live":
+            icon, score = "🔴", f"**{g['hs']} : {g['as']}**  `{g.get('clock') or 'live'}`"
+        elif g["status"] == "final":
+            icon, score = "✅", f"**{g['hs']} : {g['as']}**" + (f" ({g['extra']})" if g.get("extra") else "")
+        else:
+            icon, score = "⏳", "`" + g["start"].astimezone(TZ).strftime("%H:%M") + "`"
+        lines.append(f"{icon} {fmt_team(lk, g['home'])} {score} {fmt_team(lk, g['away'])}")
+    anylive = any(g["status"] == "live" for g in todays)
+    e = {"title": f"{'🔴 LIVE' if anylive else '📋 Spieltag'} – {lg['flag']} {lg['name']} {NOW.astimezone(TZ).strftime('%d.%m.%Y')}",
+         "description": "\n".join(lines)[:4000], "color": 0xE63946 if anylive else 0x1D6FB8,
+         "footer": {"text": "Aktualisiert " + datetime.now(timezone.utc).astimezone(TZ).strftime("%H:%M:%S")}}
+    key = f"live:{lk}:{today}"
+    if S["msgs"].get(key + ":sig") == e["description"]:
+        return
+    S["msgs"][key + ":sig"] = e["description"]
+    mid = S["msgs"].get(key)
+    if mid and dapi("PATCH", f"/channels/{lg['channels']['res']}/messages/{mid}", {"embeds": [e]}):
+        return
+    m = send(lg["channels"]["res"], embed=e)
+    if m and m.get("id"):
+        S["msgs"][key] = m["id"]
+
+
+def goal_alerts(lk, games):
+    for g in games:
+        if g["status"] != "live":
+            continue
+        gk = f"score:{lk}:{g['id']}"
+        cur = f"{g['hs']}:{g['as']}"
+        prev = S["msgs"].get(gk)
+        S["msgs"][gk] = cur
+        if prev is None or prev == cur:
+            continue
+        try:
+            ph, pa = (int(x) for x in prev.split(":"))
+            hs, as_ = int(g["hs"]), int(g["as"])
+        except (ValueError, TypeError):
+            continue
+        scorer = g["home"] if hs > ph else g["away"] if as_ > pa else None
+        if not scorer:
+            continue
+        st = team_obj(lk, scorer)
+        msg = (f"🚨 **TOR für {fmt_team(lk, scorer)}!**  {fmt_team(lk, g['home'])} **{hs} : {as_}** "
+               f"{fmt_team(lk, g['away'])}" + (f"  `{g['clock']}`" if g.get("clock") else ""))
+        for side in (g["home"], g["away"]):
+            t = team_obj(lk, side)
+            if t:
+                send(t["channel"], content=msg)
+
+
+def live_nhl():
+    r = get("https://api-web.nhle.com/v1/score/now", headers={})
+    if not r:
+        return []
+    games = []
+    for g in r.json().get("games", []):
+        st = g.get("gameState")
+        status = "final" if st in ("FINAL", "OFF") else "live" if st in ("LIVE", "CRIT") else "pre"
+        pd = (g.get("periodDescriptor") or {})
+        clock = (g.get("clock") or {})
+        cl = None
+        if status == "live":
+            per = {"OT": "OT", "SO": "Penalty"}.get(pd.get("periodType"), f"{pd.get('number','')}. Drittel")
+            cl = f"{per} {clock.get('timeRemaining','')}" + (" Pause" if clock.get("inIntermission") else "")
+        extra = (g.get("gameOutcome") or {}).get("lastPeriodType")
+        games.append({"id": g["id"], "league": "NHL",
+                      "start": datetime.fromisoformat(g["startTimeUTC"].replace("Z", "+00:00")),
+                      "home": g["homeTeam"]["name"]["default"], "away": g["awayTeam"]["name"]["default"],
+                      "hs": g["homeTeam"].get("score"), "as": g["awayTeam"].get("score"),
+                      "status": status, "clock": cl, "extra": {"OT": "n. V.", "SO": "n. P."}.get(extra),
+                      "url": f"https://www.nhl.com/gamecenter/{g['id']}"})
+    return games
+
+
+def live_europe():
+    out = {}
+    want = {v["livescore"]: k for k, v in CFG["leagues"].items() if v.get("livescore")}
+    for d in {NOW.astimezone(TZ).date(), (NOW.astimezone(TZ) - timedelta(hours=6)).date()}:
+        r = get(f"{LS}/date/hockey/{d.strftime('%Y%m%d')}/0?MD=1")
+        if not r:
+            continue
+        for s in r.json().get("Stages", []):
+            lk = want.get(f"{s.get('Ccd')}/{s.get('Scd')}")
+            if not lk:
+                continue
+            for ev in s.get("Events", []):
+                epr, eps = ev.get("Epr", 0), (ev.get("Eps") or "")
+                status = "final" if epr == 2 else "live" if epr == 1 else "pre"
+                extra = "n. V." if eps.upper() in ("OT", "AET") else "n. P." if eps.upper() in ("AP", "PEN", "SO") else None
+                clock = None
+                if status == "live":
+                    clock = {"1ST": "1. Drittel", "2ND": "2. Drittel", "3RD": "3. Drittel", "BREAK": "Pause",
+                             "OT": "Verlängerung", "PEN": "Penaltyschießen"}.get(eps.upper(), eps)
+                out.setdefault(lk, {})[ev["Eid"]] = {
+                    "id": ev["Eid"], "league": lk, "start": ls_time(ev["Esd"]),
+                    "home": (ev.get("T1") or [{}])[0].get("Nm", ""), "away": (ev.get("T2") or [{}])[0].get("Nm", ""),
+                    "hs": ev.get("Tr1"), "as": ev.get("Tr2"), "status": status, "extra": extra, "clock": clock}
+    return {k: list(v.values()) for k, v in out.items()}
+
+
+def live_tick():
+    global NOW
+    NOW = datetime.now(timezone.utc)
+    allg = {"NHL": live_nhl()}
+    allg.update(live_europe())
+    anything = False
+    for lk, games in allg.items():
+        if not games:
+            continue
+        goal_alerts(lk, games)
+        live_board(lk, games)
+        handle_games(lk, games, None)
+        if any(g["status"] == "live" or (g["status"] == "pre" and 0 <= (g["start"] - NOW).total_seconds() < 5400)
+               for g in games):
+            anything = True
+    return anything
+
+
+def commit_state():
+    save_state()
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return
+    import subprocess
+    sh = lambda c: subprocess.run(c, shell=True, cwd=ROOT, capture_output=True, text=True)
+    sh('git config user.name "eishockey-bot"; git config user.email "actions@users.noreply.github.com"')
+    sh("git add state/state.json")
+    if sh("git diff --cached --quiet").returncode != 0:
+        sh('git commit -m "state update [skip ci]"')
+        if sh("git push").returncode != 0:
+            sh("git pull --rebase -X ours && git push")
+
+
 # ---------------------------------------------------------------- main
 def main():
+    global NOW
+    NOW = datetime.now(timezone.utc)
     if DRY:
         log("TESTLAUF ohne Posten (DISCORD_TOKEN fehlt oder DRY_RUN=1)")
     steps = [("NHL", run_nhl)] + [(lk, (lambda k=lk: run_livescore(k))) for lk in ("DEL", "DEL2", "ICE", "NL", "SL")] + \
@@ -639,8 +784,37 @@ def main():
             log("FEHLER in", name, repr(e))
     log(f"{posted} Nachrichten gepostet{' (erster Lauf)' if FIRST_RUN else ''}")
     if not DRY:
-        save_state()
+        commit_state()
+
+
+def loop():
+    """Dauerbetrieb: Live-Ticker jede Minute, alles andere alle 15 Minuten."""
+    global posted, FIRST_RUN
+    minutes = float(os.environ.get("RUN_MINUTES", "0"))
+    end = time.time() + minutes * 60
+    last_full = 0
+    last_save = time.time()
+    while True:
+        if time.time() - last_full > 15 * 60:
+            posted = 0
+            main()
+            FIRST_RUN = False
+            last_full = time.time()
+        posted = 0
+        try:
+            busy = live_tick()
+        except Exception as e:
+            log("FEHLER Live", repr(e))
+            busy = False
+        if time.time() - last_save > 300 and not DRY:
+            commit_state()
+            last_save = time.time()
+        if time.time() > end:
+            break
+        time.sleep(60 if busy else 180)
+    if not DRY:
+        commit_state()
 
 
 if __name__ == "__main__":
-    main()
+    loop()

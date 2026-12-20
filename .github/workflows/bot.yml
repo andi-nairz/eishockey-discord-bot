@@ -15,7 +15,7 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 358
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,6 +25,7 @@ jobs:
       - name: Bot ausführen
         env:
           DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          RUN_MINUTES: "0"   # 0 = einmal pro Start; 340 = Dauerbetrieb mit Live-Ticker (nur bei öffentlichem Repo gratis)
         run: python bot/main.py
       - name: Gedächtnis (state) speichern
         run: |
