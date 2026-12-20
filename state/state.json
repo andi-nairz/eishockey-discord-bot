@@ -55,6 +55,14 @@
 "s": "live",
 "t": 1797784608.583879
 },
+"DEL2:1818332": {
+"s": "live",
+"t": 1797788122.140208
+},
+"DEL2:1818337": {
+"s": "live",
+"t": 1797787997.967466
+},
 "DEL2:1818348": {
 "s": "final",
 "t": 1797784608.583879
@@ -439,19 +447,21 @@
 "initialized": true,
 "msgs": {
 "live:DEL2:2026-12-20": "1584249582295060514",
-"live:DEL2:2026-12-20:sig": "✅ 🐺 Kassel Huskies **5 : 1** 🏴‍☠️ Eispiraten Crimmitschau\n✅ 🦁 Dresdner Eislöwen **3 : 2** ⚙️ Bietigheim Steelers\n🔴 ⭐ Ravensburg Towerstars **1 : 2**  `live` 🔴 EC Bad Nauheim\n🔴 🦊 Lausitzer Füchse **5 : 1**  `live` 🪶 Memmingen Indians\n🔴 🐂 Starbulls Rosenheim **2 : 0**  `P2` 🔴 Düsseldorfer EG\n⏳ 😈 Blue Devils Weiden `18:30` 🐻‍❄️ Eisbären Regensburg\n⏳ 🐺 EHC Freiburg `18:30` 🏰 EV Landshut",
+"live:DEL2:2026-12-20:sig": "✅ 🐺 Kassel Huskies **5 : 1** 🏴‍☠️ Eispiraten Crimmitschau\n✅ 🦁 Dresdner Eislöwen **3 : 2** ⚙️ Bietigheim Steelers\n🔴 ⭐ Ravensburg Towerstars **1 : 2**  `live` 🔴 EC Bad Nauheim\n🔴 🦊 Lausitzer Füchse **5 : 1**  `live` 🪶 Memmingen Indians\n🔴 🐂 Starbulls Rosenheim **2 : 0**  `P2` 🔴 Düsseldorfer EG\n🔴 😈 Blue Devils Weiden **0 : 0**  `P1` 🐻‍❄️ Eisbären Regensburg\n🔴 🐺 EHC Freiburg **0 : 0**  `P1` 🏰 EV Landshut",
 "live:DEL:2026-12-20": "1584249580017557597",
 "live:DEL:2026-12-20:sig": "✅ 🐆 Augsburger Panther **3 : 2** (n. V.) 🐧 Fischtown Pinguins\n✅ 🐻‍❄️ Eisbären Berlin **3 : 4** 🐆 ERC Ingolstadt\n✅ 🦈 Kölner Haie **2 : 1** (n. V.) 🦅 Adler Mannheim\n🔴 🐂 EHC Red Bull München **2 : 0**  `P3` 🐧 Krefeld Pinguine\n🔴 🐯 Nürnberg Ice Tigers **2 : 1**  `P3` 🐅 Straubing Tigers\n🔴 🪽 Schwenninger Wild Wings **2 : 2**  `P3` 🐓 Iserlohn Roosters\n⏳ 🦁 Löwen Frankfurt `19:00` 🐻 Grizzlys Wolfsburg",
 "live:ICE:2026-12-20": "1584249580940165142",
-"live:ICE:2026-12-20:sig": "✅ 🦅 FTC Ferencváros **5 : 6** 🦅 EC VSV\n✅ 🔵 Fehérvár AV19 **1 : 5** 🐺 HC Pustertal\n✅ 🏛️ Vienna Capitals **4 : 3** 🐂 EC Red Bull Salzburg\n🔴 😈 HC Milano **1 : 0**  `live` 9️⃣ Graz99ers\n🔴 🖤 Black Wings Linz **1 : 2**  `P2` 🦈 HC TWK Innsbruck\n🔴 🔴 EC KAC **0 : 2**  `P2` 🧭 Pioneers Vorarlberg\n🔴 🦊 HCB Südtirol **0 : 1**  `live` 🐉 HK Olimpija Ljubljana",
+"live:ICE:2026-12-20:sig": "✅ 🦅 FTC Ferencváros **5 : 6** 🦅 EC VSV\n✅ 🔵 Fehérvár AV19 **1 : 5** 🐺 HC Pustertal\n✅ 🏛️ Vienna Capitals **4 : 3** 🐂 EC Red Bull Salzburg\n🔴 😈 HC Milano **1 : 0**  `P3` 9️⃣ Graz99ers\n🔴 🖤 Black Wings Linz **1 : 2**  `P2` 🦈 HC TWK Innsbruck\n🔴 🔴 EC KAC **0 : 2**  `P2` 🧭 Pioneers Vorarlberg\n🔴 🦊 HCB Südtirol **0 : 1**  `live` 🐉 HK Olimpija Ljubljana",
 "live:NHL:2026-12-20": "1584249579363373249",
 "live:NHL:2026-12-20:sig": "✅ 🪶 Chicago Blackhawks **2 : 5** 🏛️ Ottawa Senators\n⏳ 🐻 Boston Bruins `19:00` 🟠 Philadelphia Flyers\n⏳ Red Wings `23:00` ⚡ Tampa Bay Lightning\n⏳ Jets `23:00` Stars",
 "live:SL:2026-12-20": "1584249584119586978",
-"live:SL:2026-12-20:sig": "✅ 🦁 GCK Lions **0 : 2** 🦈 EHC Basel\n🔴 ☀️ HC Sierre **3 : 3**  `Verlängerung` 🐭 EHC Olten\n🔴 🐍 Bellinzona Snakes **3 : 3**  `live` 🐝 HC La Chaux-de-Fonds\n🔴 🔴 EHC Visp **0 : 0**  `live` 🐐 EHC Chur",
+"live:SL:2026-12-20:sig": "✅ 🦁 GCK Lions **0 : 2** 🦈 EHC Basel\n🔴 ☀️ HC Sierre **3 : 3**  `Verlängerung` 🐭 EHC Olten\n🔴 🐍 Bellinzona Snakes **3 : 3**  `live` 🐝 HC La Chaux-de-Fonds\n🔴 🔴 EHC Visp **0 : 0**  `P3` 🐐 EHC Chur",
 "score:DEL2:1818326": "3:2",
 "score:DEL2:1818327": "2:0",
 "score:DEL2:1818328": "5:1",
 "score:DEL2:1818330": "1:2",
+"score:DEL2:1818332": "0:0",
+"score:DEL2:1818337": "0:0",
 "score:DEL:1807793": "2:0",
 "score:DEL:1807795": "2:2",
 "score:DEL:1807809": "2:1",
