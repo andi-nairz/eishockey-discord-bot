@@ -2,7 +2,7 @@ name: Eishockey-Bot
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # alle 30 Minuten (GitHub kann sich um einige Minuten verspäten)
+    - cron: "*/20 * * * *"   # startet neu, sobald der vorige Dauerlauf (ca. 5,7 Std.) endet
   workflow_dispatch: {}       # manuell starten: Actions -> Eishockey-Bot -> Run workflow
 
 concurrency:
@@ -25,7 +25,7 @@ jobs:
       - name: Bot ausführen
         env:
           DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
-          RUN_MINUTES: "0"   # 0 = einmal pro Start; 340 = Dauerbetrieb mit Live-Ticker (nur bei öffentlichem Repo gratis)
+          RUN_MINUTES: "340"   # Dauerbetrieb: Live-Ticker jede Minute, News/Tabellen alle 15 Min. (0 = nur ein Durchlauf)
         run: python bot/main.py
       - name: Gedächtnis (state) speichern
         run: |
