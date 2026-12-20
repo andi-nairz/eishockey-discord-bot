@@ -78,7 +78,7 @@ def panel_payload():
             "📋 **Was habe ich gewählt?** – zeigt deine aktuelle Auswahl\n\n"
             "_Ändern geht jederzeit: einfach nochmal klicken und Haken setzen oder entfernen._ "
             "_Nur du siehst deine Menüs – keine Sorge, niemand bekommt das mit._"),
-        "footer": {"text": "Eishockey Community • Team-Assistent"},
+        "footer": {"text": "Eiszeit • Team-Assistent"},
     }
     return {"embeds": [embed], "components": rows}
 

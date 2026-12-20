@@ -1,4 +1,4 @@
-"""Eishockey Community Discord-Automatik.
+"""Eiszeit (Eishockey-Discord) – Automatik.
 
 Läuft alle 30 Minuten (GitHub Actions, siehe .github/workflows/bot.yml) oder
 überall sonst mit:  DISCORD_TOKEN=... python bot/main.py
