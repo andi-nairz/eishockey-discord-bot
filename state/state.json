@@ -332,12 +332,12 @@
 "t": 1797820827.717085
 },
 "NHL:2026020582": {
-"s": "live",
-"t": 1797811609.320684
+"s": "final",
+"t": 1797821329.682186
 },
 "NHL:2026020583": {
-"s": "live",
-"t": 1797811671.039866
+"s": "final",
+"t": 1797821329.682186
 },
 "NHL:2026020584": {
 "s": "live",
@@ -493,7 +493,7 @@
 "live:NHL:2026-12-20": "1584249579363373249",
 "live:NHL:2026-12-20:sig": "✅ 🪶 Chicago Blackhawks **2 : 5** 🏛️ Ottawa Senators\n✅ 🐻 Boston Bruins **1 : 4** 🟠 Philadelphia Flyers\n🔴 Red Wings **0 : 0**  `1. Drittel 04:58 Pause` ⚡ Tampa Bay Lightning\n🔴 Jets **0 : 2**  `1. Drittel 06:28 Pause` Stars",
 "live:NHL:2026-12-21": "1584351668735054026",
-"live:NHL:2026-12-21:sig": "✅ ⚔️ Buffalo Sabres **5 : 2** Kings\n✅ Devils **2 : 3** 🐯 Nashville Predators\n🔴 🏝️ New York Islanders **3 : 3**  `OT 03:17` 🗽 New York Rangers\n🔴 🛢️ Edmonton Oilers **3 : 2**  `3. Drittel 00:41` 🦆 Anaheim Ducks\n🔴 🏔️ Colorado Avalanche **3 : 2**  `2. Drittel 11:31 Pause` 🦑 Seattle Kraken",
+"live:NHL:2026-12-21:sig": "✅ ⚔️ Buffalo Sabres **5 : 2** Kings\n✅ Devils **2 : 3** 🐯 Nashville Predators\n✅ 🏝️ New York Islanders **4 : 3** (n. V.) 🗽 New York Rangers\n✅ 🛢️ Edmonton Oilers **3 : 2** 🦆 Anaheim Ducks\n🔴 🏔️ Colorado Avalanche **3 : 2**  `2. Drittel 06:32 Pause` 🦑 Seattle Kraken",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "⏳ 🐉 HC Fribourg-Gottéron `19:45` 🐯 SCL Tigers",
 "live:SL:2026-12-20": "1584249584119586978",
