@@ -360,8 +360,8 @@
 "t": 1797888656.234372
 },
 "NHL:2026020586": {
-"s": "live",
-"t": 1797898129.262934
+"s": "final",
+"t": 1797907656.969979
 },
 "NHL:2026020587": {
 "s": "final",
@@ -533,7 +533,7 @@
 "live:NHL:2026-12-21": "1584351668735054026",
 "live:NHL:2026-12-21:sig": "✅ 🍁 Toronto Maple Leafs **0 : 3** Capitals",
 "live:NHL:2026-12-22": "1584707785688354981",
-"live:NHL:2026-12-22:sig": "🔴 🐆 Florida Panthers **5 : 6**  `3. Drittel 02:23` Blues\n✅ 🟠 Philadelphia Flyers **3 : 4** (n. V.) 💣 Columbus Blue Jackets\n🔴 🐳 Vancouver Canucks **1 : 0**  `1. Drittel 01:44` 🦣 Utah Mammoth\n⏳ ⚔️ Vegas Golden Knights `04:00` 🌀 Carolina Hurricanes",
+"live:NHL:2026-12-22:sig": "✅ 🐆 Florida Panthers **5 : 7** Blues\n✅ 🟠 Philadelphia Flyers **3 : 4** (n. V.) 💣 Columbus Blue Jackets\n🔴 🐳 Vancouver Canucks **1 : 0**  `1. Drittel 00:00` 🦣 Utah Mammoth\n⏳ ⚔️ Vegas Golden Knights `04:00` 🌀 Carolina Hurricanes",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
@@ -568,7 +568,7 @@
 "score:NHL:2026020583": "3:2",
 "score:NHL:2026020584": "5:4",
 "score:NHL:2026020585": "0:3",
-"score:NHL:2026020586": "5:6",
+"score:NHL:2026020586": "5:7",
 "score:NHL:2026020587": "3:4",
 "score:NHL:2026020588": "1:0",
 "score:NL:1791213": "3:1",
