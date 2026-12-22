@@ -14298,6 +14298,12 @@
 "n": "Alex Ierullo",
 "t": "Val Pusteria"
 },
+"Arvils Bergmanis": {
+"a": 0,
+"g": 1,
+"n": "Arvils Bergmanis",
+"t": "Vorarlberg"
+},
 "Austin Osmanski": {
 "a": 0,
 "g": 1,
@@ -14991,7 +14997,7 @@
 },
 "Arvils Bergmanis": {
 "a": 7,
-"g": 2,
+"g": 3,
 "n": "Arvils Bergmanis",
 "t": "Vorarlberg"
 },
@@ -15086,7 +15092,7 @@
 "t": "Milano"
 },
 "Blake Murray": {
-"a": 19,
+"a": 21,
 "g": 14,
 "n": "Blake Murray",
 "t": "Vorarlberg"
@@ -15122,7 +15128,7 @@
 "t": "EHC Black Wings Linz"
 },
 "Bryce Misley": {
-"a": 6,
+"a": 9,
 "g": 4,
 "n": "Bryce Misley",
 "t": "Bolzano"
@@ -15345,7 +15351,7 @@
 },
 "Dustin Gazley": {
 "a": 15,
-"g": 7,
+"g": 8,
 "n": "Dustin Gazley",
 "t": "Bolzano"
 },
@@ -15404,7 +15410,7 @@
 "t": "EC VSV"
 },
 "Ferenc Laskawy": {
-"a": 18,
+"a": 19,
 "g": 9,
 "n": "Ferenc Laskawy",
 "t": "Ferencvaros"
@@ -15518,7 +15524,7 @@
 "t": "Val Pusteria"
 },
 "Guus van Nes": {
-"a": 17,
+"a": 19,
 "g": 15,
 "n": "Guus van Nes",
 "t": "Vorarlberg"
@@ -15596,7 +15602,7 @@
 "t": "HK Olimpija"
 },
 "Jakob Fuchs": {
-"a": 1,
+"a": 2,
 "g": 1,
 "n": "Jakob Fuchs",
 "t": "Bolzano"
@@ -15753,7 +15759,7 @@
 },
 "Jussi Tammela": {
 "a": 9,
-"g": 11,
+"g": 12,
 "n": "Jussi Tammela",
 "t": "Ferencvaros"
 },
@@ -15891,7 +15897,7 @@
 },
 "Luca Frigo": {
 "a": 10,
-"g": 7,
+"g": 9,
 "n": "Luca Frigo",
 "t": "Bolzano"
 },
@@ -16275,7 +16281,7 @@
 },
 "Noah Serdachny": {
 "a": 17,
-"g": 10,
+"g": 11,
 "n": "Noah Serdachny",
 "t": "Vorarlberg"
 },
@@ -16634,7 +16640,7 @@
 "t": "Val Pusteria"
 },
 "Topi Roenni": {
-"a": 19,
+"a": 20,
 "g": 11,
 "n": "Topi Roenni",
 "t": "Ferencvaros"
@@ -16664,7 +16670,7 @@
 "t": "Fehervar AV19"
 },
 "Turner Elson": {
-"a": 11,
+"a": 12,
 "g": 8,
 "n": "Turner Elson",
 "t": "Bolzano"
@@ -16778,7 +16784,7 @@
 "t": "Ferencvaros"
 }
 },
-"posted": "2026-12-21"
+"posted": "2026-12-22"
 },
 "NHL": {
 "posted": "2026-12-22"
@@ -21824,6 +21830,7 @@
 "n:https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVWNRQTFHcUlHaVRhSXBDbUhzdUFOZWtENVNjSV9UbURPd2tYcGMtSk41c2xDR3I5M1g2aHJ2WWNuTTFVbjIxY1BoZlZSVDg4UFJrTEJfQmxHRTZiUFppeW9GNlZWb1p1R0hiOHo5R0N2RWF2LXN5Ti1NaGVFVWxROHVMUWVRRE5PeGh4aHZidlI2RjJMaDJzNjJ2d3VoZ012WTBwWENBbGp3QTlhNVhmV3IwLS1rM1RNS1JtYlVHWTBrX1JzZUFzemNaOS1Wcm9UZ2E3UVl5Q20?oc=5ehc-red-bull-muenchen": 1797851935.037764,
 "n:https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZTdqS2tIUVBWZjZkU0lFMGpWcVQyLVJQY2ctbHVydEZabjFHTTFiV0lRMzhPenVuQzluMFBQQzZxWThQT1pEdTBVRlpMS1pkRVZGVDdpc284LVlYMlBfY1FoUUNOTm1HczVwY0pLRHJyRTZUa0UxUlBva3BLU3NTWXh4Y01QZHV6QVp0OXp3QmFLS3lRdlJpNlI0M3lNUzZVRDlCQ3FRNC1hQkdKbmVidUpqcHVjb2FWLUFNVlZyRm5fQ0V4eDNUV2JKc1NsSVA4NXlja080UjY?oc=5nuernberg-ice-tigers": 1797829478.987657,
 "n:https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaEdkVnA4TjFmWG5jYnhDc1hjUlc4OGlfWi1Qenk5Wi1HRjR3UEdqWHRnZ2JUaDR2ck1MMjJocmlaRjJLZ2l2TEoxRW1fTURDQnNIRldHRXEzaG1yS2t3c0s0TERzbWRVU04xYk9fbWFmUVdYOXROS1d0MWhHdnpUT3pwLUZCVUVwb1FpQ1VzTUNUZS1iQy13RkoxbHowWUR1MktiVmtvNm1jTEhhek1hNlpMbGdDV3h5UVZPTzVmWVBTRXFrMVZjcUxUUFFTNHl6ZDdrTkVYQVM?oc=5chicago-blackhawks": 1797793421.478193,
+"n:https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQkZDYU9jZmxMRWZjclhhcnVyUThZRXAxUlJyLW9qdktqNVA3VzJxZ1JXZkxhcEdOU1JNWXFkaUNMbHlBU2dtYWJDMzhUMmlDbHdiWGNOMmwzR0VmYmtMWGRQbmk5d1VCVVRNc09obGlESVN1bmtFcm16TlhDa3FFdXN0a2lvNGJORks3NXhhZUdYV3ZNUmlhQkhZTGU2Q3JZUENXZS05R2tDbWRkSW56SmZmd2lnTUY5T01kUThjYnpyV2dkaFpTcThUTGZVVXp5UWZXSXhXTmw?oc=5": 1797972808.05776,
 "n:https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSlBpcHFWZjQzYXVfWDJHN1F4WU5JdUNzMExQNUtIWjB5WWxYVFE4Z3duSE8xZUlkNnBQaEwwSWhoTlJsTExkYlplWk1tcGNIeHFPUFlPS2YtTmJzc0lLUlRRcjJVQnBLbjc5R1RTNTRFRnBtNzZqRnZDSVcxTW1PSV9xcDhZMFZWWXJMbDVQdldUOFdLWVYzOUthS2NWZ3N1TlVWbnJXVE01bU9LdjRDcGdocmtaS2pkQXJZdjJIYXlaX1RZQ2JsR01XVTJMMDdnN21GUnJiOV8?oc=5schwenninger-wild-wings": 1797823144.970103,
 "n:https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMFJ4X2tYWFFLXzRBdWlDcjJGY293XzFGb2stM2paUFJ2cVlEY2VGZmhnNy03Q1ZfeGlfa001cTdjLVpSUnFrdEZKMUc5Tjh0ZzNxbFExWmNWYmZRSWN0bDlDSTI0OE1NeFFxanNLcWdockRLRzlsNHZYOTE5dFhvRVRXWHZDWkdaN3NZQi1VMlpCX04wYVZDT0pFM3E4dTJEc1B5YUZaYWpHMGpXYnhxUGFKQ25MVDZaemxSam81Wk8tTnRnNFNyeHN5MU9kOElaenJxTm01bGc?oc=5detroit-red-wings": 1797876404.978879,
 "n:https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU2p1dHlIOUZhek51NndsWkZtclpkUTliNEREYkFPUnp0VWNvVjN5VS1QZzFHVkxydVVIVUZtZFByS1lRZ1JWVlRISlZ0djkzUWtOQ3lMWmZGS0REd055aDdxc2Z6VU1Ybm1zUFd3SF9ibGVHQXBhTFR6RktfLWhTQ3hZRXpRaGJHcWVCeTl6VzlKTWotZWZvMXdIYnBDNGpiM0FwQ0t1akFwWU5Zc2hIMElRb1Z2V00zOVl4S3BreE9ob0FXRV9SS0NYeHJfVFFNR3UzRE5TblI?oc=5chicago-blackhawks": 1797790486.375465,
@@ -21865,6 +21872,7 @@
 "n:https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN2lLTTkwcnctdmRHVXAwYWJKYzg0WUo4TlF1TUV0ZWpVU1JLNjR2RHg4OFRsc2V0LWRfVTJRci1rX0dWSHBhSE11aUxpOTVzWHk1dlh2cElkMmYxWWsxRUEtUU1OcUxnLVo4X20zYWszMEpzY3l4U2hRRmRmYVJhT0RIeVdLdjhDOVJaZHp6ZXVIQm13Z0dRRVNjZHNSakx4eEdFM1Ywa0lBV3pwYzFKc3lfSmktMUlWc09JQWI1VFFMWW5iUUdiYTdlWVVSRjdKVElzS3dxVkM4Skcy?oc=5pioneers-vorarlberg": 1797837267.414677,
 "n:https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTlQxSVZRY1JiWVY2c1BwWnpfMXRRM214ZXRRd01nX2NaVmc0VW44U1NRSmxheVR4bkN6RjdYdk9ma1ZRdFBRVjhZUVFLVHZ0YkpDcEZmNEJPX0NwbkdOaWlwUm1hYldHVUE5OVd0OEFkVVkxQ1BPZEVldHQ5UlVFQS0tSjZSb1l5SVlkWlNkNWJxTm9JcVRPSnJzd0hTamhVNGhsR2N6N1V2SmxMXzY1U0R4NXNJN0wyYUZnQTJtSzFuZi1BVE5lWFAtbENFWnFlSGw3Vi03R0ZacWp0?oc=5philadelphia-flyers": 1797916329.381817,
 "n:https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVlFiak5iRnJiMHhwc1Q5UTZyTnVKNFlOSi11M0tJckZ4UlBZblZvaDhuTmlKenBLV3doY0R6NUFDQXhwX3hVeUpBTVZLVGVmYzVfNTJMblY4aTZPQXZJWWJIN0pqa19NaXp5dmNPWWltNUE0Tm4wUGVuc2RPajMxNUtZVEZGbmpOMDI4eWFDVkEtLVh6ZEsta1ZLcU8xN2RHbTZUcE11SHQ4M3c0OGJsS3hlQmpvU2Rha0Q4d1lDc2dJa0x4SmRFOGZ1YlBXcnFGVURzeUl0TjdVTldR?oc=5": 1797939678.144602,
+"n:https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaklpRnF0YXhvNEN2dGdHdHBWbk9pbXRNcUNYREY2ckhoS1VzYXV2WFZ2YklOX3RQMjNOTVVjZTJRRUhDd1pGZm5yWF8wMTMta3RYNFV3ODZzZnV3RkFPeHFYMEZCX0UxUUNETExjcTlLM0tQX2NTSkNiTnlobU90NnROdmdkS1VkbS1kWHFtNVlLaXlUb3U0NDg0Y0VPSTF4NnlHa1NTejZBU18tNEt1bmFGdUVQU25UWFdhOVhCTC1BZEJEeGxqeGhtbDBmbDBsanFIcEZxeElLVkFP?oc=5": 1797972808.05776,
 "n:https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd0JaZ05yWnV6RHUtcE5wdEtiTW85bm9TVzhHMzM0N1d5WW8xcDlBaWhfZHZ4LXFYaXVONmNwajNHcnQzaW9aNENLbUhWR3QxU1RxSGRzeUtaanRqVXNnY2FNdTh0cXl5c183TmRQSEJKcndPWnRaM05zVlowVFNfNXpwa1N2TURjMkRsN1dEUFhrVlliTGtoVkVUb0lYRmoxcFRnRzdQMlh6bDR2UkdVaUVyOUhJNjdEdVlFdjI0LVZoM3p4RDhHT3Ntemxvc0MtOFFERlA5YTBRT25H?oc=5": 1797784883.775599,
 "n:https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd0JaZ05yWnV6RHUtcE5wdEtiTW85bm9TVzhHMzM0N1d5WW8xcDlBaWhfZHZ4LXFYaXVONmNwajNHcnQzaW9aNENLbUhWR3QxU1RxSGRzeUtaanRqVXNnY2FNdTh0cXl5c183TmRQSEJKcndPWnRaM05zVlowVFNfNXpwa1N2TURjMkRsN1dEUFhrVlliTGtoVkVUb0lYRmoxcFRnRzdQMlh6bDR2UkdVaUVyOUhJNjdEdVlFdjI0LVZoM3p4RDhHT3Ntemxvc0MtOFFERlA5YTBRT25H?oc=5ehc-freiburg": 1797784608.583879,
 "n:https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd0JaZ05yWnV6RHUtcE5wdEtiTW85bm9TVzhHMzM0N1d5WW8xcDlBaWhfZHZ4LXFYaXVONmNwajNHcnQzaW9aNENLbUhWR3QxU1RxSGRzeUtaanRqVXNnY2FNdTh0cXl5c183TmRQSEJKcndPWnRaM05zVlowVFNfNXpwa1N2TURjMkRsN1dEUFhrVlliTGtoVkVUb0lYRmoxcFRnRzdQMlh6bDR2UkdVaUVyOUhJNjdEdVlFdjI0LVZoM3p4RDhHT3Ntemxvc0MtOFFERlA5YTBRT25H?oc=5eisbaeren-regensburg": 1797786852.964717,
@@ -24565,6 +24573,7 @@
 "n:https://www.hockey-news.info/nach-drei-jahren-pause-nhl-veteran-setzt-seine-karriere-in-schweden-fort/": 1797938660.793899,
 "n:https://www.hockey-news.info/nach-kac-heimniederlage-gegen-feldkirch-das-resultat-ist-zweifellos-sehr-enttaeuschend/": 1797838305.327804,
 "n:https://www.hockey-news.info/nach-referee-aerger-philipp-lukas-kassiert-interne-geldstrafe/": 1797876404.978879,
+"n:https://www.hockey-news.info/nach-zwei-tore-fuehrung-black-wings-linz-muehen-sich-zu-shootout-erfolg/": 1797972808.05776,
 "n:https://www.hockey-news.info/neuauflage-der-finalserie-graz99ers-fehlen-gegen-pustertal-einige-stammspieler/": 1797953431.631579,
 "n:https://www.hockey-news.info/neue-eisanlage-in-lienz-baustart-fruehestens-2028-geplant/": 1797922417.773121,
 "n:https://www.hockey-news.info/nhl-boss-bettman-rueckkehr-nach-oesterreich-ist-nicht-ausgeschlossen/": 1797938660.793899,
@@ -24572,6 +24581,7 @@
 "n:https://www.hockey-news.info/olimpija-ljubljana-laesst-gegen-die-vienna-capitals-nichts-anbrennen/": 1797972157.033146,
 "n:https://www.hockey-news.info/overtime-sieg-graz99ers-gewinnen-auch-zweites-duell-mit-dem-hc-milano/": 1797790486.375465,
 "n:https://www.hockey-news.info/pioneers-head-coach-ojanen-vor-drittem-duell-mit-bozen-begegnungen-waren-hart-umkaempft/": 1797883272.244228,
+"n:https://www.hockey-news.info/pioneers-vorarlberg-besiegen-auch-den-hc-bozen/": 1797972808.05776,
 "n:https://www.hockey-news.info/pioneers-vorarlberg-ueberraschen-beim-kac/": 1797792485.477171,
 "n:https://www.hockey-news.info/pustertal-behaelt-gegen-graz99ers-seine-weisse-weste/": 1797969137.888858,
 "n:https://www.hockey-news.info/sanierungsverfahren-auf-den-vsv-warten-richtungsweisende-wochen/": 1797966120.190489,
@@ -25239,6 +25249,7 @@
 "t:del2 jetzt im liveticker starbulls kracher gegen die deg wann fliegen die kusche:duesseldorfer-eg": 1797784608.583879,
 "t:del2 jetzt im liveticker starbulls kracher gegen die deg wann fliegen die kusche:starbulls-rosenheim": 1797786852.964717,
 "t:del2 kassel huskies bayreuth tigers eishockey magazin com:kassel-huskies": 1797826134.319126,
+"t:del2 kassel huskies dresdner eisloewen eishockey magazin com": 1797972808.05776,
 "t:del2 kassel huskies dresdner eisloewen eishockey magazin com:dresdner-eisloewen": 1797786852.964717,
 "t:del2 kassel huskies eispiraten crimmitschau eishockey magazin com": 1797896104.132704,
 "t:del2 kassel huskies eispiraten crimmitschau eishockey magazin com:eispiraten-crimmitschau": 1797786852.964717,
@@ -25434,6 +25445,7 @@
 "t:eisbsren berlin gegen erc ingolstadt penny del eishockey magazin com:erc-ingolstadt": 1797829478.987657,
 "t:eisbsren berlin gegen fischtown pinguins bremerhaven penny del eishockey magazin": 1797911467.712871,
 "t:eisbsren berlin gegen fischtown pinguins bremerhaven penny del eishockey magazin:fischtown-pinguins": 1797850893.531742,
+"t:eisbsren berlin gegen grizzlys wolfsburg penny del eishockey magazin com": 1797972808.05776,
 "t:eisbsren berlin gegen pinguins bremerhaven penny del eishockey magazin com": 1797820164.144644,
 "t:eisbsren berlin gegen red bull mynchen penny del eishockey magazin com": 1797901933.273338,
 "t:eisbsren berlin gegen schwenninger wild wings penny del eishockey magazin com": 1797952378.202492,
@@ -26381,6 +26393,7 @@
 "t:nach referee aerger philipp lukas kassiert interne geldstrafe": 1797876404.978879,
 "t:nach sieg gegen iserlohn am ende zaehlen nur die punkte suedkurier:iserlohn-roosters": 1797876404.978879,
 "t:nach zuvor vier niederlagen schwenninger wild wings beenden negativlauf nach rue:schwenninger-wild-wings": 1797790486.375465,
+"t:nach zwei tore fuehrung black wings linz muehen sich zu shootout erfolg": 1797972808.05776,
 "t:nachtraegliche strafe und busse gegen hcd spieler blick": 1797785744.007188,
 "t:nachtraegliche strafe und busse gegen hcd spieler blick:hc-davos": 1797794470.67179,
 "t:naechste hiobsbotschaft ein weiterer verletzter bei red bull salzburg hockey new:ec-red-bull-salzburg": 1797786852.964717,
@@ -26705,6 +26718,7 @@
 "t:pioneers im aufwind nach sieg beim rekordmeister kommt der leader kronen zeitung:pioneers-vorarlberg": 1797919469.130772,
 "t:pioneers verlieren in ungarn deutlich eishockey net:fehervar-av19": 1797787226.158748,
 "t:pioneers verlieren in ungarn deutlich eishockey net:pioneers-vorarlberg": 1797787226.158748,
+"t:pioneers vorarlberg besiegen auch den hc bozen": 1797972808.05776,
 "t:pioneers vorarlberg ueberraschen beim kac": 1797792485.477171,
 "t:pioneers vorarlberg wollen tabellenfuehrer bozen aergern vol at:pioneers-vorarlberg": 1797858669.844851,
 "t:pittsburgh penguins does a reunion with the ottawa senators make sense for erik :ottawa-senators": 1797811210.643951,
