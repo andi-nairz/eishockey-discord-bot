@@ -242,8 +242,8 @@
 "t": 1797963528.645856
 },
 "ICE:1856839": {
-"s": "live",
-"t": 1797963406.185696
+"s": "final",
+"t": 1797971233.572136
 },
 "ICE:1856840": {
 "s": "final",
@@ -593,7 +593,7 @@
 "live:ICE:2026-12-20": "1584249580940165142",
 "live:ICE:2026-12-20:sig": "✅ 🦅 FTC Ferencváros **5 : 6** 🦅 EC VSV\n✅ 🔵 Fehérvár AV19 **1 : 5** 🐺 HC Pustertal\n✅ 🏛️ Vienna Capitals **4 : 3** 🐂 EC Red Bull Salzburg\n✅ 😈 HC Milano **1 : 2** (n. V.) 9️⃣ Graz99ers\n✅ 🖤 Black Wings Linz **4 : 3** (n. P.) 🦈 HC TWK Innsbruck\n✅ 🔴 EC KAC **1 : 5** 🧭 Pioneers Vorarlberg\n✅ 🦊 HCB Südtirol **2 : 5** 🐉 HK Olimpija Ljubljana",
 "live:ICE:2026-12-22": "1584707787215212636",
-"live:ICE:2026-12-22:sig": "✅ 9️⃣ Graz99ers **2 : 3** 🐺 HC Pustertal\n🔴 🦅 EC VSV **1 : 3**  `P3` 🔵 Fehérvár AV19\n🔴 🖤 Black Wings Linz **4 : 4**  `live` 😈 HC Milano\n🔴 🐉 HK Olimpija Ljubljana **5 : 2**  `P3` 🏛️ Vienna Capitals\n🔴 🦈 HC TWK Innsbruck **4 : 1**  `P3` 🦅 FTC Ferencváros\n🔴 🧭 Pioneers Vorarlberg **2 : 3**  `P3` 🦊 HCB Südtirol",
+"live:ICE:2026-12-22:sig": "✅ 9️⃣ Graz99ers **2 : 3** 🐺 HC Pustertal\n🔴 🦅 EC VSV **1 : 3**  `P3` 🔵 Fehérvár AV19\n🔴 🖤 Black Wings Linz **4 : 4**  `Verlängerung` 😈 HC Milano\n🔴 🐉 HK Olimpija Ljubljana **6 : 2**  `P3` 🏛️ Vienna Capitals\n✅ 🦈 HC TWK Innsbruck **4 : 2** 🦅 FTC Ferencváros\n🔴 🧭 Pioneers Vorarlberg **3 : 3**  `P3` 🦊 HCB Südtirol",
 "live:NHL:2026-12-20": "1584249579363373249",
 "live:NHL:2026-12-20:sig": "✅ 🪶 Chicago Blackhawks **2 : 5** 🏛️ Ottawa Senators\n✅ 🐻 Boston Bruins **1 : 4** 🟠 Philadelphia Flyers\n🔴 Red Wings **0 : 0**  `1. Drittel 04:58 Pause` ⚡ Tampa Bay Lightning\n🔴 Jets **0 : 2**  `1. Drittel 06:28 Pause` Stars",
 "live:NHL:2026-12-21": "1584351668735054026",
@@ -603,7 +603,7 @@
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
-"live:NL:2026-12-22:sig": "🔴 🐉 HC Ajoie **4 : 4**  `live` 🌊 SC Rapperswil-Jona Lakers\n🔴 ⛷️ HC Davos **1 : 2**  `live` 🔴 EHC Biel-Bienne\n🔴 ✈️ EHC Kloten **1 : 2**  `live` 🦁 ZSC Lions\n🔴 ⚫ HC Lugano **2 : 2**  `live` 🏔️ HC Ambrì-Piotta\n🔴 🔷 EV Zug **4 : 0**  `live` 🐻 SC Bern",
+"live:NL:2026-12-22:sig": "🔴 🐉 HC Ajoie **4 : 4**  `P3` 🌊 SC Rapperswil-Jona Lakers\n🔴 ⛷️ HC Davos **1 : 2**  `live` 🔴 EHC Biel-Bienne\n🔴 ✈️ EHC Kloten **1 : 2**  `live` 🦁 ZSC Lions\n🔴 ⚫ HC Lugano **2 : 2**  `live` 🏔️ HC Ambrì-Piotta\n🔴 🔷 EV Zug **4 : 0**  `P3` 🐻 SC Bern",
 "live:SL:2026-12-20": "1584249584119586978",
 "live:SL:2026-12-20:sig": "✅ 🦁 GCK Lions **0 : 2** 🦈 EHC Basel\n✅ ☀️ HC Sierre **4 : 3** (n. P.) 🐭 EHC Olten\n✅ 🐍 Bellinzona Snakes **3 : 5** 🐝 HC La Chaux-de-Fonds\n✅ 🔴 EHC Visp **1 : 0** 🐐 EHC Chur",
 "live:SL:2026-12-22": "1584707800141922315",
@@ -619,10 +619,10 @@
 "score:DEL:1807803": "4:4",
 "score:DEL:1807809": "4:2",
 "score:ICE:1856835": "4:4",
-"score:ICE:1856838": "5:2",
+"score:ICE:1856838": "6:2",
 "score:ICE:1856839": "4:1",
 "score:ICE:1856840": "2:3",
-"score:ICE:1856843": "2:3",
+"score:ICE:1856843": "3:3",
 "score:ICE:1856846": "5:6",
 "score:ICE:1856851": "4:3",
 "score:ICE:1856852": "1:2",
