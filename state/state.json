@@ -95,6 +95,14 @@
 "s": "final",
 "t": 1797784608.583879
 },
+"DEL2:1818350": {
+"s": "live",
+"t": 1798050786.273678
+},
+"DEL2:1818354": {
+"s": "live",
+"t": 1798050718.690258
+},
 "DEL2:1818356": {
 "s": "final",
 "t": 1797784608.583879
@@ -111,9 +119,17 @@
 "s": "final",
 "t": 1797784608.583879
 },
+"DEL2:1818366": {
+"s": "live",
+"t": 1798050718.690258
+},
 "DEL2:1818369": {
 "s": "final",
 "t": 1797784608.583879
+},
+"DEL2:1818372": {
+"s": "live",
+"t": 1798050978.49516
 },
 "DEL2:1818373": {
 "s": "final",
@@ -155,6 +171,10 @@
 "s": "final",
 "t": 1797784608.583879
 },
+"DEL:1807811": {
+"s": "live",
+"t": 1798050852.021672
+},
 "DEL:1807812": {
 "s": "final",
 "t": 1797784608.583879
@@ -195,9 +215,29 @@
 "s": "final",
 "t": 1797784608.583879
 },
+"DEL:1807822": {
+"s": "live",
+"t": 1798050718.690258
+},
+"DEL:1807823": {
+"s": "live",
+"t": 1798050718.690258
+},
+"DEL:1807824": {
+"s": "live",
+"t": 1798050914.561691
+},
 "DEL:1807825": {
 "s": "final",
 "t": 1797784608.583879
+},
+"DEL:1807826": {
+"s": "live",
+"t": 1798050786.273678
+},
+"DEL:1807827": {
+"s": "live",
+"t": 1798050718.690258
 },
 "DEL:1807828": {
 "s": "final",
@@ -653,11 +693,11 @@
 "live:DEL2:2026-12-20": "1584249582295060514",
 "live:DEL2:2026-12-20:sig": "✅ 🐺 Kassel Huskies **5 : 1** 🏴‍☠️ Eispiraten Crimmitschau\n✅ 🦁 Dresdner Eislöwen **3 : 2** ⚙️ Bietigheim Steelers\n✅ ⭐ Ravensburg Towerstars **1 : 4** 🔴 EC Bad Nauheim\n✅ 🦊 Lausitzer Füchse **5 : 3** 🪶 Memmingen Indians\n✅ 🐂 Starbulls Rosenheim **3 : 1** 🔴 Düsseldorfer EG\n✅ 😈 Blue Devils Weiden **4 : 1** 🐻‍❄️ Eisbären Regensburg\n✅ 🐺 EHC Freiburg **1 : 4** 🏰 EV Landshut",
 "live:DEL2:2026-12-23": "1585069619188600996",
-"live:DEL2:2026-12-23:sig": "🔴 🦁 Dresdner Eislöwen **0 : 0**  `P1` ⭐ Ravensburg Towerstars\n⏳ 🔴 Düsseldorfer EG `19:30` 🪶 Memmingen Indians\n⏳ 🐺 EHC Freiburg `19:30` 🐺 Kassel Huskies\n⏳ 🦊 Lausitzer Füchse `19:30` 🔴 EC Bad Nauheim\n⏳ 🐂 Starbulls Rosenheim `19:30` ⚙️ Bietigheim Steelers\n⏳ 😈 Blue Devils Weiden `20:00` 🏴‍☠️ Eispiraten Crimmitschau\n⏳ 🐻‍❄️ Eisbären Regensburg `20:00` 🏰 EV Landshut",
+"live:DEL2:2026-12-23:sig": "🔴 🦁 Dresdner Eislöwen **0 : 1**  `P1` ⭐ Ravensburg Towerstars\n🔴 🔴 Düsseldorfer EG **0 : 0**  `P1` 🪶 Memmingen Indians\n⏳ 🐺 EHC Freiburg `19:30` 🐺 Kassel Huskies\n🔴 🦊 Lausitzer Füchse **0 : 0**  `P1` 🔴 EC Bad Nauheim\n🔴 🐂 Starbulls Rosenheim **0 : 0**  `P1` ⚙️ Bietigheim Steelers\n⏳ 😈 Blue Devils Weiden `20:00` 🏴‍☠️ Eispiraten Crimmitschau\n⏳ 🐻‍❄️ Eisbären Regensburg `20:00` 🏰 EV Landshut",
 "live:DEL:2026-12-20": "1584249580017557597",
 "live:DEL:2026-12-20:sig": "✅ 🐆 Augsburger Panther **3 : 2** (n. V.) 🐧 Fischtown Pinguins\n✅ 🐻‍❄️ Eisbären Berlin **3 : 4** 🐆 ERC Ingolstadt\n✅ 🦈 Kölner Haie **2 : 1** (n. V.) 🦅 Adler Mannheim\n✅ 🐂 EHC Red Bull München **2 : 0** 🐧 Krefeld Pinguine\n✅ 🐯 Nürnberg Ice Tigers **4 : 2** 🐅 Straubing Tigers\n✅ 🪽 Schwenninger Wild Wings **4 : 2** 🐓 Iserlohn Roosters\n✅ 🦁 Löwen Frankfurt **5 : 4** (n. P.) 🐻 Grizzlys Wolfsburg",
 "live:DEL:2026-12-23": "1585069616689057964",
-"live:DEL:2026-12-23:sig": "⏳ 🦅 Adler Mannheim `19:30` 🐅 Straubing Tigers\n🔴 🐧 Fischtown Pinguins **0 : 0**  `P1` 🐆 ERC Ingolstadt\n⏳ 🐂 EHC Red Bull München `19:30` 🪽 Schwenninger Wild Wings\n⏳ 🐓 Iserlohn Roosters `19:30` 🐻‍❄️ Eisbären Berlin\n⏳ 🦈 Kölner Haie `19:30` 🐆 Augsburger Panther\n⏳ 🐧 Krefeld Pinguine `19:30` 🐻 Grizzlys Wolfsburg\n⏳ 🐯 Nürnberg Ice Tigers `19:30` 🦁 Löwen Frankfurt",
+"live:DEL:2026-12-23:sig": "🔴 🦅 Adler Mannheim **0 : 0**  `P1` 🐅 Straubing Tigers\n🔴 🐧 Fischtown Pinguins **0 : 0**  `P1` 🐆 ERC Ingolstadt\n🔴 🐂 EHC Red Bull München **0 : 0**  `P1` 🪽 Schwenninger Wild Wings\n🔴 🐓 Iserlohn Roosters **0 : 0**  `P1` 🐻‍❄️ Eisbären Berlin\n🔴 🦈 Kölner Haie **0 : 1**  `P1` 🐆 Augsburger Panther\n🔴 🐧 Krefeld Pinguine **1 : 0**  `P1` 🐻 Grizzlys Wolfsburg\n🔴 🐯 Nürnberg Ice Tigers **0 : 0**  `P1` 🦁 Löwen Frankfurt",
 "live:ICE:2026-12-20": "1584249580940165142",
 "live:ICE:2026-12-20:sig": "✅ 🦅 FTC Ferencváros **5 : 6** 🦅 EC VSV\n✅ 🔵 Fehérvár AV19 **1 : 5** 🐺 HC Pustertal\n✅ 🏛️ Vienna Capitals **4 : 3** 🐂 EC Red Bull Salzburg\n✅ 😈 HC Milano **1 : 2** (n. V.) 9️⃣ Graz99ers\n✅ 🖤 Black Wings Linz **4 : 3** (n. P.) 🦈 HC TWK Innsbruck\n✅ 🔴 EC KAC **1 : 5** 🧭 Pioneers Vorarlberg\n✅ 🦊 HCB Südtirol **2 : 5** 🐉 HK Olimpija Ljubljana",
 "live:ICE:2026-12-22": "1584707787215212636",
@@ -688,12 +728,21 @@
 "score:DEL2:1818330": "1:4",
 "score:DEL2:1818332": "1:4",
 "score:DEL2:1818337": "4:1",
-"score:DEL2:1818347": "0:0",
+"score:DEL2:1818347": "0:1",
+"score:DEL2:1818350": "0:0",
+"score:DEL2:1818354": "0:0",
+"score:DEL2:1818366": "0:0",
 "score:DEL:1807793": "2:0",
 "score:DEL:1807795": "4:2",
 "score:DEL:1807803": "4:4",
 "score:DEL:1807809": "4:2",
+"score:DEL:1807811": "0:0",
 "score:DEL:1807814": "0:0",
+"score:DEL:1807822": "0:1",
+"score:DEL:1807823": "1:0",
+"score:DEL:1807824": "0:0",
+"score:DEL:1807826": "0:0",
+"score:DEL:1807827": "0:0",
 "score:ICE:1856835": "4:4",
 "score:ICE:1856838": "5:2",
 "score:ICE:1856839": "3:1",
@@ -24231,6 +24280,7 @@
 "n:https://news.google.com/rss/articles/CBMilwFBVV95cUxPVTFnNi1OVV9XemFJN1pmZDd6OGU4TUpBWS0tTGcyTnpidXJkOVhTZ25yb00zVm56bTdMMThfeFVvOUZvTU5paWFMSFlJVHdNeWVSbHhVUjd2UUw2MEVDTVpINFRGRFhyYS1IajJKa01MWjYxckJvYmNxSFBLVmV3dDVlc1R1NlFSOFFPTU8zLXBqbGxjRk5Z?oc=5augsburger-panther": 1797790486.375465,
 "n:https://news.google.com/rss/articles/CBMilwFBVV95cUxPVTFnNi1OVV9XemFJN1pmZDd6OGU4TUpBWS0tTGcyTnpidXJkOVhTZ25yb00zVm56bTdMMThfeFVvOUZvTU5paWFMSFlJVHdNeWVSbHhVUjd2UUw2MEVDTVpINFRGRFhyYS1IajJKa01MWjYxckJvYmNxSFBLVmV3dDVlc1R1NlFSOFFPTU8zLXBqbGxjRk5Z?oc=5fischtown-pinguins": 1797790486.375465,
 "n:https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVo1WEtsejhmYW53RC1pa05HUFdtYktJV0pwVzhNTzZKWmlGOTJCdTJVY1d0dDB5MDlNNVhkMXVLX1VsV3UtMVhZd3UtRV9CNUV1VUFsMjQ2Q05mdXhyelJReWljODg3cWFEbTVuVGg4eXBiSDFyZEZXVmg0S0szTkxwNTJKYXV0NTJha05iZjBoWmg4dFp3?oc=5memmingen-indians": 1797858669.844851,
+"n:https://news.google.com/rss/articles/CBMilwFBVV95cUxPbktfMkpPdFNjSGNTXzF2Rkw0cmpQR1RraVJIbUttMFNuZEk5SGYtWjJuS0lFNlg0dU9IY3BBSkQ1TWViZ0t1MjlndHNuT2p0cW0xeGFyVlZ5V2tqME9CSkgyMWxfd0Z2bGtyLUNEMlY1OGRJMGttWHZ1clVPWnJIeVlwVW9STmk5eDBWYklDaGd3N3ltN1hN?oc=5": 1798050978.49516,
 "n:https://news.google.com/rss/articles/CBMilwFBVV95cUxQNEFDYS1ieF9tNWFfMDlYeWZEWVNtVDhkWDRud2pRRTJxSXFzdXVRRUNrWWhjYlAxcXlYYVBib0w5YmxwcHE3UEE4ZUFsd3JxSkh3MnV5MGlpaG8tM1ZISXBiSlFibFhQbnV4aWtXa0k2Z3NWOG0tX3gweUpnUFZKYmQ1MHg0QkdOUWhiX2EwU1k4X21qY0VV?oc=5iserlohn-roosters": 1797798423.2412,
 "n:https://news.google.com/rss/articles/CBMilwFBVV95cUxQNEFDYS1ieF9tNWFfMDlYeWZEWVNtVDhkWDRud2pRRTJxSXFzdXVRRUNrWWhjYlAxcXlYYVBib0w5YmxwcHE3UEE4ZUFsd3JxSkh3MnV5MGlpaG8tM1ZISXBiSlFibFhQbnV4aWtXa0k2Z3NWOG0tX3gweUpnUFZKYmQ1MHg0QkdOUWhiX2EwU1k4X21qY0VV?oc=5schwenninger-wild-wings": 1797798423.2412,
 "n:https://news.google.com/rss/articles/CBMilwFBVV95cUxQNER6NlhTTGFac0dLQUNjakJ0QVltZm5XRW5KUUVSQlM0Qk1iSjl6WW9PcWRpa19fRkVaeDZBOFgzb1lHN2plTnYtSVh0R0l2VWZEZm5hNDNwLTVKMVdNaHZYR0RHVW5KWkdLcDk2bm1FR25ISFdYRW5tUm1GRkV0UmZhcmNIYzV5NF9uTmtBUWVTSEdPd1VV?oc=5anaheim-ducks": 1797801288.434669,
@@ -24804,6 +24854,7 @@
 "n:https://news.google.com/rss/articles/CBMiowFBVV95cUxQR0s2U0pMbFNvT0J1aW9YTlVGQWVVcGFjckUxTWRBN2xpM2hheDl2WnBvWU5WdHVpVURYTHNQV1hCS1pKQ3VlQjJKaHBFRnBwLUlKcWNBMHJzWE9kanZnZ3Rlakk1Ml9KSXIxakhzdUNQY0ttN0ZZSHVsRHpCdHZuNzFBZWhNWFdoaUFHbEZVdWUyM3lHakYtM2JLZlZSa3VWZ3VR?oc=5seattle-kraken": 1797916329.381817,
 "n:https://news.google.com/rss/articles/CBMiowFBVV95cUxQRkpPZ1FsY09MXzVFYVZMblRrckhuYVdTSUdEZktIeFV4MEFlbldBSHpBM241S0lETU0wWHhtVU44ay1welBqX0Q2NzdUckwzT092bWRha3MzM3BEUU1OZWpmbnM4dklEVVNwdFlDSXhRZTZLUEdLSkh6bXJtNVhhQmFZZ0ZpTTFkZDBuOTBoSl9TMnJZYnpUMzd2bDdmV3Eyd1Bv?oc=5new-york-islanders": 1797995146.935069,
 "n:https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2F5bkRhMS1NN2lkMTF1WWMxdjljU1RZN3VCODItZUR4Vy1FTkhmZWR6Zl9JMWlTb3JBWGtZV1Z6clNUQkdyajBGSlZpMDFnSmwxMS1zUDdHXzRreEp6VmRRWkV0b21yWmhnR0RZYW85YlB2cU9kMm5CSG54S1dHSDhPbWRCNTQzWXpWUF9naFpSNVIyVWdyc0d3dzUtNWQ3RGFr?oc=5ehc-kloten": 1797966120.190489,
+"n:https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0ZtTEZkdXNHNXFISU1MOENkRWMycWpzY0lRcWR2WDZJOWxoSWNWZzZURUwxTmRaWWRfUzBRY0tvYlZURWRKeHA1X1Z0YW54aXpDc1lBZlNTbTZaelB1cmdUZnVWS19xdVNTOVhZd3kydjhVY3RnWU5EQ0o5b1NkbnFQRXNQbVFSdlpyeWFtSElCWkhKTC1RV1UyVEZac0g3d2Q0?oc=5": 1798050978.49516,
 "n:https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0ZtTEZkdXNHNXFISU1MOENkRWMycWpzY0lRcWR2WDZJOWxoSWNWZzZURUwxTmRaWWRfUzBRY0tvYlZURWRKeHA1X1Z0YW54aXpDc1lBZlNTbTZaelB1cmdUZnVWS19xdVNTOVhZd3kydjhVY3RnWU5EQ0o5b1NkbnFQRXNQbVFSdlpyeWFtSElCWkhKTC1RV1UyVEZac0g3d2Q0?oc=5adler-mannheim": 1797941507.735337,
 "n:https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0ZtTEZkdXNHNXFISU1MOENkRWMycWpzY0lRcWR2WDZJOWxoSWNWZzZURUwxTmRaWWRfUzBRY0tvYlZURWRKeHA1X1Z0YW54aXpDc1lBZlNTbTZaelB1cmdUZnVWS19xdVNTOVhZd3kydjhVY3RnWU5EQ0o5b1NkbnFQRXNQbVFSdlpyeWFtSElCWkhKTC1RV1UyVEZac0g3d2Q0?oc=5eisbaeren-berlin": 1797991306.609297,
 "n:https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0ZtTEZkdXNHNXFISU1MOENkRWMycWpzY0lRcWR2WDZJOWxoSWNWZzZURUwxTmRaWWRfUzBRY0tvYlZURWRKeHA1X1Z0YW54aXpDc1lBZlNTbTZaelB1cmdUZnVWS19xdVNTOVhZd3kydjhVY3RnWU5EQ0o5b1NkbnFQRXNQbVFSdlpyeWFtSElCWkhKTC1RV1UyVEZac0g3d2Q0?oc=5straubing-tigers": 1797941507.735337,
@@ -27145,6 +27196,7 @@
 "t:eishockey national league die tigers bescheren ihrem 104 jaehrigen fan eine freu": 1798047993.343431,
 "t:eishockey national league die tigers bescheren ihrem 104 jaehrigen fan eine freu:scl-tigers": 1798048912.686853,
 "t:eishockey national league joly kroent hcap aufholjagd gegen zsc lions sport ch:hc-ajoie": 1797804173.987338,
+"t:eishockey national league miro aaltonen jamiro reber und loris wey geben ihr com": 1798050978.49516,
 "t:eishockey national league nur ein team das noch keinen shorthander erzielt hat s": 1797854795.166819,
 "t:eishockey national league nur ein team das noch keinen shorthander erzielt hat s:ehc-kloten": 1797894024.795413,
 "t:eishockey national league nur ein team das noch keinen shorthander erzielt hat s:geneve-servette-hc": 1797880289.034433,
@@ -28011,6 +28063,7 @@
 "t:live updates oilers vs ducks nhl com:edmonton-oilers": 1797820164.144644,
 "t:live updates score streaming penguins vs canadiens 7 08 p m dk pittsburgh sports:pittsburgh-penguins": 1798017678.207495,
 "t:livecenter adler mannheim:adler-mannheim": 1797984461.232959,
+"t:liveticker adler mannheim straubing tigers 0 0 live 29 spieltag del 2026 2027 sp": 1798050978.49516,
 "t:liveticker adler mannheim straubing tigers 29 spieltag del 2026 2027 sport de:adler-mannheim": 1797941507.735337,
 "t:liveticker adler mannheim straubing tigers 29 spieltag del 2026 2027 sport de:eisbaeren-berlin": 1797991306.609297,
 "t:liveticker adler mannheim straubing tigers 29 spieltag del 2026 2027 sport de:straubing-tigers": 1797941507.735337,
