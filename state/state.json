@@ -535,6 +535,10 @@
 "s": "final",
 "t": 1797974354.315636
 },
+"NL:1791219": {
+"s": "live",
+"t": 1798051750.743449
+},
 "NL:1791220": {
 "s": "live",
 "t": 1798051616.028235
@@ -699,6 +703,10 @@
 "s": "live",
 "t": 1798051616.028235
 },
+"SL:1820206": {
+"s": "live",
+"t": 1798051687.621975
+},
 "SL:1820218": {
 "s": "final",
 "t": 1797784608.583879
@@ -725,7 +733,7 @@
 "live:DEL:2026-12-20": "1584249580017557597",
 "live:DEL:2026-12-20:sig": "✅ 🐆 Augsburger Panther **3 : 2** (n. V.) 🐧 Fischtown Pinguins\n✅ 🐻‍❄️ Eisbären Berlin **3 : 4** 🐆 ERC Ingolstadt\n✅ 🦈 Kölner Haie **2 : 1** (n. V.) 🦅 Adler Mannheim\n✅ 🐂 EHC Red Bull München **2 : 0** 🐧 Krefeld Pinguine\n✅ 🐯 Nürnberg Ice Tigers **4 : 2** 🐅 Straubing Tigers\n✅ 🪽 Schwenninger Wild Wings **4 : 2** 🐓 Iserlohn Roosters\n✅ 🦁 Löwen Frankfurt **5 : 4** (n. P.) 🐻 Grizzlys Wolfsburg",
 "live:DEL:2026-12-23": "1585069616689057964",
-"live:DEL:2026-12-23:sig": "🔴 🦅 Adler Mannheim **1 : 0**  `P1` 🐅 Straubing Tigers\n🔴 🐧 Fischtown Pinguins **0 : 0**  `P1` 🐆 ERC Ingolstadt\n🔴 🐂 EHC Red Bull München **1 : 0**  `P1` 🪽 Schwenninger Wild Wings\n🔴 🐓 Iserlohn Roosters **0 : 0**  `P1` 🐻‍❄️ Eisbären Berlin\n🔴 🦈 Kölner Haie **1 : 1**  `P1` 🐆 Augsburger Panther\n🔴 🐧 Krefeld Pinguine **1 : 1**  `P1` 🐻 Grizzlys Wolfsburg\n🔴 🐯 Nürnberg Ice Tigers **1 : 0**  `P1` 🦁 Löwen Frankfurt",
+"live:DEL:2026-12-23:sig": "🔴 🦅 Adler Mannheim **2 : 0**  `P1` 🐅 Straubing Tigers\n🔴 🐧 Fischtown Pinguins **1 : 0**  `P1` 🐆 ERC Ingolstadt\n🔴 🐂 EHC Red Bull München **1 : 0**  `P1` 🪽 Schwenninger Wild Wings\n🔴 🐓 Iserlohn Roosters **0 : 0**  `P1` 🐻‍❄️ Eisbären Berlin\n🔴 🦈 Kölner Haie **1 : 2**  `P1` 🐆 Augsburger Panther\n🔴 🐧 Krefeld Pinguine **2 : 2**  `P1` 🐻 Grizzlys Wolfsburg\n🔴 🐯 Nürnberg Ice Tigers **1 : 0**  `P1` 🦁 Löwen Frankfurt",
 "live:ICE:2026-12-20": "1584249580940165142",
 "live:ICE:2026-12-20:sig": "✅ 🦅 FTC Ferencváros **5 : 6** 🦅 EC VSV\n✅ 🔵 Fehérvár AV19 **1 : 5** 🐺 HC Pustertal\n✅ 🏛️ Vienna Capitals **4 : 3** 🐂 EC Red Bull Salzburg\n✅ 😈 HC Milano **1 : 2** (n. V.) 9️⃣ Graz99ers\n✅ 🖤 Black Wings Linz **4 : 3** (n. P.) 🦈 HC TWK Innsbruck\n✅ 🔴 EC KAC **1 : 5** 🧭 Pioneers Vorarlberg\n✅ 🦊 HCB Südtirol **2 : 5** 🐉 HK Olimpija Ljubljana",
 "live:ICE:2026-12-22": "1584707787215212636",
@@ -743,13 +751,13 @@
 "live:NL:2026-12-22": "1584707797386526762",
 "live:NL:2026-12-22:sig": "✅ 🐉 HC Ajoie **5 : 4** (n. P.) 🌊 SC Rapperswil-Jona Lakers\n✅ ⛷️ HC Davos **4 : 2** 🔴 EHC Biel-Bienne\n✅ ✈️ EHC Kloten **1 : 4** 🦁 ZSC Lions\n✅ ⚫ HC Lugano **3 : 4** (n. P.) 🏔️ HC Ambrì-Piotta\n✅ 🔷 EV Zug **5 : 1** 🐻 SC Bern",
 "live:NL:2026-12-23": "1585069613547524148",
-"live:NL:2026-12-23:sig": "🔴 🏔️ HC Ambrì-Piotta **0 : 0**  `P1` ⛷️ HC Davos\n🔴 🐻 SC Bern **0 : 0**  `P1` 🐉 HC Fribourg-Gottéron\n🔴 🦅 Genève-Servette HC **0 : 0**  `P1` ✈️ EHC Kloten\n⏳ 🦁 Lausanne HC `19:45` 🐉 HC Ajoie\n🔴 🌊 SC Rapperswil-Jona Lakers **0 : 0**  `P1` 🔷 EV Zug\n🔴 🐯 SCL Tigers **0 : 0**  `P1` ⚫ HC Lugano\n🔴 🦁 ZSC Lions **0 : 0**  `P1` 🔴 EHC Biel-Bienne",
+"live:NL:2026-12-23:sig": "🔴 🏔️ HC Ambrì-Piotta **1 : 0**  `P1` ⛷️ HC Davos\n🔴 🐻 SC Bern **0 : 0**  `P1` 🐉 HC Fribourg-Gottéron\n🔴 🦅 Genève-Servette HC **0 : 0**  `P1` ✈️ EHC Kloten\n🔴 🦁 Lausanne HC **0 : 0**  `P1` 🐉 HC Ajoie\n🔴 🌊 SC Rapperswil-Jona Lakers **0 : 0**  `P1` 🔷 EV Zug\n🔴 🐯 SCL Tigers **0 : 0**  `P1` ⚫ HC Lugano\n🔴 🦁 ZSC Lions **0 : 0**  `P1` 🔴 EHC Biel-Bienne",
 "live:SL:2026-12-20": "1584249584119586978",
 "live:SL:2026-12-20:sig": "✅ 🦁 GCK Lions **0 : 2** 🦈 EHC Basel\n✅ ☀️ HC Sierre **4 : 3** (n. P.) 🐭 EHC Olten\n✅ 🐍 Bellinzona Snakes **3 : 5** 🐝 HC La Chaux-de-Fonds\n✅ 🔴 EHC Visp **1 : 0** 🐐 EHC Chur",
 "live:SL:2026-12-22": "1584707800141922315",
 "live:SL:2026-12-22:sig": "✅ 🐝 HC La Chaux-de-Fonds **0 : 3** ☀️ HC Sierre\n✅ 🐭 EHC Olten **6 : 5** 🏔️ EHC Arosa\n✅ 🐐 EHC Chur **3 : 2** 🦁 GCK Lions",
 "live:SL:2026-12-23": "1585069614516281457",
-"live:SL:2026-12-23:sig": "⏳ 🦈 EHC Basel `19:45` 🐍 Bellinzona Snakes\n🔴 🍎 HC Thurgau **0 : 0**  `P1` 🔴 EHC Visp",
+"live:SL:2026-12-23:sig": "🔴 🦈 EHC Basel **0 : 0**  `P1` 🐍 Bellinzona Snakes\n🔴 🍎 HC Thurgau **0 : 1**  `P1` 🔴 EHC Visp",
 "score:DEL2:1818326": "3:2",
 "score:DEL2:1818327": "3:1",
 "score:DEL2:1818328": "5:3",
@@ -765,10 +773,10 @@
 "score:DEL:1807795": "4:2",
 "score:DEL:1807803": "4:4",
 "score:DEL:1807809": "4:2",
-"score:DEL:1807811": "1:0",
-"score:DEL:1807814": "0:0",
-"score:DEL:1807822": "1:1",
-"score:DEL:1807823": "1:1",
+"score:DEL:1807811": "2:0",
+"score:DEL:1807814": "1:0",
+"score:DEL:1807822": "1:2",
+"score:DEL:1807823": "2:2",
 "score:DEL:1807824": "0:0",
 "score:DEL:1807826": "1:0",
 "score:DEL:1807827": "1:0",
@@ -809,7 +817,7 @@
 "score:NHL:2026020598": "3:9",
 "score:NHL:2026020599": "2:5",
 "score:NHL:2026020600": "3:1",
-"score:NL:1791211": "0:0",
+"score:NL:1791211": "1:0",
 "score:NL:1791212": "0:0",
 "score:NL:1791213": "3:1",
 "score:NL:1791214": "3:2",
@@ -817,6 +825,7 @@
 "score:NL:1791216": "1:4",
 "score:NL:1791217": "0:0",
 "score:NL:1791218": "4:4",
+"score:NL:1791219": "0:0",
 "score:NL:1791220": "0:0",
 "score:NL:1791221": "0:0",
 "score:NL:1791222": "3:3",
@@ -828,7 +837,8 @@
 "score:SL:1820198": "3:3",
 "score:SL:1820200": "0:3",
 "score:SL:1820203": "3:2",
-"score:SL:1820204": "0:0",
+"score:SL:1820204": "0:1",
+"score:SL:1820206": "0:0",
 "table:DEL": "1584248258749014120",
 "table:DEL2": "1584248274640961649",
 "table:ICE": "1584248294916366458",
