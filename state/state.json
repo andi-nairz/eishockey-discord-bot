@@ -244,8 +244,8 @@
 "t": 1798058436.263629
 },
 "DEL:1807827": {
-"s": "live",
-"t": 1798050718.690258
+"s": "final",
+"t": 1798058686.119064
 },
 "DEL:1807828": {
 "s": "final",
@@ -737,11 +737,11 @@
 "live:DEL2:2026-12-20": "1584249582295060514",
 "live:DEL2:2026-12-20:sig": "✅ 🐺 Kassel Huskies **5 : 1** 🏴‍☠️ Eispiraten Crimmitschau\n✅ 🦁 Dresdner Eislöwen **3 : 2** ⚙️ Bietigheim Steelers\n✅ ⭐ Ravensburg Towerstars **1 : 4** 🔴 EC Bad Nauheim\n✅ 🦊 Lausitzer Füchse **5 : 3** 🪶 Memmingen Indians\n✅ 🐂 Starbulls Rosenheim **3 : 1** 🔴 Düsseldorfer EG\n✅ 😈 Blue Devils Weiden **4 : 1** 🐻‍❄️ Eisbären Regensburg\n✅ 🐺 EHC Freiburg **1 : 4** 🏰 EV Landshut",
 "live:DEL2:2026-12-23": "1585069619188600996",
-"live:DEL2:2026-12-23:sig": "🔴 🦁 Dresdner Eislöwen **1 : 1**  `P3` ⭐ Ravensburg Towerstars\n🔴 🔴 Düsseldorfer EG **5 : 1**  `P3` 🪶 Memmingen Indians\n🔴 🐺 EHC Freiburg **2 : 1**  `P3` 🐺 Kassel Huskies\n🔴 🦊 Lausitzer Füchse **3 : 0**  `P3` 🔴 EC Bad Nauheim\n🔴 🐂 Starbulls Rosenheim **3 : 1**  `P3` ⚙️ Bietigheim Steelers\n🔴 😈 Blue Devils Weiden **1 : 2**  `live` 🏴‍☠️ Eispiraten Crimmitschau\n🔴 🐻‍❄️ Eisbären Regensburg **1 : 1**  `live` 🏰 EV Landshut",
+"live:DEL2:2026-12-23:sig": "🔴 🦁 Dresdner Eislöwen **1 : 1**  `Verlängerung` ⭐ Ravensburg Towerstars\n🔴 🔴 Düsseldorfer EG **5 : 1**  `P3` 🪶 Memmingen Indians\n🔴 🐺 EHC Freiburg **2 : 1**  `P3` 🐺 Kassel Huskies\n🔴 🦊 Lausitzer Füchse **4 : 0**  `P3` 🔴 EC Bad Nauheim\n🔴 🐂 Starbulls Rosenheim **3 : 1**  `P3` ⚙️ Bietigheim Steelers\n🔴 😈 Blue Devils Weiden **1 : 2**  `P3` 🏴‍☠️ Eispiraten Crimmitschau\n🔴 🐻‍❄️ Eisbären Regensburg **1 : 1**  `live` 🏰 EV Landshut",
 "live:DEL:2026-12-20": "1584249580017557597",
 "live:DEL:2026-12-20:sig": "✅ 🐆 Augsburger Panther **3 : 2** (n. V.) 🐧 Fischtown Pinguins\n✅ 🐻‍❄️ Eisbären Berlin **3 : 4** 🐆 ERC Ingolstadt\n✅ 🦈 Kölner Haie **2 : 1** (n. V.) 🦅 Adler Mannheim\n✅ 🐂 EHC Red Bull München **2 : 0** 🐧 Krefeld Pinguine\n✅ 🐯 Nürnberg Ice Tigers **4 : 2** 🐅 Straubing Tigers\n✅ 🪽 Schwenninger Wild Wings **4 : 2** 🐓 Iserlohn Roosters\n✅ 🦁 Löwen Frankfurt **5 : 4** (n. P.) 🐻 Grizzlys Wolfsburg",
 "live:DEL:2026-12-23": "1585069616689057964",
-"live:DEL:2026-12-23:sig": "🔴 🦅 Adler Mannheim **2 : 1**  `P3` 🐅 Straubing Tigers\n🔴 🐧 Fischtown Pinguins **4 : 1**  `P3` 🐆 ERC Ingolstadt\n🔴 🐂 EHC Red Bull München **4 : 2**  `P3` 🪽 Schwenninger Wild Wings\n🔴 🐓 Iserlohn Roosters **2 : 2**  `P3` 🐻‍❄️ Eisbären Berlin\n✅ 🦈 Kölner Haie **1 : 4** 🐆 Augsburger Panther\n🔴 🐧 Krefeld Pinguine **5 : 5**  `P3` 🐻 Grizzlys Wolfsburg\n✅ 🐯 Nürnberg Ice Tigers **5 : 1** 🦁 Löwen Frankfurt",
+"live:DEL:2026-12-23:sig": "🔴 🦅 Adler Mannheim **4 : 1**  `P3` 🐅 Straubing Tigers\n🔴 🐧 Fischtown Pinguins **4 : 2**  `P3` 🐆 ERC Ingolstadt\n✅ 🐂 EHC Red Bull München **4 : 2** 🪽 Schwenninger Wild Wings\n🔴 🐓 Iserlohn Roosters **2 : 2**  `P3` 🐻‍❄️ Eisbären Berlin\n✅ 🦈 Kölner Haie **1 : 4** 🐆 Augsburger Panther\n🔴 🐧 Krefeld Pinguine **5 : 5**  `Verlängerung` 🐻 Grizzlys Wolfsburg\n✅ 🐯 Nürnberg Ice Tigers **5 : 1** 🦁 Löwen Frankfurt",
 "live:ICE:2026-12-20": "1584249580940165142",
 "live:ICE:2026-12-20:sig": "✅ 🦅 FTC Ferencváros **5 : 6** 🦅 EC VSV\n✅ 🔵 Fehérvár AV19 **1 : 5** 🐺 HC Pustertal\n✅ 🏛️ Vienna Capitals **4 : 3** 🐂 EC Red Bull Salzburg\n✅ 😈 HC Milano **1 : 2** (n. V.) 9️⃣ Graz99ers\n✅ 🖤 Black Wings Linz **4 : 3** (n. P.) 🦈 HC TWK Innsbruck\n✅ 🔴 EC KAC **1 : 5** 🧭 Pioneers Vorarlberg\n✅ 🦊 HCB Südtirol **2 : 5** 🐉 HK Olimpija Ljubljana",
 "live:ICE:2026-12-22": "1584707787215212636",
@@ -759,7 +759,7 @@
 "live:NL:2026-12-22": "1584707797386526762",
 "live:NL:2026-12-22:sig": "✅ 🐉 HC Ajoie **5 : 4** (n. P.) 🌊 SC Rapperswil-Jona Lakers\n✅ ⛷️ HC Davos **4 : 2** 🔴 EHC Biel-Bienne\n✅ ✈️ EHC Kloten **1 : 4** 🦁 ZSC Lions\n✅ ⚫ HC Lugano **3 : 4** (n. P.) 🏔️ HC Ambrì-Piotta\n✅ 🔷 EV Zug **5 : 1** 🐻 SC Bern",
 "live:NL:2026-12-23": "1585069613547524148",
-"live:NL:2026-12-23:sig": "🔴 🏔️ HC Ambrì-Piotta **5 : 1**  `P3` ⛷️ HC Davos\n🔴 🐻 SC Bern **2 : 0**  `P3` 🐉 HC Fribourg-Gottéron\n🔴 🦅 Genève-Servette HC **1 : 1**  `P3` ✈️ EHC Kloten\n🔴 🦁 Lausanne HC **0 : 4**  `P3` 🐉 HC Ajoie\n🔴 🌊 SC Rapperswil-Jona Lakers **4 : 8**  `P3` 🔷 EV Zug\n🔴 🐯 SCL Tigers **3 : 2**  `P3` ⚫ HC Lugano\n🔴 🦁 ZSC Lions **2 : 3**  `P3` 🔴 EHC Biel-Bienne",
+"live:NL:2026-12-23:sig": "🔴 🏔️ HC Ambrì-Piotta **5 : 1**  `P3` ⛷️ HC Davos\n🔴 🐻 SC Bern **2 : 0**  `P3` 🐉 HC Fribourg-Gottéron\n🔴 🦅 Genève-Servette HC **1 : 1**  `P3` ✈️ EHC Kloten\n🔴 🦁 Lausanne HC **0 : 5**  `P3` 🐉 HC Ajoie\n🔴 🌊 SC Rapperswil-Jona Lakers **4 : 8**  `P3` 🔷 EV Zug\n🔴 🐯 SCL Tigers **3 : 2**  `P3` ⚫ HC Lugano\n🔴 🦁 ZSC Lions **2 : 3**  `P3` 🔴 EHC Biel-Bienne",
 "live:SL:2026-12-20": "1584249584119586978",
 "live:SL:2026-12-20:sig": "✅ 🦁 GCK Lions **0 : 2** 🦈 EHC Basel\n✅ ☀️ HC Sierre **4 : 3** (n. P.) 🐭 EHC Olten\n✅ 🐍 Bellinzona Snakes **3 : 5** 🐝 HC La Chaux-de-Fonds\n✅ 🔴 EHC Visp **1 : 0** 🐐 EHC Chur",
 "live:SL:2026-12-22": "1584707800141922315",
@@ -774,7 +774,7 @@
 "score:DEL2:1818337": "4:1",
 "score:DEL2:1818347": "1:1",
 "score:DEL2:1818350": "3:1",
-"score:DEL2:1818354": "3:0",
+"score:DEL2:1818354": "4:0",
 "score:DEL2:1818365": "1:1",
 "score:DEL2:1818366": "5:1",
 "score:DEL2:1818368": "1:2",
@@ -783,8 +783,8 @@
 "score:DEL:1807795": "4:2",
 "score:DEL:1807803": "4:4",
 "score:DEL:1807809": "4:2",
-"score:DEL:1807811": "2:1",
-"score:DEL:1807814": "4:1",
+"score:DEL:1807811": "4:1",
+"score:DEL:1807814": "4:2",
 "score:DEL:1807822": "1:4",
 "score:DEL:1807823": "5:5",
 "score:DEL:1807824": "2:2",
@@ -835,7 +835,7 @@
 "score:NL:1791216": "1:4",
 "score:NL:1791217": "4:8",
 "score:NL:1791218": "4:4",
-"score:NL:1791219": "0:4",
+"score:NL:1791219": "0:5",
 "score:NL:1791220": "2:0",
 "score:NL:1791221": "2:3",
 "score:NL:1791222": "3:3",
@@ -859,446 +859,6 @@
 "mvp": {
 "DEL": {
 "day": {
-"2026-12-04": {
-"Abbott Girduckis": {
-"a": 1,
-"g": 0,
-"n": "Abbott Girduckis",
-"t": "ERC Ingolstadt"
-},
-"Akito Hirose": {
-"a": 1,
-"g": 1,
-"n": "Akito Hirose",
-"t": "Bremerhaven"
-},
-"Alex Breton": {
-"a": 1,
-"g": 0,
-"n": "Alex Breton",
-"t": "ERC Ingolstadt"
-},
-"Alex Broadhurst": {
-"a": 1,
-"g": 0,
-"n": "Alex Broadhurst",
-"t": "Bremerhaven"
-},
-"Andreas Eder": {
-"a": 1,
-"g": 0,
-"n": "Andreas Eder",
-"t": "Eisbaeren Berlin"
-},
-"Brady Ferguson": {
-"a": 1,
-"g": 0,
-"n": "Brady Ferguson",
-"t": "EHC RB Muenchen"
-},
-"Brandon Davidson": {
-"a": 1,
-"g": 0,
-"n": "Brandon Davidson",
-"t": "Eisbaeren Berlin"
-},
-"Cameron Brace": {
-"a": 0,
-"g": 1,
-"n": "Cameron Brace",
-"t": "Loewen Frankfurt"
-},
-"Carlos Haendel": {
-"a": 0,
-"g": 1,
-"n": "Carlos Haendel",
-"t": "Koelner Haie"
-},
-"Christian Thomas": {
-"a": 1,
-"g": 0,
-"n": "Christian Thomas",
-"t": "Iserlohn Roosters"
-},
-"Christian Wejse": {
-"a": 2,
-"g": 0,
-"n": "Christian Wejse",
-"t": "Bremerhaven"
-},
-"Cole Maier": {
-"a": 0,
-"g": 1,
-"n": "Cole Maier",
-"t": "Iserlohn Roosters"
-},
-"Curtis Valk": {
-"a": 1,
-"g": 0,
-"n": "Curtis Valk",
-"t": "Schwenninger Wild Wings"
-},
-"Daniel Bruch": {
-"a": 1,
-"g": 0,
-"n": "Daniel Bruch",
-"t": "Krefeld Pinguine"
-},
-"Daniel Pfaffengut": {
-"a": 1,
-"g": 0,
-"n": "Daniel Pfaffengut",
-"t": "Loewen Frankfurt"
-},
-"Daniel Pietta": {
-"a": 1,
-"g": 0,
-"n": "Daniel Pietta",
-"t": "ERC Ingolstadt"
-},
-"Davis Vandane": {
-"a": 1,
-"g": 0,
-"n": "Davis Vandane",
-"t": "Krefeld Pinguine"
-},
-"Dominik Bokk": {
-"a": 1,
-"g": 0,
-"n": "Dominik Bokk",
-"t": "Koelner Haie"
-},
-"Dominik Kahun": {
-"a": 0,
-"g": 1,
-"n": "Dominik Kahun",
-"t": "EHC RB Muenchen"
-},
-"Dominik Uher": {
-"a": 1,
-"g": 0,
-"n": "Dominik Uher",
-"t": "Loewen Frankfurt"
-},
-"Eric Cornel": {
-"a": 0,
-"g": 1,
-"n": "Eric Cornel",
-"t": "Schwenninger Wild Wings"
-},
-"Evan Barratt": {
-"a": 2,
-"g": 0,
-"n": "Evan Barratt",
-"t": "Nuernberg Ice Tigers"
-},
-"Fabio Pfohl": {
-"a": 1,
-"g": 0,
-"n": "Fabio Pfohl",
-"t": "Grizzlys Wolfsburg"
-},
-"Frederik Storm": {
-"a": 1,
-"g": 0,
-"n": "Frederik Storm",
-"t": "Koelner Haie"
-},
-"Greg Meireles": {
-"a": 0,
-"g": 1,
-"n": "Greg Meireles",
-"t": "Nuernberg Ice Tigers"
-},
-"Haakon Haenelt": {
-"a": 1,
-"g": 0,
-"n": "Haakon Haenelt",
-"t": "Schwenninger Wild Wings"
-},
-"Johannes Krauss": {
-"a": 1,
-"g": 0,
-"n": "Johannes Krauss",
-"t": "Iserlohn Roosters"
-},
-"John Gilmour": {
-"a": 2,
-"g": 0,
-"n": "John Gilmour",
-"t": "Adler Mannheim"
-},
-"Kai Wissmann": {
-"a": 1,
-"g": 0,
-"n": "Kai Wissmann",
-"t": "Eisbaeren Berlin"
-},
-"Kristian Reichel": {
-"a": 1,
-"g": 0,
-"n": "Kristian Reichel",
-"t": "Adler Mannheim"
-},
-"Leo Pfoederl": {
-"a": 0,
-"g": 1,
-"n": "Leo Pfoederl",
-"t": "Eisbaeren Berlin"
-},
-"Les Lancaster": {
-"a": 1,
-"g": 0,
-"n": "Les Lancaster",
-"t": "Grizzlys Wolfsburg"
-},
-"Liam Kirk": {
-"a": 0,
-"g": 1,
-"n": "Liam Kirk",
-"t": "Eisbaeren Berlin"
-},
-"Luca Hauf": {
-"a": 1,
-"g": 0,
-"n": "Luca Hauf",
-"t": "Krefeld Pinguine"
-},
-"Ludwig Bystroem": {
-"a": 1,
-"g": 0,
-"n": "Ludwig Bystroem",
-"t": "Bremerhaven"
-},
-"Lukas Kaelble": {
-"a": 0,
-"g": 1,
-"n": "Lukas Kaelble",
-"t": "Adler Mannheim"
-},
-"Marc Michaelis": {
-"a": 1,
-"g": 0,
-"n": "Marc Michaelis",
-"t": "Adler Mannheim"
-},
-"Markus Eisenschmid": {
-"a": 1,
-"g": 0,
-"n": "Markus Eisenschmid",
-"t": "EHC RB Muenchen"
-},
-"Markus Ljungh": {
-"a": 1,
-"g": 0,
-"n": "Markus Ljungh",
-"t": "Koelner Haie"
-},
-"Mathew Santos": {
-"a": 1,
-"g": 0,
-"n": "Mathew Santos",
-"t": "Krefeld Pinguine"
-},
-"Matthias Plachta": {
-"a": 0,
-"g": 1,
-"n": "Matthias Plachta",
-"t": "Adler Mannheim"
-},
-"Max Newton": {
-"a": 1,
-"g": 0,
-"n": "Max Newton",
-"t": "Krefeld Pinguine"
-},
-"Maximilian Heim": {
-"a": 0,
-"g": 1,
-"n": "Maximilian Heim",
-"t": "Adler Mannheim"
-},
-"Maximilian Kammerer": {
-"a": 1,
-"g": 0,
-"n": "Maximilian Kammerer",
-"t": "Koelner Haie"
-},
-"Maximilian Kastner": {
-"a": 0,
-"g": 1,
-"n": "Maximilian Kastner",
-"t": "EHC RB Muenchen"
-},
-"Mick Koehler": {
-"a": 1,
-"g": 0,
-"n": "Mick Koehler",
-"t": "Krefeld Pinguine"
-},
-"Miha Verlic": {
-"a": 0,
-"g": 1,
-"n": "Miha Verlic",
-"t": "Bremerhaven"
-},
-"Myles Powell": {
-"a": 0,
-"g": 1,
-"n": "Myles Powell",
-"t": "ERC Ingolstadt"
-},
-"Nicolas Mattinen": {
-"a": 1,
-"g": 0,
-"n": "Nicolas Mattinen",
-"t": "Adler Mannheim"
-},
-"Nino Kinder": {
-"a": 1,
-"g": 0,
-"n": "Nino Kinder",
-"t": "Bremerhaven"
-},
-"Owen Headrick": {
-"a": 0,
-"g": 1,
-"n": "Owen Headrick",
-"t": "Nuernberg Ice Tigers"
-},
-"Parker Tuomie": {
-"a": 0,
-"g": 1,
-"n": "Parker Tuomie",
-"t": "Bremerhaven"
-},
-"Patrick Brown": {
-"a": 1,
-"g": 0,
-"n": "Patrick Brown",
-"t": "Adler Mannheim"
-},
-"Patrick Hager": {
-"a": 1,
-"g": 0,
-"n": "Patrick Hager",
-"t": "EHC RB Muenchen"
-},
-"Patrick Russell": {
-"a": 0,
-"g": 1,
-"n": "Patrick Russell",
-"t": "Koelner Haie"
-},
-"Peter Quenneville": {
-"a": 1,
-"g": 0,
-"n": "Peter Quenneville",
-"t": "Iserlohn Roosters"
-},
-"Philip Gogulla": {
-"a": 0,
-"g": 1,
-"n": "Philip Gogulla",
-"t": "Krefeld Pinguine"
-},
-"Phillip Bruggisser": {
-"a": 2,
-"g": 1,
-"n": "Phillip Bruggisser",
-"t": "Bremerhaven"
-},
-"Riley Barber": {
-"a": 0,
-"g": 1,
-"n": "Riley Barber",
-"t": "ERC Ingolstadt"
-},
-"Riley Sheen": {
-"a": 1,
-"g": 0,
-"n": "Riley Sheen",
-"t": "ERC Ingolstadt"
-},
-"Robert Lynch": {
-"a": 0,
-"g": 2,
-"n": "Robert Lynch",
-"t": "Grizzlys Wolfsburg"
-},
-"Robin Press": {
-"a": 1,
-"g": 0,
-"n": "Robin Press",
-"t": "Koelner Haie"
-},
-"Ryan MacInnis": {
-"a": 0,
-"g": 1,
-"n": "Ryan MacInnis",
-"t": "Koelner Haie"
-},
-"Tanner Kero": {
-"a": 0,
-"g": 1,
-"n": "Tanner Kero",
-"t": "Krefeld Pinguine"
-},
-"Tim Schuetz": {
-"a": 0,
-"g": 1,
-"n": "Tim Schuetz",
-"t": "Krefeld Pinguine"
-},
-"Trevor Carrick": {
-"a": 1,
-"g": 0,
-"n": "Trevor Carrick",
-"t": "EHC RB Muenchen"
-},
-"Ty Ronning": {
-"a": 1,
-"g": 0,
-"n": "Ty Ronning",
-"t": "Eisbaeren Berlin"
-},
-"Tyler Boland": {
-"a": 0,
-"g": 1,
-"n": "Tyler Boland",
-"t": "Iserlohn Roosters"
-},
-"Tyler Morley": {
-"a": 1,
-"g": 0,
-"n": "Tyler Morley",
-"t": "Grizzlys Wolfsburg"
-},
-"Tyler Spezia": {
-"a": 2,
-"g": 0,
-"n": "Tyler Spezia",
-"t": "Nuernberg Ice Tigers"
-},
-"Ville Pokka": {
-"a": 1,
-"g": 0,
-"n": "Ville Pokka",
-"t": "EHC RB Muenchen"
-},
-"William Dufour": {
-"a": 1,
-"g": 1,
-"n": "William Dufour",
-"t": "Nuernberg Ice Tigers"
-},
-"Yasin Ehliz": {
-"a": 0,
-"g": 1,
-"n": "Yasin Ehliz",
-"t": "EHC RB Muenchen"
-}
-},
 "2026-12-06": {
 "Adam Payerl": {
 "a": 2,
@@ -4340,6 +3900,212 @@
 "n": "William Dufour",
 "t": "Nuernberg Ice Tigers"
 }
+},
+"2026-12-23": {
+"Alec McCrea": {
+"a": 1,
+"g": 0,
+"n": "Alec McCrea",
+"t": "Augsburger Panther"
+},
+"Alexander Blank": {
+"a": 1,
+"g": 0,
+"n": "Alexander Blank",
+"t": "Augsburger Panther"
+},
+"Arkadiusz Dziambor": {
+"a": 1,
+"g": 0,
+"n": "Arkadiusz Dziambor",
+"t": "Schwenninger Wild Wings"
+},
+"Austin Magera": {
+"a": 1,
+"g": 0,
+"n": "Austin Magera",
+"t": "Nuernberg Ice Tigers"
+},
+"Austin Ortega": {
+"a": 0,
+"g": 1,
+"n": "Austin Ortega",
+"t": "Schwenninger Wild Wings"
+},
+"Cameron Wright": {
+"a": 2,
+"g": 0,
+"n": "Cameron Wright",
+"t": "Augsburger Panther"
+},
+"Chris DeSousa": {
+"a": 0,
+"g": 1,
+"n": "Chris DeSousa",
+"t": "EHC RB Muenchen"
+},
+"D.J. Busdeker": {
+"a": 0,
+"g": 1,
+"n": "D.J. Busdeker",
+"t": "Augsburger Panther"
+},
+"Daniel Pfaffengut": {
+"a": 1,
+"g": 0,
+"n": "Daniel Pfaffengut",
+"t": "Loewen Frankfurt"
+},
+"Dominik Bokk": {
+"a": 1,
+"g": 0,
+"n": "Dominik Bokk",
+"t": "Koelner Haie"
+},
+"Eric Martinsson": {
+"a": 1,
+"g": 0,
+"n": "Eric Martinsson",
+"t": "Schwenninger Wild Wings"
+},
+"Evan Barratt": {
+"a": 1,
+"g": 2,
+"n": "Evan Barratt",
+"t": "Nuernberg Ice Tigers"
+},
+"Gage Quinney": {
+"a": 1,
+"g": 0,
+"n": "Gage Quinney",
+"t": "EHC RB Muenchen"
+},
+"Josef Eham": {
+"a": 1,
+"g": 0,
+"n": "Josef Eham",
+"t": "Nuernberg Ice Tigers"
+},
+"Julius Karrer": {
+"a": 1,
+"g": 0,
+"n": "Julius Karrer",
+"t": "Nuernberg Ice Tigers"
+},
+"Konrad Abeltshauser": {
+"a": 0,
+"g": 1,
+"n": "Konrad Abeltshauser",
+"t": "Loewen Frankfurt"
+},
+"Kyle Wood": {
+"a": 1,
+"g": 0,
+"n": "Kyle Wood",
+"t": "Augsburger Panther"
+},
+"Markus Ljungh": {
+"a": 0,
+"g": 1,
+"n": "Markus Ljungh",
+"t": "Koelner Haie"
+},
+"Maximilian Kastner": {
+"a": 1,
+"g": 0,
+"n": "Maximilian Kastner",
+"t": "EHC RB Muenchen"
+},
+"Mirko Hoefflin": {
+"a": 0,
+"g": 1,
+"n": "Mirko Hoefflin",
+"t": "Schwenninger Wild Wings"
+},
+"Mitchell Hoelscher": {
+"a": 1,
+"g": 1,
+"n": "Mitchell Hoelscher",
+"t": "Augsburger Panther"
+},
+"Nikolaus Heigl": {
+"a": 0,
+"g": 1,
+"n": "Nikolaus Heigl",
+"t": "Nuernberg Ice Tigers"
+},
+"Noah Samanski": {
+"a": 1,
+"g": 0,
+"n": "Noah Samanski",
+"t": "Nuernberg Ice Tigers"
+},
+"Owen Headrick": {
+"a": 1,
+"g": 0,
+"n": "Owen Headrick",
+"t": "Nuernberg Ice Tigers"
+},
+"Patrick Russell": {
+"a": 1,
+"g": 0,
+"n": "Patrick Russell",
+"t": "Koelner Haie"
+},
+"Philipp Krauss": {
+"a": 0,
+"g": 1,
+"n": "Philipp Krauss",
+"t": "Augsburger Panther"
+},
+"Ryan Murphy": {
+"a": 1,
+"g": 0,
+"n": "Ryan Murphy",
+"t": "EHC RB Muenchen"
+},
+"Samuel Dove-McFalls": {
+"a": 1,
+"g": 0,
+"n": "Samuel Dove-McFalls",
+"t": "Nuernberg Ice Tigers"
+},
+"Taro Hirose": {
+"a": 1,
+"g": 2,
+"n": "Taro Hirose",
+"t": "EHC RB Muenchen"
+},
+"Thomas Heigl": {
+"a": 1,
+"g": 0,
+"n": "Thomas Heigl",
+"t": "Nuernberg Ice Tigers"
+},
+"Tobias Rieder": {
+"a": 1,
+"g": 1,
+"n": "Tobias Rieder",
+"t": "EHC RB Muenchen"
+},
+"Tyler Spezia": {
+"a": 0,
+"g": 1,
+"n": "Tyler Spezia",
+"t": "Nuernberg Ice Tigers"
+},
+"William Dufour": {
+"a": 1,
+"g": 1,
+"n": "William Dufour",
+"t": "Nuernberg Ice Tigers"
+},
+"Yasin Ehliz": {
+"a": 1,
+"g": 0,
+"n": "Yasin Ehliz",
+"t": "EHC RB Muenchen"
+}
 }
 },
 "done": [
@@ -4542,7 +4308,10 @@
 "1807793",
 "1807809",
 "1807795",
-"1807803"
+"1807803",
+"1807827",
+"1807822",
+"1807826"
 ],
 "p": {
 "Abbott Girduckis": {
@@ -4576,7 +4345,7 @@
 "t": "Bremerhaven"
 },
 "Alec McCrea": {
-"a": 4,
+"a": 5,
 "g": 2,
 "n": "Alec McCrea",
 "t": "Augsburger Panther"
@@ -4612,7 +4381,7 @@
 "t": "Schwenninger Wild Wings"
 },
 "Alexander Blank": {
-"a": 22,
+"a": 23,
 "g": 8,
 "n": "Alexander Blank",
 "t": "Augsburger Panther"
@@ -4660,7 +4429,7 @@
 "t": "Loewen Frankfurt"
 },
 "Arkadiusz Dziambor": {
-"a": 4,
+"a": 5,
 "g": 2,
 "n": "Arkadiusz Dziambor",
 "t": "Schwenninger Wild Wings"
@@ -4672,14 +4441,14 @@
 "t": "ERC Ingolstadt"
 },
 "Austin Magera": {
-"a": 11,
+"a": 12,
 "g": 7,
 "n": "Austin Magera",
 "t": "Nuernberg Ice Tigers"
 },
 "Austin Ortega": {
 "a": 6,
-"g": 4,
+"g": 5,
 "n": "Austin Ortega",
 "t": "Schwenninger Wild Wings"
 },
@@ -4762,7 +4531,7 @@
 "t": "Loewen Frankfurt"
 },
 "Cameron Wright": {
-"a": 14,
+"a": 16,
 "g": 7,
 "n": "Cameron Wright",
 "t": "Augsburger Panther"
@@ -4772,6 +4541,12 @@
 "g": 2,
 "n": "Carlos Haendel",
 "t": "Koelner Haie"
+},
+"Chris DeSousa": {
+"a": 0,
+"g": 1,
+"n": "Chris DeSousa",
+"t": "EHC RB Muenchen"
 },
 "Chris Jandric": {
 "a": 2,
@@ -4841,7 +4616,7 @@
 },
 "D.J. Busdeker": {
 "a": 11,
-"g": 9,
+"g": 10,
 "n": "D.J. Busdeker",
 "t": "Augsburger Panther"
 },
@@ -4870,7 +4645,7 @@
 "t": "Iserlohn Roosters"
 },
 "Daniel Pfaffengut": {
-"a": 5,
+"a": 6,
 "g": 3,
 "n": "Daniel Pfaffengut",
 "t": "Loewen Frankfurt"
@@ -4912,7 +4687,7 @@
 "t": "Schwenninger Wild Wings"
 },
 "Dominik Bokk": {
-"a": 14,
+"a": 15,
 "g": 3,
 "n": "Dominik Bokk",
 "t": "Koelner Haie"
@@ -4978,7 +4753,7 @@
 "t": "Eisbaeren Berlin"
 },
 "Eric Martinsson": {
-"a": 12,
+"a": 13,
 "g": 2,
 "n": "Eric Martinsson",
 "t": "Schwenninger Wild Wings"
@@ -5002,8 +4777,8 @@
 "t": "Bremerhaven"
 },
 "Evan Barratt": {
-"a": 12,
-"g": 8,
+"a": 13,
+"g": 10,
 "n": "Evan Barratt",
 "t": "Nuernberg Ice Tigers"
 },
@@ -5068,7 +4843,7 @@
 "t": "Eisbaeren Berlin"
 },
 "Gage Quinney": {
-"a": 1,
+"a": 2,
 "g": 1,
 "n": "Gage Quinney",
 "t": "EHC RB Muenchen"
@@ -5212,7 +4987,7 @@
 "t": "Iserlohn Roosters"
 },
 "Josef Eham": {
-"a": 4,
+"a": 5,
 "g": 0,
 "n": "Josef Eham",
 "t": "Nuernberg Ice Tigers"
@@ -5242,7 +5017,7 @@
 "t": "Iserlohn Roosters"
 },
 "Julius Karrer": {
-"a": 8,
+"a": 9,
 "g": 1,
 "n": "Julius Karrer",
 "t": "Nuernberg Ice Tigers"
@@ -5297,7 +5072,7 @@
 },
 "Konrad Abeltshauser": {
 "a": 6,
-"g": 1,
+"g": 2,
 "n": "Konrad Abeltshauser",
 "t": "Loewen Frankfurt"
 },
@@ -5338,7 +5113,7 @@
 "t": "Schwenninger Wild Wings"
 },
 "Kyle Wood": {
-"a": 9,
+"a": 10,
 "g": 3,
 "n": "Kyle Wood",
 "t": "Augsburger Panther"
@@ -5525,7 +5300,7 @@
 },
 "Markus Ljungh": {
 "a": 15,
-"g": 10,
+"g": 11,
 "n": "Markus Ljungh",
 "t": "Koelner Haie"
 },
@@ -5644,7 +5419,7 @@
 "t": "Koelner Haie"
 },
 "Maximilian Kastner": {
-"a": 7,
+"a": 8,
 "g": 4,
 "n": "Maximilian Kastner",
 "t": "EHC RB Muenchen"
@@ -5669,7 +5444,7 @@
 },
 "Mirko Hoefflin": {
 "a": 4,
-"g": 10,
+"g": 11,
 "n": "Mirko Hoefflin",
 "t": "Schwenninger Wild Wings"
 },
@@ -5680,8 +5455,8 @@
 "t": "Eisbaeren Berlin"
 },
 "Mitchell Hoelscher": {
-"a": 3,
-"g": 3,
+"a": 4,
+"g": 4,
 "n": "Mitchell Hoelscher",
 "t": "Augsburger Panther"
 },
@@ -5759,7 +5534,7 @@
 },
 "Nikolaus Heigl": {
 "a": 7,
-"g": 2,
+"g": 3,
 "n": "Nikolaus Heigl",
 "t": "Nuernberg Ice Tigers"
 },
@@ -5776,7 +5551,7 @@
 "t": "Loewen Frankfurt"
 },
 "Noah Samanski": {
-"a": 2,
+"a": 3,
 "g": 9,
 "n": "Noah Samanski",
 "t": "Nuernberg Ice Tigers"
@@ -5800,7 +5575,7 @@
 "t": "Krefeld Pinguine"
 },
 "Owen Headrick": {
-"a": 11,
+"a": 12,
 "g": 7,
 "n": "Owen Headrick",
 "t": "Nuernberg Ice Tigers"
@@ -5824,7 +5599,7 @@
 "t": "EHC RB Muenchen"
 },
 "Patrick Russell": {
-"a": 16,
+"a": 17,
 "g": 8,
 "n": "Patrick Russell",
 "t": "Koelner Haie"
@@ -5873,7 +5648,7 @@
 },
 "Philipp Krauss": {
 "a": 1,
-"g": 6,
+"g": 7,
 "n": "Philipp Krauss",
 "t": "Augsburger Panther"
 },
@@ -5986,7 +5761,7 @@
 "t": "Koelner Haie"
 },
 "Ryan Murphy": {
-"a": 10,
+"a": 11,
 "g": 4,
 "n": "Ryan Murphy",
 "t": "EHC RB Muenchen"
@@ -5998,7 +5773,7 @@
 "t": "ERC Ingolstadt"
 },
 "Samuel Dove-McFalls": {
-"a": 10,
+"a": 11,
 "g": 14,
 "n": "Samuel Dove-McFalls",
 "t": "Nuernberg Ice Tigers"
@@ -6076,8 +5851,8 @@
 "t": "Krefeld Pinguine"
 },
 "Taro Hirose": {
-"a": 20,
-"g": 6,
+"a": 21,
+"g": 8,
 "n": "Taro Hirose",
 "t": "EHC RB Muenchen"
 },
@@ -6088,7 +5863,7 @@
 "t": "Straubing Tigers"
 },
 "Thomas Heigl": {
-"a": 15,
+"a": 16,
 "g": 9,
 "n": "Thomas Heigl",
 "t": "Nuernberg Ice Tigers"
@@ -6154,8 +5929,8 @@
 "t": "Eisbaeren Berlin"
 },
 "Tobias Rieder": {
-"a": 10,
-"g": 11,
+"a": 11,
+"g": 12,
 "n": "Tobias Rieder",
 "t": "EHC RB Muenchen"
 },
@@ -6221,7 +5996,7 @@
 },
 "Tyler Spezia": {
 "a": 9,
-"g": 8,
+"g": 9,
 "n": "Tyler Spezia",
 "t": "Nuernberg Ice Tigers"
 },
@@ -6274,8 +6049,8 @@
 "t": "Schwenninger Wild Wings"
 },
 "William Dufour": {
-"a": 10,
-"g": 5,
+"a": 11,
+"g": 6,
 "n": "William Dufour",
 "t": "Nuernberg Ice Tigers"
 },
@@ -6286,7 +6061,7 @@
 "t": "Eisbaeren Berlin"
 },
 "Yasin Ehliz": {
-"a": 18,
+"a": 19,
 "g": 11,
 "n": "Yasin Ehliz",
 "t": "EHC RB Muenchen"
@@ -25934,6 +25709,7 @@
 "n:https://news.google.com/rss/articles/CBMixwFBVV95cUxQWTIwV1dtV243VHpaREt0eXFuemxUT1JPX0JNNDJSd292YXlJYW5ULWktUXh4VnNRYTNXUTRNclB3b1FLM3lUaUp5MWtXcFF4SGxST1R0REpnUVFmRkFFTEk0ZENPODJwbGY3YldOaEpKXzVqeURnUUN3Y2Jod0gwZ29KV1BYTDBhWUI3bnFCWHR6dng3a1l2NTVLUjFVOVVwak5XcHUyNzlHb3Fpci1vV2dpSDVLTkpodFJjekVBNU5UTlpHUE0w?oc=5ev-zug": 1798020521.889657,
 "n:https://news.google.com/rss/articles/CBMixwFBVV95cUxQWTIwV1dtV243VHpaREt0eXFuemxUT1JPX0JNNDJSd292YXlJYW5ULWktUXh4VnNRYTNXUTRNclB3b1FLM3lUaUp5MWtXcFF4SGxST1R0REpnUVFmRkFFTEk0ZENPODJwbGY3YldOaEpKXzVqeURnUUN3Y2Jod0gwZ29KV1BYTDBhWUI3bnFCWHR6dng3a1l2NTVLUjFVOVVwak5XcHUyNzlHb3Fpci1vV2dpSDVLTkpodFJjekVBNU5UTlpHUE0w?oc=5sc-bern": 1798020521.889657,
 "n:https://news.google.com/rss/articles/CBMixwFBVV95cUxQbWlxRmJmNkR4Y1VhcVVoTkhXZGdyNWZBQkVBa1A4NzUxWFVoSnhfaUdrNW1obC1uaDNxb1hhVVRCNUU1RS0xamRvZ0xmbGx6ak54R2JIdl9rUmdnWDY5WTFzcndISmNjTHAzMEhsWDNUVkNpRGVfRlRhaUdfUDR5ajk0cllpVjRQT2xxUTdPTzUyZ3IyZ3RsaFlTZFZteE1rYTVmSnczQ0xxbGdiWUpYbTJyR294bVAxMzNnQWItcE4yWVptdDRJ?oc=5edmonton-oilers": 1797985501.781081,
+"n:https://news.google.com/rss/articles/CBMixwFBVV95cUxQdjBJb2w1dHNQZHNQZEN0M281SDM3WmhoVTh3TkRDcXJmNnNfTS1IWW5PNTZZdzZydXZCZnZ6dWxxRUdJUDFEc0dkQVNYWkJFSVlzUzFGQW5RNTFTUWFac242RFF1S1FOSURFRGw2alpQVWlnSGRHUGt1RTViYU9PMFF4X2Z3OFVxb2xKSXE3U0d2WlFmQnNJUjF4Tm0xM0hXbHNfTHJnSXE2VXByUzdLR2VaMk1va2p5WTB2WjcwNnpPYkdLNkZF?oc=5": 1798058876.288079,
 "n:https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNUdHWmt4MnRqUWUtbU85bWNFTDJiNWNJdVdpVnJNWnFtVmt1WDNIRG9BcUppMnItU1dqV1ZxZHFDdFNwOE9Ndy1lbENrdzJDb18wa3JhclhmMkR3YjdPczhkVEJ2ME43aXlUeWw4T2VQVWFFdmVhNGhBNFduWHFpcHRlLXNhSWZCakpRcWY5UUx1ZXd4dmdNSE41ZVN0Nm41a0JFeTU4Wi0tNDVVbE1rNFRoS3ZjdXZ6RkFPTnloVkZGS09xaDhBUg?oc=5vancouver-canucks": 1797876404.978879,
 "n:https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZE5BRG9wTDJNNE1YOFU4ZlV0VnhZeFJIYXNMWXJPRGp6ZENTbVJQNTJ4Z1NHSWhNa0RfM3N6anNNam9tSE9zQVYtVnI2M2VXXzhPYi1qcEQxaXIyOHFabmUzMG1QLUJ5TEVQZC1FQWRnNmIxelZnLThSeXZXRllmUjdVMDloVEVnbGN3VUhfNlJDREYtQ2lOdTRZelJOYkc4OFEycDVhY25yUVpDMVk0TEVzbVRrLThlQlNibm9rVGczSjBfc2dRcg?oc=5ehc-olten": 1797913435.039302,
 "n:https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZE5BRG9wTDJNNE1YOFU4ZlV0VnhZeFJIYXNMWXJPRGp6ZENTbVJQNTJ4Z1NHSWhNa0RfM3N6anNNam9tSE9zQVYtVnI2M2VXXzhPYi1qcEQxaXIyOHFabmUzMG1QLUJ5TEVQZC1FQWRnNmIxelZnLThSeXZXRllmUjdVMDloVEVnbGN3VUhfNlJDREYtQ2lOdTRZelJOYkc4OFEycDVhY25yUVpDMVk0TEVzbVRrLThlQlNibm9rVGczSjBfc2dRcg?oc=5hc-thurgau": 1797917365.791661,
@@ -29214,6 +28990,7 @@
 "t:scheifele scores only goal in shootout in 1 000th nhl game jets top predators nh:nashville-predators": 1797999072.352244,
 "t:scheifele scores shootout winner in 1000th game nhl com:winnipeg-jets": 1798021546.307008,
 "t:schlittschuhlaufen in der donauarena rund um die feiertage www charivari com:eisbaeren-regensburg": 1797917365.791661,
+"t:schultz potential top pick in 2028 draft aims to impress at wjc nhl com": 1798058876.288079,
 "t:schwenninger wild wings die hoechsten siege und groessten rekorde suedkurier": 1798042039.377536,
 "t:schwenninger wild wings die hoechsten siege und groessten rekorde suedkurier:schwenninger-wild-wings": 1797784608.583879,
 "t:schwenninger wild wings gegen iserlohn roosters 4 2 tixio nachrichten:iserlohn-roosters": 1797794470.67179,
