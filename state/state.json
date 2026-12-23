@@ -429,6 +429,14 @@
 "s": "live",
 "t": 1797984576.831079
 },
+"NHL:2026020596": {
+"s": "live",
+"t": 1797987901.489724
+},
+"NHL:2026020597": {
+"s": "live",
+"t": 1797988087.229185
+},
 "NL:1791213": {
 "s": "final",
 "t": 1797886302.620004
@@ -634,7 +642,7 @@
 "live:NHL:2026-12-22": "1584707785688354981",
 "live:NHL:2026-12-22:sig": "✅ 🐆 Florida Panthers **5 : 7** Blues\n✅ 🟠 Philadelphia Flyers **3 : 4** (n. V.) 💣 Columbus Blue Jackets\n✅ 🐳 Vancouver Canucks **5 : 1** 🦣 Utah Mammoth\n✅ ⚔️ Vegas Golden Knights **4 : 1** 🌀 Carolina Hurricanes",
 "live:NHL:2026-12-23": "1585069612511264920",
-"live:NHL:2026-12-23:sig": "🔴 ⚡ Tampa Bay Lightning **0 : 1**  `1. Drittel 07:03 Pause` Blues\n🔴 🏝️ New York Islanders **2 : 0**  `1. Drittel 04:18 Pause` 🐻 Boston Bruins\n🔴 🗽 New York Rangers **0 : 0**  `2. Drittel 19:50` Devils\n🔴 🐧 Pittsburgh Penguins **1 : 1**  `1. Drittel 00:30 Pause` ⚔️ Buffalo Sabres\n🔴 💣 Columbus Blue Jackets **0 : 1**  `2. Drittel 19:46` 🇨🇦 Montréal Canadiens\n🔴 Red Wings **2 : 1**  `2. Drittel 19:30` 🍁 Toronto Maple Leafs\n⏳ 🐯 Nashville Predators `02:00` Jets\n⏳ Stars `02:00` Flames\n⏳ Wild `02:00` Kings\n⏳ 🦆 Anaheim Ducks `03:30` ⚔️ Vegas Golden Knights\n⏳ 🦑 Seattle Kraken `03:40` Sharks",
+"live:NHL:2026-12-23:sig": "🔴 ⚡ Tampa Bay Lightning **0 : 1**  `1. Drittel 01:32 Pause` Blues\n🔴 🏝️ New York Islanders **2 : 0**  `2. Drittel 20:00` 🐻 Boston Bruins\n🔴 🗽 New York Rangers **0 : 0**  `2. Drittel 16:48` Devils\n🔴 🐧 Pittsburgh Penguins **1 : 1**  `2. Drittel 17:53` ⚔️ Buffalo Sabres\n🔴 💣 Columbus Blue Jackets **1 : 2**  `2. Drittel 16:40` 🇨🇦 Montréal Canadiens\n🔴 Red Wings **2 : 1**  `2. Drittel 14:44` 🍁 Toronto Maple Leafs\n🔴 🐯 Nashville Predators **0 : 0**  `1. Drittel 20:00` Jets\n🔴 Stars **0 : 0**  `1. Drittel 20:00` Flames\n⏳ Wild `02:00` Kings\n⏳ 🦆 Anaheim Ducks `03:30` ⚔️ Vegas Golden Knights\n⏳ 🦑 Seattle Kraken `03:40` Sharks",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
@@ -687,8 +695,10 @@
 "score:NHL:2026020591": "2:0",
 "score:NHL:2026020592": "0:0",
 "score:NHL:2026020593": "1:1",
-"score:NHL:2026020594": "0:1",
+"score:NHL:2026020594": "1:2",
 "score:NHL:2026020595": "2:1",
+"score:NHL:2026020596": "0:0",
+"score:NHL:2026020597": "0:0",
 "score:NL:1791213": "3:1",
 "score:NL:1791214": "3:2",
 "score:NL:1791216": "1:4",
