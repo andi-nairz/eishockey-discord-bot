@@ -6422,56 +6422,6 @@
 },
 "DEL2": {
 "day": {
-"2026-12-01": {
-"David Stieler": {
-"a": 1,
-"g": 1,
-"n": "David Stieler",
-"t": "EVL Landshut"
-},
-"Erik Bradford": {
-"a": 1,
-"g": 0,
-"n": "Erik Bradford",
-"t": "Duesseldorfer EG"
-},
-"Fabian Herrmann": {
-"a": 2,
-"g": 0,
-"n": "Fabian Herrmann",
-"t": "Duesseldorfer EG"
-},
-"Jonathon Blum": {
-"a": 2,
-"g": 0,
-"n": "Jonathon Blum",
-"t": "EVL Landshut"
-},
-"Leon Niederberger": {
-"a": 1,
-"g": 0,
-"n": "Leon Niederberger",
-"t": "Duesseldorfer EG"
-},
-"Maximilian Faber": {
-"a": 1,
-"g": 0,
-"n": "Maximilian Faber",
-"t": "Duesseldorfer EG"
-},
-"Tor Immo": {
-"a": 1,
-"g": 1,
-"n": "Tor Immo",
-"t": "EVL Landshut"
-},
-"Ville Jaervelaeinen": {
-"a": 0,
-"g": 3,
-"n": "Ville Jaervelaeinen",
-"t": "Duesseldorfer EG"
-}
-},
 "2026-12-04": {
 "Adam Brady": {
 "a": 2,
@@ -9801,6 +9751,56 @@
 "n": "Yannik Valenti",
 "t": "Kassel Huskies"
 }
+},
+"2026-12-26": {
+"Casey Dornbach": {
+"a": 2,
+"g": 0,
+"n": "Casey Dornbach",
+"t": "EVL Landshut"
+},
+"Fabian Dietz": {
+"a": 0,
+"g": 1,
+"n": "Fabian Dietz",
+"t": "Starbulls Rosenheim"
+},
+"Keaton Mastrodonato": {
+"a": 1,
+"g": 0,
+"n": "Keaton Mastrodonato",
+"t": "Starbulls Rosenheim"
+},
+"Martin Hugo Has": {
+"a": 1,
+"g": 0,
+"n": "Martin Hugo Has",
+"t": "EVL Landshut"
+},
+"Paul Mayer": {
+"a": 0,
+"g": 1,
+"n": "Paul Mayer",
+"t": "EVL Landshut"
+},
+"Ryan McKiernan": {
+"a": 1,
+"g": 0,
+"n": "Ryan McKiernan",
+"t": "Starbulls Rosenheim"
+},
+"Tobias Schwarz": {
+"a": 0,
+"g": 1,
+"n": "Tobias Schwarz",
+"t": "EVL Landshut"
+},
+"Wade Bergman": {
+"a": 1,
+"g": 1,
+"n": "Wade Bergman",
+"t": "EVL Landshut"
+}
 }
 },
 "done": [
@@ -10000,7 +10000,8 @@
 "1818354",
 "1818350",
 "1818368",
-"1818365"
+"1818365",
+"1818333"
 ],
 "p": {
 "Adam Brady": {
@@ -10202,7 +10203,7 @@
 "t": "Duesseldorfer EG"
 },
 "Casey Dornbach": {
-"a": 5,
+"a": 7,
 "g": 2,
 "n": "Casey Dornbach",
 "t": "EVL Landshut"
@@ -10491,7 +10492,7 @@
 },
 "Fabian Dietz": {
 "a": 11,
-"g": 9,
+"g": 10,
 "n": "Fabian Dietz",
 "t": "Starbulls Rosenheim"
 },
@@ -10754,7 +10755,7 @@
 "t": "EC Bad Nauheim"
 },
 "Keaton Mastrodonato": {
-"a": 12,
+"a": 13,
 "g": 18,
 "n": "Keaton Mastrodonato",
 "t": "Starbulls Rosenheim"
@@ -11126,7 +11127,7 @@
 "t": "Lausitzer Fuechse"
 },
 "Martin Hugo Has": {
-"a": 6,
+"a": 7,
 "g": 1,
 "n": "Martin Hugo Has",
 "t": "EVL Landshut"
@@ -11463,7 +11464,7 @@
 },
 "Paul Mayer": {
 "a": 4,
-"g": 0,
+"g": 1,
 "n": "Paul Mayer",
 "t": "EVL Landshut"
 },
@@ -11534,7 +11535,7 @@
 "t": "Dresdner Eisloewen"
 },
 "Ryan McKiernan": {
-"a": 12,
+"a": 13,
 "g": 4,
 "n": "Ryan McKiernan",
 "t": "Starbulls Rosenheim"
@@ -11727,7 +11728,7 @@
 },
 "Tobias Schwarz": {
 "a": 2,
-"g": 3,
+"g": 4,
 "n": "Tobias Schwarz",
 "t": "EVL Landshut"
 },
@@ -11816,8 +11817,8 @@
 "t": "1. EV Weiden"
 },
 "Wade Bergman": {
-"a": 6,
-"g": 2,
+"a": 7,
+"g": 3,
 "n": "Wade Bergman",
 "t": "EVL Landshut"
 },
@@ -26386,6 +26387,7 @@
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPalJMVEd3T1VXVnZJTkIwZDFTRGtjckdvUDA3dWpkUlkxQ0ZfOG1qd1R4NWdrcUdfSVV2X1dCTTQ4bFNDRlJXbno1U2JycGNzMlo2cktBN1FFc2d1Qld5VGFUd0NVeVhsQkVST3BiVjdTcW0zQmpIRHpneGR1Ui10NktORHl1b2pSTUxQQVZWNTYzZkZVb3MtYmFCd2VSdw?oc=5augsburger-panther": 1798265692.341981,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPalJMVEd3T1VXVnZJTkIwZDFTRGtjckdvUDA3dWpkUlkxQ0ZfOG1qd1R4NWdrcUdfSVV2X1dCTTQ4bFNDRlJXbno1U2JycGNzMlo2cktBN1FFc2d1Qld5VGFUd0NVeVhsQkVST3BiVjdTcW0zQmpIRHpneGR1Ui10NktORHl1b2pSTUxQQVZWNTYzZkZVb3MtYmFCd2VSdw?oc=5erc-ingolstadt": 1798078215.944169,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPalJMVEd3T1VXVnZJTkIwZDFTRGtjckdvUDA3dWpkUlkxQ0ZfOG1qd1R4NWdrcUdfSVV2X1dCTTQ4bFNDRlJXbno1U2JycGNzMlo2cktBN1FFc2d1Qld5VGFUd0NVeVhsQkVST3BiVjdTcW0zQmpIRHpneGR1Ui10NktORHl1b2pSTUxQQVZWNTYzZkZVb3MtYmFCd2VSdw?oc=5straubing-tigers": 1798276242.482908,
+"n:https://news.google.com/rss/articles/CBMingFBVV95cUxPbDdueThOM0xwNVZXVTVaalhnRTJHeWNGTVFTaGxQZG1UWGtIcDlTMTk5Q1NuMHQ5NEFkak1ha25wNFVQcXRJeHh6QkFtb19adS1Gdk11ZkNmRDFaa2ZlS3pHR3dxYk1hS3k2aWx5Z2JIZWw4YlZqYmluMzhYejhtX3hUYWlHS2NHejZRYjBxVFhDRk15dzlRM3hNZXlVUQ?oc=5": 1798300713.97159,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPbDdueThOM0xwNVZXVTVaalhnRTJHeWNGTVFTaGxQZG1UWGtIcDlTMTk5Q1NuMHQ5NEFkak1ha25wNFVQcXRJeHh6QkFtb19adS1Gdk11ZkNmRDFaa2ZlS3pHR3dxYk1hS3k2aWx5Z2JIZWw4YlZqYmluMzhYejhtX3hUYWlHS2NHejZRYjBxVFhDRk15dzlRM3hNZXlVUQ?oc=5utah-mammoth": 1798297775.767339,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPbkhZQUxUa1lTeHNPLVk5cXZkYkR6WExrVzJOclc3VmhmZEc0bldJU0s2eXNjb2NQNTFqZjF5TzVjUTFZTGRKNE1uYXN6YzAxQXNpLWNzZGliM2tBUXBLMHpKMzFaV0NoTzFYZ1BTMjZvSU9MYVcyM2w1dEJ3bTVBVjZTTGM2SExUN3h4OTFNcnY1ZWJfQVhtSV81bjJFQQ?oc=5vegas-golden-knights": 1798229482.595028,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPc3o2a2lPaFpESEh2M253VHdTR0VDQUNRQV9idWdDMmw3UGRxcm1wVVRGbWFlazY1TTJnOG84VjNXM0Fjbnhvb1JzcG5DaGkyWU1lMVZucGlFY3FvVTJzMWFMcm1VamtieE9VNzk3cGJvSTdGQkJ6ZWh1SEdYR0dENVRJd0I5Qzg0WFAyU3JnclhFUEVJdFhZVTdsamhTZw?oc=5dallas-stars": 1797966120.190489,
@@ -34267,6 +34269,7 @@
 "t:utah band performers of mammoth goal song to play live at winter classic nhl com:dallas-stars": 1797870537.080629,
 "t:utah band performers of mammoth goal song to play live at winter classic nhl com:utah-mammoth": 1797870537.080629,
 "t:utah band the used isnt sure how it became part of mammoth lore but now the band:utah-mammoth": 1797945489.998506,
+"t:utah faces los angeles following winter break nhl com": 1798300713.97159,
 "t:utah faces los angeles following winter break nhl com:utah-mammoth": 1798297775.767339,
 "t:utah falls to vancouver 5 1 nhl com:utah-mammoth": 1797923332.313962,
 "t:utah hockey team can keep using mammoth branding for now courthouse news:utah-mammoth": 1797901933.273338,
