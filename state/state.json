@@ -93,6 +93,10 @@
 "s": "final",
 "t": 1797790803.80222
 },
+"DEL2:1818329": {
+"s": "live",
+"t": 1798301027.727882
+},
 "DEL2:1818330": {
 "s": "final",
 "t": 1797790803.80222
@@ -103,11 +107,19 @@
 },
 "DEL2:1818333": {
 "s": "final",
-"t": 1798300410.774066
+"t": 1798300861.3355
+},
+"DEL2:1818335": {
+"s": "live",
+"t": 1798301027.727882
 },
 "DEL2:1818337": {
 "s": "final",
 "t": 1797796534.329671
+},
+"DEL2:1818339": {
+"s": "live",
+"t": 1798301027.727882
 },
 "DEL2:1818347": {
 "s": "final",
@@ -763,7 +775,7 @@
 "live:DEL2:2026-12-23": "1585069619188600996",
 "live:DEL2:2026-12-23:sig": "✅ 🦁 Dresdner Eislöwen **2 : 1** (n. P.) ⭐ Ravensburg Towerstars\n✅ 🔴 Düsseldorfer EG **5 : 1** 🪶 Memmingen Indians\n✅ 🐺 EHC Freiburg **2 : 1** 🐺 Kassel Huskies\n✅ 🦊 Lausitzer Füchse **5 : 0** 🔴 EC Bad Nauheim\n✅ 🐂 Starbulls Rosenheim **3 : 1** ⚙️ Bietigheim Steelers\n✅ 😈 Blue Devils Weiden **1 : 3** 🏴‍☠️ Eispiraten Crimmitschau\n✅ 🐻‍❄️ Eisbären Regensburg **2 : 3** (n. V.) 🏰 EV Landshut",
 "live:DEL2:2026-12-26": "1586156852067176619",
-"live:DEL2:2026-12-26:sig": "✅ 🏰 EV Landshut **4 : 1** 🐂 Starbulls Rosenheim\n⏳ ⚙️ Bietigheim Steelers `17:00` 😈 Blue Devils Weiden\n⏳ 🏴‍☠️ Eispiraten Crimmitschau `17:00` 🦁 Dresdner Eislöwen\n⏳ 🐺 Kassel Huskies `17:00` 🦊 Lausitzer Füchse\n⏳ 🔴 EC Bad Nauheim `18:30` 🐻‍❄️ Eisbären Regensburg\n⏳ 🪶 Memmingen Indians `18:30` 🐺 EHC Freiburg\n⏳ ⭐ Ravensburg Towerstars `18:30` 🔴 Düsseldorfer EG",
+"live:DEL2:2026-12-26:sig": "✅ 🏰 EV Landshut **4 : 1** 🐂 Starbulls Rosenheim\n🔴 ⚙️ Bietigheim Steelers **1 : 0**  `P1` 😈 Blue Devils Weiden\n🔴 🏴‍☠️ Eispiraten Crimmitschau **0 : 0**  `P1` 🦁 Dresdner Eislöwen\n🔴 🐺 Kassel Huskies **0 : 0**  `P1` 🦊 Lausitzer Füchse\n⏳ 🔴 EC Bad Nauheim `18:30` 🐻‍❄️ Eisbären Regensburg\n⏳ 🪶 Memmingen Indians `18:30` 🐺 EHC Freiburg\n⏳ ⭐ Ravensburg Towerstars `18:30` 🔴 Düsseldorfer EG",
 "live:DEL:2026-12-20": "1584249580017557597",
 "live:DEL:2026-12-20:sig": "✅ 🐆 Augsburger Panther **3 : 2** (n. V.) 🐧 Fischtown Pinguins\n✅ 🐻‍❄️ Eisbären Berlin **3 : 4** 🐆 ERC Ingolstadt\n✅ 🦈 Kölner Haie **2 : 1** (n. V.) 🦅 Adler Mannheim\n✅ 🐂 EHC Red Bull München **2 : 0** 🐧 Krefeld Pinguine\n✅ 🐯 Nürnberg Ice Tigers **4 : 2** 🐅 Straubing Tigers\n✅ 🪽 Schwenninger Wild Wings **4 : 2** 🐓 Iserlohn Roosters\n✅ 🦁 Löwen Frankfurt **5 : 4** (n. P.) 🐻 Grizzlys Wolfsburg",
 "live:DEL:2026-12-23": "1585069616689057964",
@@ -797,10 +809,13 @@
 "score:DEL2:1818326": "3:2",
 "score:DEL2:1818327": "3:1",
 "score:DEL2:1818328": "5:3",
+"score:DEL2:1818329": "1:0",
 "score:DEL2:1818330": "1:4",
 "score:DEL2:1818332": "1:4",
 "score:DEL2:1818333": "4:1",
+"score:DEL2:1818335": "0:0",
 "score:DEL2:1818337": "4:1",
+"score:DEL2:1818339": "0:0",
 "score:DEL2:1818347": "1:1",
 "score:DEL2:1818350": "3:1",
 "score:DEL2:1818354": "5:0",
@@ -26400,7 +26415,7 @@
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPalJMVEd3T1VXVnZJTkIwZDFTRGtjckdvUDA3dWpkUlkxQ0ZfOG1qd1R4NWdrcUdfSVV2X1dCTTQ4bFNDRlJXbno1U2JycGNzMlo2cktBN1FFc2d1Qld5VGFUd0NVeVhsQkVST3BiVjdTcW0zQmpIRHpneGR1Ui10NktORHl1b2pSTUxQQVZWNTYzZkZVb3MtYmFCd2VSdw?oc=5augsburger-panther": 1798265692.341981,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPalJMVEd3T1VXVnZJTkIwZDFTRGtjckdvUDA3dWpkUlkxQ0ZfOG1qd1R4NWdrcUdfSVV2X1dCTTQ4bFNDRlJXbno1U2JycGNzMlo2cktBN1FFc2d1Qld5VGFUd0NVeVhsQkVST3BiVjdTcW0zQmpIRHpneGR1Ui10NktORHl1b2pSTUxQQVZWNTYzZkZVb3MtYmFCd2VSdw?oc=5erc-ingolstadt": 1798078215.944169,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPalJMVEd3T1VXVnZJTkIwZDFTRGtjckdvUDA3dWpkUlkxQ0ZfOG1qd1R4NWdrcUdfSVV2X1dCTTQ4bFNDRlJXbno1U2JycGNzMlo2cktBN1FFc2d1Qld5VGFUd0NVeVhsQkVST3BiVjdTcW0zQmpIRHpneGR1Ui10NktORHl1b2pSTUxQQVZWNTYzZkZVb3MtYmFCd2VSdw?oc=5straubing-tigers": 1798276242.482908,
-"n:https://news.google.com/rss/articles/CBMingFBVV95cUxPbDdueThOM0xwNVZXVTVaalhnRTJHeWNGTVFTaGxQZG1UWGtIcDlTMTk5Q1NuMHQ5NEFkak1ha25wNFVQcXRJeHh6QkFtb19adS1Gdk11ZkNmRDFaa2ZlS3pHR3dxYk1hS3k2aWx5Z2JIZWw4YlZqYmluMzhYejhtX3hUYWlHS2NHejZRYjBxVFhDRk15dzlRM3hNZXlVUQ?oc=5": 1798300713.97159,
+"n:https://news.google.com/rss/articles/CBMingFBVV95cUxPbDdueThOM0xwNVZXVTVaalhnRTJHeWNGTVFTaGxQZG1UWGtIcDlTMTk5Q1NuMHQ5NEFkak1ha25wNFVQcXRJeHh6QkFtb19adS1Gdk11ZkNmRDFaa2ZlS3pHR3dxYk1hS3k2aWx5Z2JIZWw4YlZqYmluMzhYejhtX3hUYWlHS2NHejZRYjBxVFhDRk15dzlRM3hNZXlVUQ?oc=5": 1798300861.3355,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPbDdueThOM0xwNVZXVTVaalhnRTJHeWNGTVFTaGxQZG1UWGtIcDlTMTk5Q1NuMHQ5NEFkak1ha25wNFVQcXRJeHh6QkFtb19adS1Gdk11ZkNmRDFaa2ZlS3pHR3dxYk1hS3k2aWx5Z2JIZWw4YlZqYmluMzhYejhtX3hUYWlHS2NHejZRYjBxVFhDRk15dzlRM3hNZXlVUQ?oc=5utah-mammoth": 1798297775.767339,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPbkhZQUxUa1lTeHNPLVk5cXZkYkR6WExrVzJOclc3VmhmZEc0bldJU0s2eXNjb2NQNTFqZjF5TzVjUTFZTGRKNE1uYXN6YzAxQXNpLWNzZGliM2tBUXBLMHpKMzFaV0NoTzFYZ1BTMjZvSU9MYVcyM2w1dEJ3bTVBVjZTTGM2SExUN3h4OTFNcnY1ZWJfQVhtSV81bjJFQQ?oc=5vegas-golden-knights": 1798229482.595028,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPc3o2a2lPaFpESEh2M253VHdTR0VDQUNRQV9idWdDMmw3UGRxcm1wVVRGbWFlazY1TTJnOG84VjNXM0Fjbnhvb1JzcG5DaGkyWU1lMVZucGlFY3FvVTJzMWFMcm1VamtieE9VNzk3cGJvSTdGQkJ6ZWh1SEdYR0dENVRJd0I5Qzg0WFAyU3JnclhFUEVJdFhZVTdsamhTZw?oc=5dallas-stars": 1797966120.190489,
@@ -34302,7 +34317,7 @@
 "t:utah band performers of mammoth goal song to play live at winter classic nhl com:dallas-stars": 1797870537.080629,
 "t:utah band performers of mammoth goal song to play live at winter classic nhl com:utah-mammoth": 1797870537.080629,
 "t:utah band the used isnt sure how it became part of mammoth lore but now the band:utah-mammoth": 1797945489.998506,
-"t:utah faces los angeles following winter break nhl com": 1798300713.97159,
+"t:utah faces los angeles following winter break nhl com": 1798300861.3355,
 "t:utah faces los angeles following winter break nhl com:utah-mammoth": 1798297775.767339,
 "t:utah falls to vancouver 5 1 nhl com:utah-mammoth": 1797923332.313962,
 "t:utah hockey team can keep using mammoth branding for now courthouse news:utah-mammoth": 1797901933.273338,
