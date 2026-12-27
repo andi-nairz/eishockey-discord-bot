@@ -602,8 +602,8 @@
 "t": 1798333681.944079
 },
 "NHL:2026020606": {
-"s": "live",
-"t": 1798329998.078026
+"s": "final",
+"t": 1798338975.945742
 },
 "NHL:2026020607": {
 "s": "live",
@@ -871,7 +871,7 @@
 "live:NHL:2026-12-23": "1585105252183576578",
 "live:NHL:2026-12-23:sig": "✅ ⚡ Tampa Bay Lightning **1 : 2** (n. P.) Blues\n✅ 🏝️ New York Islanders **5 : 2** 🐻 Boston Bruins\n✅ 🗽 New York Rangers **3 : 2** Devils\n✅ 🐧 Pittsburgh Penguins **3 : 4** ⚔️ Buffalo Sabres\n✅ 💣 Columbus Blue Jackets **4 : 3** (n. V.) 🇨🇦 Montréal Canadiens\n✅ Red Wings **6 : 3** 🍁 Toronto Maple Leafs\n✅ 🐯 Nashville Predators **2 : 3** (n. P.) Jets\n✅ Stars **5 : 2** Flames\n✅ Wild **3 : 9** Kings\n✅ 🦆 Anaheim Ducks **3 : 1** ⚔️ Vegas Golden Knights\n✅ 🦑 Seattle Kraken **2 : 5** Sharks",
 "live:NHL:2026-12-27": "1586519100400734219",
-"live:NHL:2026-12-27:sig": "✅ 🐆 Florida Panthers **4 : 1** ⚡ Tampa Bay Lightning\n🔴 🐻 Boston Bruins **4 : 1**  `3. Drittel 04:12` 🏝️ New York Islanders\n✅ ⚔️ Buffalo Sabres **5 : 1** Devils\n🔴 🇨🇦 Montréal Canadiens **2 : 1**  `3. Drittel 11:27` 🍁 Toronto Maple Leafs\n🔴 🌀 Carolina Hurricanes **7 : 2**  `3. Drittel 01:34` 🐧 Pittsburgh Penguins\n🔴 🐯 Nashville Predators **2 : 1**  `3. Drittel 04:24` Red Wings\n🔴 Wild **2 : 2**  `3. Drittel 07:49` Jets\n🔴 Capitals **4 : 3**  `2. Drittel 05:26` 💣 Columbus Blue Jackets\n⏳ Flames `04:00` 🐳 Vancouver Canucks\n⏳ Kings `04:00` 🦣 Utah Mammoth\n⏳ Sharks `04:00` ⚔️ Vegas Golden Knights",
+"live:NHL:2026-12-27:sig": "✅ 🐆 Florida Panthers **4 : 1** ⚡ Tampa Bay Lightning\n🔴 🐻 Boston Bruins **5 : 2**  `3. Drittel 02:47` 🏝️ New York Islanders\n✅ ⚔️ Buffalo Sabres **5 : 1** Devils\n🔴 🇨🇦 Montréal Canadiens **2 : 1**  `3. Drittel 07:30` 🍁 Toronto Maple Leafs\n🔴 🌀 Carolina Hurricanes **8 : 2**  `3. Drittel 00:00` 🐧 Pittsburgh Penguins\n🔴 🐯 Nashville Predators **2 : 1**  `3. Drittel 01:59` Red Wings\n🔴 Wild **2 : 2**  `3. Drittel 05:56` Jets\n🔴 Capitals **5 : 3**  `2. Drittel 03:38` 💣 Columbus Blue Jackets\n⏳ Flames `04:00` 🐳 Vancouver Canucks\n⏳ Kings `04:00` 🦣 Utah Mammoth\n⏳ Sharks `04:00` ⚔️ Vegas Golden Knights",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
@@ -961,11 +961,11 @@
 "score:NHL:2026020599": "2:5",
 "score:NHL:2026020600": "3:1",
 "score:NHL:2026020601": "4:1",
-"score:NHL:2026020602": "4:1",
+"score:NHL:2026020602": "5:2",
 "score:NHL:2026020603": "5:1",
 "score:NHL:2026020604": "2:1",
-"score:NHL:2026020605": "4:3",
-"score:NHL:2026020606": "7:2",
+"score:NHL:2026020605": "5:3",
+"score:NHL:2026020606": "8:2",
 "score:NHL:2026020607": "2:1",
 "score:NHL:2026020608": "2:2",
 "score:NL:1791211": "5:1",
@@ -24633,6 +24633,7 @@
 "n:https://news.google.com/rss/articles/CBMie0FVX3lxTFA1Sk02R3RTRWgza0wtckFfcU9LcnpxcTVWMEdObDl3WHUxcVNmc24zSDg2NW9fMExvZzFueU1TbzZGTkJadk9GRE01U0JJek05QW41NU1ZNXAwai1wZWtCdDRYX0Fvb1o0MGVDeGR3ck1fcW1RNTNYcGsxOA?oc=5san-jose-sharks": 1797887226.802756,
 "n:https://news.google.com/rss/articles/CBMie0FVX3lxTFA4X0wyLTJYWG5ncG5TX3NuUnhRRnlRSDhKU05YTFo3eXUyZmMxM1V4RVJPa2d0amFHZDctVnJYRWFlSDN4YnQ3T0lDWjM4RzZFWkdUdnp1WHNwaTh5VkozRXRfN1dGa295Wk1UTnVqTHoxdFhuckZvTzFESQ?oc=5montreal-canadiens": 1797999072.352244,
 "n:https://news.google.com/rss/articles/CBMie0FVX3lxTFAwX2hrN1pwOXMxV25QY2RIdGUzNXZRX3ByTlpNQUNDOE9ENUVjUlFLV2xWeS1xTDhUTjNaOTZkZmN3dHVSNVU0azQwejB4d3R5eFBwWm5LWkZjYl9rRG94N1o1bHZsQjlVR1NJc0FMNXZBdGFlMmgtTjBaWQ?oc=5washington-capitals": 1797899046.920427,
+"n:https://news.google.com/rss/articles/CBMie0FVX3lxTFB3eEZZM0dsaDh3bjBXZ1pUU2w5QWJ5ZkZJY29JeTZzQXlfUUR1RndiUFJ2dlFwcVZUYS05SVpVMlFSVG9xWFBCWF90aHBKVDJiYndhTUxOUTZvNnEzaFVITERpeWtSc2w3eUNxY2pjUG8yQjU1MUxXa0lmdw?oc=5": 1798338975.945742,
 "n:https://news.google.com/rss/articles/CBMie0FVX3lxTFB4RWFQbWFHREtad0FVM09INzEzWllaUWNXa1ZMcDNKbVZUbDBMeWlpS0d0UUFqMGxFaEJLbFU0NWg0MHZUUmJYQTRLRlpjaHZXRVVYNW9la3AzRWxGczFfV1dsOGJxZ2hVQ1hnUG5MX2o2UzBGMFEzbXlyMA?oc=5new-york-rangers": 1797960231.681738,
 "n:https://news.google.com/rss/articles/CBMie0FVX3lxTFB4RWFQbWFHREtad0FVM09INzEzWllaUWNXa1ZMcDNKbVZUbDBMeWlpS0d0UUFqMGxFaEJLbFU0NWg0MHZUUmJYQTRLRlpjaHZXRVVYNW9la3AzRWxGczFfV1dsOGJxZ2hVQ1hnUG5MX2o2UzBGMFEzbXlyMA?oc=5seattle-kraken": 1797955271.657047,
 "n:https://news.google.com/rss/articles/CBMie0FVX3lxTFBDaGF3cUhQdHQxQ2YzQm9Eclk4U3YxVGJtSnh3TXl2bW9odGp6Zl9qSHF6WV9QVFNWYmdINk8zOXlGekRfWHEyMHNaTE0wdjBXU0pTRWFZMXRRN0R6ZkZyaU5NWTVPMWVyRGFYNTE1X3VySk1vMEdodW45QQ?oc=5los-angeles-kings": 1798311711.283136,
@@ -32573,6 +32574,7 @@
 "t:heimspiel gegen fehervar zwei comebacks bei den black wings hockey news info:black-wings-linz": 1798280410.470059,
 "t:helios grizzlys giesen gegen sv warnemuende 3 1 tixio nachrichten:grizzlys-wolfsburg": 1798002040.950173,
 "t:here s why sabres current win streak is nothing to brag about the hockey news:buffalo-sabres": 1798171873.720489,
+"t:herforder ice dragons vs ehc neuwied live im ticker 26 12 26 hockeyweb": 1798338975.945742,
 "t:herisauer dario allenspach spielt am spengler cup herisau24:hc-lugano": 1798240385.764242,
 "t:herisauer dario allenspach spielt am spengler cup herisau24:scl-tigers": 1798210883.495196,
 "t:herisauer laurin fuhrer vor seiner u20 wm premiere herisau24:sc-rapperswil-jona-lakers": 1798236305.341304,
