@@ -684,8 +684,8 @@
 "t": 1798426172.127476
 },
 "NHL:2026020618": {
-"s": "live",
-"t": 1798419967.207564
+"s": "final",
+"t": 1798429493.157411
 },
 "NL:1791211": {
 "s": "final",
@@ -974,7 +974,7 @@
 "live:NHL:2026-12-27": "1586519100400734219",
 "live:NHL:2026-12-27:sig": "✅ 🪶 Chicago Blackhawks **3 : 1** 🟠 Philadelphia Flyers\n🔴 Blues **0 : 2**  `2. Drittel 20:00` 🗽 New York Rangers",
 "live:NHL:2026-12-28": "1586881410072059918",
-"live:NHL:2026-12-28:sig": "✅ 💣 Columbus Blue Jackets **3 : 4** (n. V.) 🛢️ Edmonton Oilers\n✅ 🇨🇦 Montréal Canadiens **3 : 2** (n. V.) Stars\n✅ Devils **1 : 4** 🐻 Boston Bruins\n✅ 🏝️ New York Islanders **2 : 1** 🏛️ Ottawa Senators\n🔴 🦆 Anaheim Ducks **4 : 3**  `3. Drittel 00:00` 🏔️ Colorado Avalanche",
+"live:NHL:2026-12-28:sig": "✅ 💣 Columbus Blue Jackets **3 : 4** (n. V.) 🛢️ Edmonton Oilers\n✅ 🇨🇦 Montréal Canadiens **3 : 2** (n. V.) Stars\n✅ Devils **1 : 4** 🐻 Boston Bruins\n✅ 🏝️ New York Islanders **2 : 1** 🏛️ Ottawa Senators\n✅ 🦆 Anaheim Ducks **4 : 3** 🏔️ Colorado Avalanche",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
@@ -38755,6 +38755,7 @@
 "yt:NHL:ku2To4hsly0": 1797997223.644853,
 "yt:NHL:lv3hiyXVYqw": 1798341780.602172,
 "yt:NHL:ocCJPZS49EY": 1797792485.477171,
+"yt:NHL:pLvzSeyr9MM": 1798429674.232319,
 "yt:NHL:qsxQoIgJwts": 1797827147.437399,
 "yt:NHL:sv_YaAAkaTc": 1798337947.768187,
 "yt:NHL:vGczlEms8Ns": 1797998150.205825,
