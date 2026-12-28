@@ -487,6 +487,18 @@
 "s": "final",
 "t": 1797972808.05776
 },
+"ICE:1856868": {
+"s": "live",
+"t": 1798481814.273403
+},
+"ICE:1856869": {
+"s": "live",
+"t": 1798481814.273403
+},
+"ICE:1856870": {
+"s": "live",
+"t": 1798481814.273403
+},
 "ICE:1856930": {
 "s": "final",
 "t": 1797784608.583879
@@ -978,7 +990,7 @@
 "live:ICE:2026-12-27": "1586519103005401251",
 "live:ICE:2026-12-27:sig": "✅ 9️⃣ Graz99ers **2 : 6** 🔴 EC KAC",
 "live:ICE:2026-12-28": "1586881413095882876",
-"live:ICE:2026-12-28:sig": "🔴 9️⃣ Graz99ers **3 : 1**  `live` 🐉 HK Olimpija Ljubljana\n⏳ 🦅 EC VSV `19:15` 🏛️ Vienna Capitals\n⏳ 🔵 Fehérvár AV19 `19:15` 🦅 FTC Ferencváros\n⏳ 🦈 HC TWK Innsbruck `19:15` 🧭 Pioneers Vorarlberg\n⏳ 🦊 HCB Südtirol `19:45` 🐂 EC Red Bull Salzburg\n⏳ 😈 HC Milano `19:45` 🐺 HC Pustertal",
+"live:ICE:2026-12-28:sig": "🔴 9️⃣ Graz99ers **3 : 1**  `live` 🐉 HK Olimpija Ljubljana\n🔴 🦅 EC VSV **0 : 0**  `P1` 🏛️ Vienna Capitals\n🔴 🔵 Fehérvár AV19 **0 : 0**  `P1` 🦅 FTC Ferencváros\n🔴 🦈 HC TWK Innsbruck **0 : 0**  `P1` 🧭 Pioneers Vorarlberg\n⏳ 🦊 HCB Südtirol `19:45` 🐂 EC Red Bull Salzburg\n⏳ 😈 HC Milano `19:45` 🐺 HC Pustertal",
 "live:NHL:2026-12-20": "1584249579363373249",
 "live:NHL:2026-12-20:sig": "✅ 🪶 Chicago Blackhawks **2 : 5** 🏛️ Ottawa Senators\n✅ 🐻 Boston Bruins **1 : 4** 🟠 Philadelphia Flyers\n🔴 Red Wings **0 : 0**  `1. Drittel 04:58 Pause` ⚡ Tampa Bay Lightning\n🔴 Jets **0 : 2**  `1. Drittel 06:28 Pause` Stars",
 "live:NHL:2026-12-21": "1584351668735054026",
@@ -1063,6 +1075,9 @@
 "score:ICE:1856863": "3:1",
 "score:ICE:1856864": "1:5",
 "score:ICE:1856865": "1:3",
+"score:ICE:1856868": "0:0",
+"score:ICE:1856869": "0:0",
+"score:ICE:1856870": "0:0",
 "score:NHL:2026020576": "1:4",
 "score:NHL:2026020578": "4:1",
 "score:NHL:2026020579": "5:2",
