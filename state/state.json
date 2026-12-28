@@ -752,8 +752,8 @@
 "t": 1798429493.157411
 },
 "NHL:2026020619": {
-"s": "live",
-"t": 1798485156.801271
+"s": "final",
+"t": 1798494134.981574
 },
 "NL:1791211": {
 "s": "final",
@@ -1042,7 +1042,7 @@
 "live:NHL:2026-12-27": "1586519100400734219",
 "live:NHL:2026-12-27:sig": "✅ 🪶 Chicago Blackhawks **3 : 1** 🟠 Philadelphia Flyers\n🔴 Blues **0 : 2**  `2. Drittel 20:00` 🗽 New York Rangers",
 "live:NHL:2026-12-28": "1586881410072059918",
-"live:NHL:2026-12-28:sig": "🔴 Wild **3 : 3**  `3. Drittel 00:00` ⚔️ Vegas Golden Knights",
+"live:NHL:2026-12-28:sig": "⏳ Wild `20:00` ⚔️ Vegas Golden Knights",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
@@ -29514,6 +29514,7 @@
 "n:https://news.google.com/rss/articles/CBMipAFBVV95cUxNOUUzalBXV183SjhSMUE2cXJPN0F6bXM0VkVkNVNNODExWF9uRUQwZ29IQVJEUXdxZ2NEVWMtOGVsZVdtakREZDhDRjVVbDdoaURGUXVfV2VGZ2NfSDMxeFZ0bmdlcE9oekQyMkpZY1lDZ1dGVE0yaHhYbjYzN0d3V0FpcWFEUndnQ1YtaDV0ZjdlZkNuM1Z6Vmc3M2t3aDZod0tkSw?oc=5": 1798075356.709054,
 "n:https://news.google.com/rss/articles/CBMipAFBVV95cUxNOUUzalBXV183SjhSMUE2cXJPN0F6bXM0VkVkNVNNODExWF9uRUQwZ29IQVJEUXdxZ2NEVWMtOGVsZVdtakREZDhDRjVVbDdoaURGUXVfV2VGZ2NfSDMxeFZ0bmdlcE9oekQyMkpZY1lDZ1dGVE0yaHhYbjYzN0d3V0FpcWFEUndnQ1YtaDV0ZjdlZkNuM1Z6Vmc3M2t3aDZod0tkSw?oc=5hc-ajoie": 1798075356.709054,
 "n:https://news.google.com/rss/articles/CBMipAFBVV95cUxNOUUzalBXV183SjhSMUE2cXJPN0F6bXM0VkVkNVNNODExWF9uRUQwZ29IQVJEUXdxZ2NEVWMtOGVsZVdtakREZDhDRjVVbDdoaURGUXVfV2VGZ2NfSDMxeFZ0bmdlcE9oekQyMkpZY1lDZ1dGVE0yaHhYbjYzN0d3V0FpcWFEUndnQ1YtaDV0ZjdlZkNuM1Z6Vmc3M2t3aDZod0tkSw?oc=5lausanne-hc": 1798075356.709054,
+"n:https://news.google.com/rss/articles/CBMipAFBVV95cUxNOXpsZ0ZSUmpZMnQwLVFyWWVDX1l2MEtvdWt4YTFpSjFPR2FXTVplS0ZLcHZ0YW12ZTZwaC1qX2pOSFNFMTM3bUhIWWNSRTVFUDF2dWJta2hLZFR3NW1meUs3aGN1TXBLNm9PajVNaGNvbU5EaUxnS1FhQzR4cjVNMnAzSGU3TjV5M1NYQ3VfLTFfZXppTHlmSno4ZGdyYzFkX0llMA?oc=5": 1798494134.981574,
 "n:https://news.google.com/rss/articles/CBMipAFBVV95cUxNQTRHTDRKUmRmUUEtV2xlYTVobFozQ1BLM0JPMmtJVHp3T0MzWTZSdDlLLVc1UzJoMk5EZzZDX1laZXAtLVJkUkNGMEc3LUZGVWRSWGhuVDh1Rzc3YnBPaElJVDhTaWRfQzZkTm16ZHpNMUxuZWNaWElwYmJ6MDE5QTh2amgyMXc5QklUYW50TUw5NEY3Wk5mZHI4OEZKM0xiQWlQMQ?oc=5ev-landshut": 1798373946.085936,
 "n:https://news.google.com/rss/articles/CBMipAFBVV95cUxNRTNtdW1PZDlTLXMzYzNiWklRQlVvNnZPT2VPZ1hfaFlKWndnMFVCbHpOS2RiZG9iS3hrOHFuU2hLbFkyVUdsNFBzemNHa0ZVTUxodTkwbzRxX0I4akNpLTdyWVhyMXo2akJEWERVTnpWWkJkeXV5QTcwRDhBSXRoZUZoQ082bDM5Y3pOcGcxWlMzVGFOUUtrUWNOd05iVjJLZGFRdg?oc=5ec-vsv": 1798355440.81559,
 "n:https://news.google.com/rss/articles/CBMipAFBVV95cUxNRTNtdW1PZDlTLXMzYzNiWklRQlVvNnZPT2VPZ1hfaFlKWndnMFVCbHpOS2RiZG9iS3hrOHFuU2hLbFkyVUdsNFBzemNHa0ZVTUxodTkwbzRxX0I4akNpLTdyWVhyMXo2akJEWERVTnpWWkJkeXV5QTcwRDhBSXRoZUZoQ082bDM5Y3pOcGcxWlMzVGFOUUtrUWNOd05iVjJLZGFRdg?oc=5fehervar-av19": 1798355440.81559,
@@ -30927,6 +30928,7 @@
 "n:https://news.google.com/rss/articles/CBMitgFBVV95cUxON0FTZFQxQllIbVdtYjhEbHhfSDBXV2FMNFZwdG5YRVpDZ2Z6VEt6bmk5eHoteVRrLXVWckgwZWI2dEVDeEN6QVpaMS1Kam9qTlkwcUNzdFlfS2dFcXJWemxhWDFCUjVOb21pbDh2NHJIYWxqNm9zVkl4VHJSVHhILTdRWDl5YklrVWlCWlEtaXIyRnlaLUJOeHo5X2NZNkQ2emdSM29aUnptT3Q0blRGVDY4VVRndw?oc=5buffalo-sabres": 1797955271.657047,
 "n:https://news.google.com/rss/articles/CBMitgFBVV95cUxOREVEWDduSG9vdXZzU1pYZzR0NldoSmdfa0tabTdBM01VZTFFNE1Qa2lkbWI3QnF0dmo1R3ZPV1NfVnpiYWtPbUxIMXQtbjZKZEZRX1BjNUhQWXBoeGdQalJzaGpobUpkUHpQVlpEWl96R2dlUmlWUWVsbExuR1hDTWtkbG5GVEtoUDRWQ2N0UnhReGNad2Z1WlgzVTZ5NXdGQzV6bm1kUUFaZm5GVHNSR3cwQlBRdw?oc=5nashville-predators": 1797811210.643951,
 "n:https://news.google.com/rss/articles/CBMitgFBVV95cUxOREVEWDduSG9vdXZzU1pYZzR0NldoSmdfa0tabTdBM01VZTFFNE1Qa2lkbWI3QnF0dmo1R3ZPV1NfVnpiYWtPbUxIMXQtbjZKZEZRX1BjNUhQWXBoeGdQalJzaGpobUpkUHpQVlpEWl96R2dlUmlWUWVsbExuR1hDTWtkbG5GVEtoUDRWQ2N0UnhReGNad2Z1WlgzVTZ5NXdGQzV6bm1kUUFaZm5GVHNSR3cwQlBRdw?oc=5new-jersey-devils": 1797811210.643951,
+"n:https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0pSMW0wS051aTlLemJWUDdKdGs1eEFqbjYxYWdUMTJzVW5TOExMYVZjcFo0cDc4ZnJ0V2FES0NnTjN3Qkx5R1g0R0h5cnlfRXgyRmVHMEh3YlFUb01wd0o3NXU5NmRGVWpKX3dHZGY4Ty1MOWE1ZEtOVzBIbW9vYWxKaWd0TzRCRno5aS15TXFVcXhWa1R0c3l6c1lKYzhRLVMtZ0xjM2JHM2Y2TUhPcWFnLW50QQ?oc=5": 1798494134.981574,
 "n:https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0pSMW0wS051aTlLemJWUDdKdGs1eEFqbjYxYWdUMTJzVW5TOExMYVZjcFo0cDc4ZnJ0V2FES0NnTjN3Qkx5R1g0R0h5cnlfRXgyRmVHMEh3YlFUb01wd0o3NXU5NmRGVWpKX3dHZGY4Ty1MOWE1ZEtOVzBIbW9vYWxKaWd0TzRCRno5aS15TXFVcXhWa1R0c3l6c1lKYzhRLVMtZ0xjM2JHM2Y2TUhPcWFnLW50QQ?oc=5hc-davos": 1798455926.803927,
 "n:https://news.google.com/rss/articles/CBMitgFBVV95cUxOUVJfckE4aTgtWWN5RERhWmI1TFNuZ1RFajEzMG9GNTlacEJkODBpdXBXNG5tRExLMmdLcGw5Mkd2RmQzV2dTR2Jhb2kwWGZkemhUMlowOEdMTzFWTlQ5eFUzSnpCMVozckg1QXVDb0I5TEhzQ2RRZTBZZ0FhSVdYdVBUZlphQmxndHdsbVlvZ2poTEl3NHhnN3ZWQ3JGTzFnOUxTRXIzTXB3SWVhc2lWRUcyaDNEdw?oc=5tampa-bay-lightning": 1798106474.585321,
 "n:https://news.google.com/rss/articles/CBMitgFBVV95cUxOWFVzaWptZGFtRU9iV0ZPMGJmVk1ORTktSElBTTA0NGV3RHlTVUFKd1dkXzdXNnJZdVFDZG1VSUxCY3p5RHRiVzBkRnNIdWc4cW1maVpVdGFmeklabjNtZGxNajFFMzdOM3ZPc2swR3RILTFCR3I2Z2tlSGdkQjZmazhQOXZBV19JVHVpazU5V3Q2bU5qcUhXS3dfaTZZdGFSUEl0T0lkSzNEWFFLZFM3MjFUWGhIUQ?oc=5ottawa-senators": 1798146660.791855,
@@ -33685,6 +33687,7 @@
 "t:das bringt der niederbayerische eishockey mittwoch oldiewelle niederbayern:straubing-tigers": 1798016651.524247,
 "t:das datum als gutes omen kassel huskies heute beim ehc freiburg zu gast hna:ehc-freiburg": 1798016651.524247,
 "t:das datum als gutes omen kassel huskies heute beim ehc freiburg zu gast hna:kassel-huskies": 1798016651.524247,
+"t:das hcd gericht 1 verhandlungstag chaos aber nur auf dem pausenplatz watson": 1798494134.981574,
 "t:das hcd gericht 1 verhandlungstag chaos aber nur auf dem pausenplatz watson:hc-davos": 1798455926.803927,
 "t:das ist der weihnachtsbrauch von adler stuermer justin schuetz mannheimer morgen:adler-mannheim": 1798272391.593395,
 "t:das letzte heimspiel des jahres ehc olten:ehc-chur": 1798347659.34745,
@@ -34272,6 +34275,7 @@
 "t:ec bad nauheim kassiert fuenf gegentore in neun minuten in weisswasser fnp de:lausitzer-fuechse": 1798099664.372183,
 "t:ec bad nauheim mit overtime erfolg gegen regensburg fnp de:ec-bad-nauheim": 1798319593.811831,
 "t:ec bad nauheim mit overtime erfolg gegen regensburg fnp de:eisbaeren-regensburg": 1798319593.811831,
+"t:ec bad nauheim torfeuerwerk vor saisonrekord kulisse fnp de": 1798494134.981574,
 "t:ec bad nauheim trifft 58 minuten nicht und gewinnt doch noch in der overtime fnp:ec-bad-nauheim": 1798439336.103982,
 "t:ec bad nauheim trifft 58 minuten nicht und gewinnt doch noch in der overtime fnp:eisbaeren-regensburg": 1798439336.103982,
 "t:ec bad nauheim trifft 58 minuten nicht und gewinnt doch noch in der overtime wet:blue-devils-weiden": 1798477242.79739,
