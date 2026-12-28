@@ -516,8 +516,8 @@
 "t": 1797972808.05776
 },
 "ICE:1856868": {
-"s": "live",
-"t": 1798485156.801271
+"s": "final",
+"t": 1798490011.601
 },
 "ICE:1856869": {
 "s": "final",
@@ -1014,7 +1014,7 @@
 "live:DEL2:2026-12-26": "1586156852067176619",
 "live:DEL2:2026-12-26:sig": "✅ 🏰 EV Landshut **4 : 1** 🐂 Starbulls Rosenheim\n✅ ⚙️ Bietigheim Steelers **5 : 1** 😈 Blue Devils Weiden\n✅ 🏴‍☠️ Eispiraten Crimmitschau **5 : 3** 🦁 Dresdner Eislöwen\n✅ 🐺 Kassel Huskies **3 : 2** (n. V.) 🦊 Lausitzer Füchse\n✅ 🔴 EC Bad Nauheim **3 : 2** (n. V.) 🐻‍❄️ Eisbären Regensburg\n✅ 🪶 Memmingen Indians **3 : 8** 🐺 EHC Freiburg\n✅ ⭐ Ravensburg Towerstars **5 : 3** 🔴 Düsseldorfer EG",
 "live:DEL2:2026-12-28": "1586881415922983074",
-"live:DEL2:2026-12-28:sig": "🔴 ⚙️ Bietigheim Steelers **2 : 0**  `P3` 🦊 Lausitzer Füchse\n🔴 🔴 Düsseldorfer EG **2 : 4**  `P3` 🏰 EV Landshut\n🔴 🔴 EC Bad Nauheim **8 : 0**  `P3` 😈 Blue Devils Weiden\n🔴 🪶 Memmingen Indians **4 : 0**  `P3` 🦁 Dresdner Eislöwen\n🔴 🏴‍☠️ Eispiraten Crimmitschau **3 : 4**  `P3` 🐺 EHC Freiburg\n🔴 🐺 Kassel Huskies **4 : 1**  `P3` 🐂 Starbulls Rosenheim\n🔴 ⭐ Ravensburg Towerstars **2 : 4**  `live` 🐻‍❄️ Eisbären Regensburg",
+"live:DEL2:2026-12-28:sig": "🔴 ⚙️ Bietigheim Steelers **2 : 0**  `P3` 🦊 Lausitzer Füchse\n🔴 🔴 Düsseldorfer EG **2 : 4**  `P3` 🏰 EV Landshut\n🔴 🔴 EC Bad Nauheim **8 : 0**  `P3` 😈 Blue Devils Weiden\n🔴 🪶 Memmingen Indians **4 : 1**  `P3` 🦁 Dresdner Eislöwen\n🔴 🏴‍☠️ Eispiraten Crimmitschau **3 : 4**  `P3` 🐺 EHC Freiburg\n🔴 🐺 Kassel Huskies **4 : 1**  `P3` 🐂 Starbulls Rosenheim\n🔴 ⭐ Ravensburg Towerstars **2 : 4**  `live` 🐻‍❄️ Eisbären Regensburg",
 "live:DEL:2026-12-20": "1584249580017557597",
 "live:DEL:2026-12-20:sig": "✅ 🐆 Augsburger Panther **3 : 2** (n. V.) 🐧 Fischtown Pinguins\n✅ 🐻‍❄️ Eisbären Berlin **3 : 4** 🐆 ERC Ingolstadt\n✅ 🦈 Kölner Haie **2 : 1** (n. V.) 🦅 Adler Mannheim\n✅ 🐂 EHC Red Bull München **2 : 0** 🐧 Krefeld Pinguine\n✅ 🐯 Nürnberg Ice Tigers **4 : 2** 🐅 Straubing Tigers\n✅ 🪽 Schwenninger Wild Wings **4 : 2** 🐓 Iserlohn Roosters\n✅ 🦁 Löwen Frankfurt **5 : 4** (n. P.) 🐻 Grizzlys Wolfsburg",
 "live:DEL:2026-12-23": "1585069616689057964",
@@ -1030,7 +1030,7 @@
 "live:ICE:2026-12-27": "1586519103005401251",
 "live:ICE:2026-12-27:sig": "✅ 9️⃣ Graz99ers **2 : 6** 🔴 EC KAC",
 "live:ICE:2026-12-28": "1586881413095882876",
-"live:ICE:2026-12-28:sig": "✅ 9️⃣ Graz99ers **4 : 2** 🐉 HK Olimpija Ljubljana\n✅ 🦅 EC VSV **0 : 6** 🏛️ Vienna Capitals\n🔴 🔵 Fehérvár AV19 **4 : 3**  `Verlängerung` 🦅 FTC Ferencváros\n✅ 🦈 HC TWK Innsbruck **5 : 2** 🧭 Pioneers Vorarlberg\n🔴 🦊 HCB Südtirol **3 : 2**  `P3` 🐂 EC Red Bull Salzburg\n🔴 😈 HC Milano **1 : 2**  `P3` 🐺 HC Pustertal",
+"live:ICE:2026-12-28:sig": "✅ 9️⃣ Graz99ers **4 : 2** 🐉 HK Olimpija Ljubljana\n✅ 🦅 EC VSV **0 : 6** 🏛️ Vienna Capitals\n✅ 🔵 Fehérvár AV19 **4 : 3** (n. V.) 🦅 FTC Ferencváros\n✅ 🦈 HC TWK Innsbruck **5 : 2** 🧭 Pioneers Vorarlberg\n🔴 🦊 HCB Südtirol **3 : 2**  `P3` 🐂 EC Red Bull Salzburg\n🔴 😈 HC Milano **1 : 2**  `P3` 🐺 HC Pustertal",
 "live:NHL:2026-12-20": "1584249579363373249",
 "live:NHL:2026-12-20:sig": "✅ 🪶 Chicago Blackhawks **2 : 5** 🏛️ Ottawa Senators\n✅ 🐻 Boston Bruins **1 : 4** 🟠 Philadelphia Flyers\n🔴 Red Wings **0 : 0**  `1. Drittel 04:58 Pause` ⚡ Tampa Bay Lightning\n🔴 Jets **0 : 2**  `1. Drittel 06:28 Pause` Stars",
 "live:NHL:2026-12-21": "1584351668735054026",
@@ -1042,7 +1042,7 @@
 "live:NHL:2026-12-27": "1586519100400734219",
 "live:NHL:2026-12-27:sig": "✅ 🪶 Chicago Blackhawks **3 : 1** 🟠 Philadelphia Flyers\n🔴 Blues **0 : 2**  `2. Drittel 20:00` 🗽 New York Rangers",
 "live:NHL:2026-12-28": "1586881410072059918",
-"live:NHL:2026-12-28:sig": "🔴 Wild **2 : 1**  `2. Drittel 06:17` ⚔️ Vegas Golden Knights",
+"live:NHL:2026-12-28:sig": "🔴 Wild **2 : 1**  `2. Drittel 04:53` ⚔️ Vegas Golden Knights",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
@@ -1070,7 +1070,7 @@
 "score:DEL2:1818340": "3:2",
 "score:DEL2:1818341": "3:8",
 "score:DEL2:1818343": "5:3",
-"score:DEL2:1818346": "4:0",
+"score:DEL2:1818346": "4:1",
 "score:DEL2:1818347": "1:1",
 "score:DEL2:1818350": "3:1",
 "score:DEL2:1818351": "2:4",
@@ -15549,11 +15549,29 @@
 }
 },
 "2026-12-28": {
+"Arvils Bergmanis": {
+"a": 1,
+"g": 0,
+"n": "Arvils Bergmanis",
+"t": "Vorarlberg"
+},
 "Blaz Gregorc": {
 "a": 1,
 "g": 0,
 "n": "Blaz Gregorc",
 "t": "HK Olimpija"
+},
+"Brett Davis": {
+"a": 2,
+"g": 0,
+"n": "Brett Davis",
+"t": "Innsbruck"
+},
+"Carter Savoie": {
+"a": 1,
+"g": 1,
+"n": "Carter Savoie",
+"t": "Ferencvaros"
 },
 "Chris Collins": {
 "a": 1,
@@ -15567,6 +15585,36 @@
 "n": "David Maier",
 "t": "Graz 99ers"
 },
+"David Silye": {
+"a": 1,
+"g": 1,
+"n": "David Silye",
+"t": "Ferencvaros"
+},
+"Devin Steffler": {
+"a": 2,
+"g": 0,
+"n": "Devin Steffler",
+"t": "Vienna Capitals"
+},
+"Guus van Nes": {
+"a": 2,
+"g": 0,
+"n": "Guus van Nes",
+"t": "Vorarlberg"
+},
+"Istvan Terbocs": {
+"a": 1,
+"g": 0,
+"n": "Istvan Terbocs",
+"t": "Fehervar AV19"
+},
+"Jakob Lilja": {
+"a": 0,
+"g": 1,
+"n": "Jakob Lilja",
+"t": "Vienna Capitals"
+},
 "Jakob Lippitsch": {
 "a": 1,
 "g": 0,
@@ -15579,11 +15627,71 @@
 "n": "Jan Urbas",
 "t": "HK Olimpija"
 },
+"Jeremy Gregoire": {
+"a": 2,
+"g": 1,
+"n": "Jeremy Gregoire",
+"t": "Vienna Capitals"
+},
+"Joel Messner": {
+"a": 2,
+"g": 0,
+"n": "Joel Messner",
+"t": "Innsbruck"
+},
+"Jussi Tammela": {
+"a": 1,
+"g": 0,
+"n": "Jussi Tammela",
+"t": "Ferencvaros"
+},
+"Justin Richards": {
+"a": 1,
+"g": 1,
+"n": "Justin Richards",
+"t": "Innsbruck"
+},
 "Kevin Conley": {
 "a": 0,
 "g": 1,
 "n": "Kevin Conley",
 "t": "Graz 99ers"
+},
+"Konstantin Komarek": {
+"a": 2,
+"g": 0,
+"n": "Konstantin Komarek",
+"t": "Vienna Capitals"
+},
+"Kristof Nemeth": {
+"a": 0,
+"g": 1,
+"n": "Kristof Nemeth",
+"t": "Fehervar AV19"
+},
+"Laszlo Farkas": {
+"a": 0,
+"g": 1,
+"n": "Laszlo Farkas",
+"t": "Fehervar AV19"
+},
+"Linden Vey": {
+"a": 0,
+"g": 1,
+"n": "Linden Vey",
+"t": "Vienna Capitals"
+},
+"Logan Britt": {
+"a": 1,
+"g": 0,
+"n": "Logan Britt",
+"t": "Vorarlberg"
+},
+"Lukas Baer": {
+"a": 0,
+"g": 1,
+"n": "Lukas Baer",
+"t": "Innsbruck"
 },
 "Manuel Ganahl": {
 "a": 2,
@@ -15591,17 +15699,113 @@
 "n": "Manuel Ganahl",
 "t": "Graz 99ers"
 },
+"Marcel Witting": {
+"a": 1,
+"g": 0,
+"n": "Marcel Witting",
+"t": "Innsbruck"
+},
+"Matteo Gennaro": {
+"a": 1,
+"g": 0,
+"n": "Matteo Gennaro",
+"t": "Vienna Capitals"
+},
+"Max Gerlach": {
+"a": 1,
+"g": 0,
+"n": "Max Gerlach",
+"t": "Fehervar AV19"
+},
 "Michael Schiechl": {
 "a": 0,
 "g": 1,
 "n": "Michael Schiechl",
 "t": "Graz 99ers"
 },
+"Nelson Nogier": {
+"a": 1,
+"g": 0,
+"n": "Nelson Nogier",
+"t": "Vienna Capitals"
+},
+"Nick Bailen": {
+"a": 1,
+"g": 0,
+"n": "Nick Bailen",
+"t": "Vienna Capitals"
+},
 "Nico Feldner": {
 "a": 0,
 "g": 1,
 "n": "Nico Feldner",
 "t": "Graz 99ers"
+},
+"Noah Serdachny": {
+"a": 0,
+"g": 2,
+"n": "Noah Serdachny",
+"t": "Vorarlberg"
+},
+"Peter Vincze": {
+"a": 0,
+"g": 1,
+"n": "Peter Vincze",
+"t": "Fehervar AV19"
+},
+"Philipp Lindner": {
+"a": 1,
+"g": 0,
+"n": "Philipp Lindner",
+"t": "Innsbruck"
+},
+"Ramon Schnetzer": {
+"a": 1,
+"g": 0,
+"n": "Ramon Schnetzer",
+"t": "Vienna Capitals"
+},
+"Rasmus Bengtsson": {
+"a": 1,
+"g": 0,
+"n": "Rasmus Bengtsson",
+"t": "Ferencvaros"
+},
+"Rasmus Heljanko": {
+"a": 1,
+"g": 0,
+"n": "Rasmus Heljanko",
+"t": "Ferencvaros"
+},
+"Roland Kiss": {
+"a": 1,
+"g": 0,
+"n": "Roland Kiss",
+"t": "Fehervar AV19"
+},
+"Sebastian Benker": {
+"a": 1,
+"g": 2,
+"n": "Sebastian Benker",
+"t": "Innsbruck"
+},
+"Senna Peeters": {
+"a": 0,
+"g": 1,
+"n": "Senna Peeters",
+"t": "Vienna Capitals"
+},
+"Shane Gersich": {
+"a": 0,
+"g": 2,
+"n": "Shane Gersich",
+"t": "Vienna Capitals"
+},
+"Steven Owre": {
+"a": 0,
+"g": 1,
+"n": "Steven Owre",
+"t": "Innsbruck"
 },
 "T.J. Brennan": {
 "a": 0,
@@ -15614,6 +15818,12 @@
 "g": 0,
 "n": "Tim Harnisch",
 "t": "Graz 99ers"
+},
+"Topi Roenni": {
+"a": 0,
+"g": 1,
+"n": "Topi Roenni",
+"t": "Ferencvaros"
 },
 "Zach Berzolla": {
 "a": 0,
@@ -15868,7 +16078,10 @@
 "1856833",
 "1856831",
 "1856829",
-"1856863"
+"1856863",
+"1856870",
+"1856868",
+"1856869"
 ],
 "p": {
 "Adam Brooks": {
@@ -15968,7 +16181,7 @@
 "t": "Fehervar AV19"
 },
 "Arvils Bergmanis": {
-"a": 7,
+"a": 8,
 "g": 3,
 "n": "Arvils Bergmanis",
 "t": "Vorarlberg"
@@ -16088,7 +16301,7 @@
 "t": "EHC Black Wings Linz"
 },
 "Brett Davis": {
-"a": 11,
+"a": 13,
 "g": 6,
 "n": "Brett Davis",
 "t": "Innsbruck"
@@ -16118,8 +16331,8 @@
 "t": "Bolzano"
 },
 "Carter Savoie": {
-"a": 23,
-"g": 17,
+"a": 24,
+"g": 18,
 "n": "Carter Savoie",
 "t": "Ferencvaros"
 },
@@ -16268,8 +16481,8 @@
 "t": "Ferencvaros"
 },
 "David Silye": {
-"a": 22,
-"g": 17,
+"a": 23,
+"g": 18,
 "n": "David Silye",
 "t": "Ferencvaros"
 },
@@ -16286,7 +16499,7 @@
 "t": "Salzburg"
 },
 "Devin Steffler": {
-"a": 1,
+"a": 3,
 "g": 0,
 "n": "Devin Steffler",
 "t": "Vienna Capitals"
@@ -16496,7 +16709,7 @@
 "t": "Val Pusteria"
 },
 "Guus van Nes": {
-"a": 20,
+"a": 22,
 "g": 15,
 "n": "Guus van Nes",
 "t": "Vorarlberg"
@@ -16538,7 +16751,7 @@
 "t": "Fehervar AV19"
 },
 "Istvan Terbocs": {
-"a": 12,
+"a": 13,
 "g": 8,
 "n": "Istvan Terbocs",
 "t": "Fehervar AV19"
@@ -16587,7 +16800,7 @@
 },
 "Jakob Lilja": {
 "a": 12,
-"g": 16,
+"g": 17,
 "n": "Jakob Lilja",
 "t": "Vienna Capitals"
 },
@@ -16646,8 +16859,8 @@
 "t": "Salzburg"
 },
 "Jeremy Gregoire": {
-"a": 15,
-"g": 17,
+"a": 17,
+"g": 18,
 "n": "Jeremy Gregoire",
 "t": "Vienna Capitals"
 },
@@ -16670,7 +16883,7 @@
 "t": "Vorarlberg"
 },
 "Joel Messner": {
-"a": 13,
+"a": 15,
 "g": 4,
 "n": "Joel Messner",
 "t": "Innsbruck"
@@ -16742,7 +16955,7 @@
 "t": "EC VSV"
 },
 "Jussi Tammela": {
-"a": 9,
+"a": 10,
 "g": 12,
 "n": "Jussi Tammela",
 "t": "Ferencvaros"
@@ -16754,8 +16967,8 @@
 "t": "Fehervar AV19"
 },
 "Justin Richards": {
-"a": 9,
-"g": 3,
+"a": 10,
+"g": 4,
 "n": "Justin Richards",
 "t": "Innsbruck"
 },
@@ -16790,7 +17003,7 @@
 "t": "Innsbruck"
 },
 "Konstantin Komarek": {
-"a": 22,
+"a": 24,
 "g": 7,
 "n": "Konstantin Komarek",
 "t": "Vienna Capitals"
@@ -16803,7 +17016,7 @@
 },
 "Kristof Nemeth": {
 "a": 10,
-"g": 7,
+"g": 8,
 "n": "Kristof Nemeth",
 "t": "Fehervar AV19"
 },
@@ -16815,7 +17028,7 @@
 },
 "Laszlo Farkas": {
 "a": 3,
-"g": 2,
+"g": 3,
 "n": "Laszlo Farkas",
 "t": "Fehervar AV19"
 },
@@ -16833,7 +17046,7 @@
 },
 "Linden Vey": {
 "a": 29,
-"g": 5,
+"g": 6,
 "n": "Linden Vey",
 "t": "Vienna Capitals"
 },
@@ -16844,7 +17057,7 @@
 "t": "EC VSV"
 },
 "Logan Britt": {
-"a": 10,
+"a": 11,
 "g": 1,
 "n": "Logan Britt",
 "t": "Vorarlberg"
@@ -16917,7 +17130,7 @@
 },
 "Lukas Baer": {
 "a": 3,
-"g": 1,
+"g": 2,
 "n": "Lukas Baer",
 "t": "Innsbruck"
 },
@@ -16970,7 +17183,7 @@
 "t": "HK Olimpija"
 },
 "Marcel Witting": {
-"a": 3,
+"a": 4,
 "g": 6,
 "n": "Marcel Witting",
 "t": "Innsbruck"
@@ -17053,6 +17266,12 @@
 "n": "Matt Fraser",
 "t": "Klagenfurter AC"
 },
+"Matteo Gennaro": {
+"a": 1,
+"g": 0,
+"n": "Matteo Gennaro",
+"t": "Vienna Capitals"
+},
 "Matthias Mantinger": {
 "a": 6,
 "g": 5,
@@ -17066,7 +17285,7 @@
 "t": "Klagenfurter AC"
 },
 "Max Gerlach": {
-"a": 7,
+"a": 8,
 "g": 5,
 "n": "Max Gerlach",
 "t": "Fehervar AV19"
@@ -17162,7 +17381,7 @@
 "t": "HK Olimpija"
 },
 "Nelson Nogier": {
-"a": 4,
+"a": 5,
 "g": 0,
 "n": "Nelson Nogier",
 "t": "Vienna Capitals"
@@ -17174,7 +17393,7 @@
 "t": "Milano"
 },
 "Nick Bailen": {
-"a": 18,
+"a": 19,
 "g": 4,
 "n": "Nick Bailen",
 "t": "Vienna Capitals"
@@ -17271,7 +17490,7 @@
 },
 "Noah Serdachny": {
 "a": 17,
-"g": 11,
+"g": 13,
 "n": "Noah Serdachny",
 "t": "Vorarlberg"
 },
@@ -17367,12 +17586,12 @@
 },
 "Peter Vincze": {
 "a": 2,
-"g": 0,
+"g": 1,
 "n": "Peter Vincze",
 "t": "Fehervar AV19"
 },
 "Philipp Lindner": {
-"a": 6,
+"a": 7,
 "g": 2,
 "n": "Philipp Lindner",
 "t": "Innsbruck"
@@ -17390,7 +17609,7 @@
 "t": "Innsbruck"
 },
 "Ramon Schnetzer": {
-"a": 3,
+"a": 4,
 "g": 0,
 "n": "Ramon Schnetzer",
 "t": "Vienna Capitals"
@@ -17402,13 +17621,13 @@
 "t": "Klagenfurter AC"
 },
 "Rasmus Bengtsson": {
-"a": 23,
+"a": 24,
 "g": 3,
 "n": "Rasmus Bengtsson",
 "t": "Ferencvaros"
 },
 "Rasmus Heljanko": {
-"a": 16,
+"a": 17,
 "g": 9,
 "n": "Rasmus Heljanko",
 "t": "Ferencvaros"
@@ -17438,7 +17657,7 @@
 "t": "Bolzano"
 },
 "Roland Kiss": {
-"a": 4,
+"a": 5,
 "g": 1,
 "n": "Roland Kiss",
 "t": "Fehervar AV19"
@@ -17498,20 +17717,20 @@
 "t": "EC VSV"
 },
 "Sebastian Benker": {
-"a": 11,
-"g": 7,
+"a": 12,
+"g": 9,
 "n": "Sebastian Benker",
 "t": "Innsbruck"
 },
 "Senna Peeters": {
 "a": 3,
-"g": 9,
+"g": 10,
 "n": "Senna Peeters",
 "t": "Vienna Capitals"
 },
 "Shane Gersich": {
 "a": 10,
-"g": 14,
+"g": 16,
 "n": "Shane Gersich",
 "t": "Vienna Capitals"
 },
@@ -17541,7 +17760,7 @@
 },
 "Steven Owre": {
 "a": 11,
-"g": 11,
+"g": 12,
 "n": "Steven Owre",
 "t": "Innsbruck"
 },
@@ -17631,7 +17850,7 @@
 },
 "Topi Roenni": {
 "a": 20,
-"g": 11,
+"g": 12,
 "n": "Topi Roenni",
 "t": "Ferencvaros"
 },
@@ -31445,6 +31664,7 @@
 "n:https://www.hockey-news.info/fan-krawalle-in-der-icehl-haben-folgen-neue-auflagen-fuer-kommende-spiele/": 1798180917.140044,
 "n:https://www.hockey-news.info/fehervar-holt-in-villach-seinen-vierten-auswaertssieg-der-saison/": 1797972808.05776,
 "n:https://www.hockey-news.info/fuenf-scorerpunkte-binnen-24-stunden-oeehv-teamspieler-ist-on-fire/": 1798096815.367715,
+"n:https://www.hockey-news.info/graz99ers-feiern-heimerfolg-ueber-olimpija-ljubljana/": 1798490194.957076,
 "n:https://www.hockey-news.info/gute-stimmung-nach-capitals-kantersieg-es-war-eine-super-teamleistung/": 1798358367.331431,
 "n:https://www.hockey-news.info/hcb-suedtirol-setzt-sich-im-brenner-derby-gegen-innsbruck-durch/": 1798319593.811831,
 "n:https://www.hockey-news.info/heimspiel-gegen-fehervar-zwei-comebacks-bei-den-black-wings/": 1798280410.470059,
@@ -31467,6 +31687,7 @@
 "n:https://www.hockey-news.info/letzte-chance-die-hockey-news-plus-weihnachtsaktion-gilt-nur-noch-heute/": 1798280410.470059,
 "n:https://www.hockey-news.info/letztes-auswaertsspiel-salzburg-zu-gast-beim-spitzenreiter/": 1798441269.082055,
 "n:https://www.hockey-news.info/letztes-west-derby-innsbruck-will-sich-gegen-die-pioneers-vorarlberg-die-season-series-schnappen/": 1798439336.103982,
+"n:https://www.hockey-news.info/letztes-westderby-der-saison-geht-an-den-hc-innsbruck/": 1798490194.957076,
 "n:https://www.hockey-news.info/letztjaehriger-icehl-coach-verlaengert-vertrag/": 1798095797.846454,
 "n:https://www.hockey-news.info/mit-nur-43-jahren-stanley-cup-champion-verstorben/": 1797784883.775599,
 "n:https://www.hockey-news.info/nach-boykott-vsv-fanclub-kuendigt-rueckkehr-an/": 1797784883.775599,
@@ -31500,6 +31721,7 @@
 "n:https://www.hockey-news.info/sanierungsverfahren-auf-den-vsv-warten-richtungsweisende-wochen/": 1797966120.190489,
 "n:https://www.hockey-news.info/sechs-tage-pause-so-verbringen-die-kac-legionaere-die-weihnachtsfeiertage/": 1798362249.175985,
 "n:https://www.hockey-news.info/sechsstellig-vsv-vom-ergebnis-der-spendenaktion-beeindruckt/": 1798055790.691406,
+"n:https://www.hockey-news.info/shutout-reideborn-vienna-capitals-halten-den-vsv-in-villach-torlos/": 1798490194.957076,
 "n:https://www.hockey-news.info/star-cracks-out-icehl-team-weiterhin-ohne-zwei-topspieler/": 1798271475.032953,
 "n:https://www.hockey-news.info/starkes-mitteldrittel-beschert-pustertal-auswaertssieg-in-szekesfehervar/": 1797786852.964717,
 "n:https://www.hockey-news.info/sturz-aufs-eis-kac-crack-musste-spiel-vorzeitig-abbrechen/": 1797834419.098897,
@@ -34848,6 +35070,7 @@
 "t:grading recent tye kartye contract extension for ny rangers sports illustrated:new-york-rangers": 1797991306.609297,
 "t:graz99ers 2 3 gegen pustertal trotz dezimiertem kader austria com:graz99ers": 1798013779.139014,
 "t:graz99ers feiern deutlichen auswaertssieg beim hc milano hockey news info:hc-milano": 1797787226.158748,
+"t:graz99ers feiern heimerfolg ueber olimpija ljubljana": 1798490194.957076,
 "t:graz99ers feiern komfortablen auswaertssieg in mailand laola1:graz99ers": 1797784608.583879,
 "t:graz99ers feiern komfortablen auswaertssieg in mailand laola1:hc-milano": 1797787226.158748,
 "t:graz99ers gewinnen in mailand 2 1 nach overtime austria com:graz99ers": 1797847897.216182,
@@ -35931,6 +36154,7 @@
 "t:letztes spiel vor weihnachten eishockey net:hk-olimpija-ljubljana": 1797952378.202492,
 "t:letztes west derby innsbruck will sich gegen die pioneers vorarlberg die season ": 1798439336.103982,
 "t:letztes west derby innsbruck will sich gegen die pioneers vorarlberg die season :pioneers-vorarlberg": 1798489154.30414,
+"t:letztes westderby der saison geht an den hc innsbruck": 1798490194.957076,
 "t:letztjaehriger icehl coach verlaengert vertrag": 1798095797.846454,
 "t:leutkirch plant praeventionskette fuer kinder und familien wochenblatt news:ravensburg-towerstars": 1797819126.40185,
 "t:leverkusen haus eingestuerzt feuerwehr sucht nach vermissten oltner tagblatt:ehc-olten": 1798470474.345163,
@@ -38277,6 +38501,7 @@
 "t:showdown am stefanitag vsv will negativserie beenden 5 minuten:ec-vsv": 1798189541.283491,
 "t:showdown am stefanitag vsv will negativserie beenden 5 minuten:fehervar-av19": 1798189541.283491,
 "t:showdown am stefanitag vsv will negativserie beenden 5 minuten:hc-pustertal": 1798189541.283491,
+"t:shutout reideborn vienna capitals halten den vsv in villach torlos": 1798490194.957076,
 "t:sidney crosby leads nhl players in 2026 jersey sales 3 canadiens crack top 10 th": 1798062946.693919,
 "t:sidney crosby leads nhl players in 2026 jersey sales 3 canadiens crack top 10 th:pittsburgh-penguins": 1798079235.689633,
 "t:sieg zum jahresabschluss eishockey net": 1798062946.693919,
