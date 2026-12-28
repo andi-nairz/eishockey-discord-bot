@@ -475,6 +475,10 @@
 "s": "final",
 "t": 1797794348.031758
 },
+"ICE:1856863": {
+"s": "live",
+"t": 1798479113.377844
+},
 "ICE:1856864": {
 "s": "final",
 "t": 1797786298.088195
@@ -974,7 +978,7 @@
 "live:ICE:2026-12-27": "1586519103005401251",
 "live:ICE:2026-12-27:sig": "✅ 9️⃣ Graz99ers **2 : 6** 🔴 EC KAC",
 "live:ICE:2026-12-28": "1586881413095882876",
-"live:ICE:2026-12-28:sig": "⏳ 9️⃣ Graz99ers `18:30` 🐉 HK Olimpija Ljubljana\n⏳ 🦅 EC VSV `19:15` 🏛️ Vienna Capitals\n⏳ 🔵 Fehérvár AV19 `19:15` 🦅 FTC Ferencváros\n⏳ 🦈 HC TWK Innsbruck `19:15` 🧭 Pioneers Vorarlberg\n⏳ 🦊 HCB Südtirol `19:45` 🐂 EC Red Bull Salzburg\n⏳ 😈 HC Milano `19:45` 🐺 HC Pustertal",
+"live:ICE:2026-12-28:sig": "🔴 9️⃣ Graz99ers **0 : 0**  `P1` 🐉 HK Olimpija Ljubljana\n⏳ 🦅 EC VSV `19:15` 🏛️ Vienna Capitals\n⏳ 🔵 Fehérvár AV19 `19:15` 🦅 FTC Ferencváros\n⏳ 🦈 HC TWK Innsbruck `19:15` 🧭 Pioneers Vorarlberg\n⏳ 🦊 HCB Südtirol `19:45` 🐂 EC Red Bull Salzburg\n⏳ 😈 HC Milano `19:45` 🐺 HC Pustertal",
 "live:NHL:2026-12-20": "1584249579363373249",
 "live:NHL:2026-12-20:sig": "✅ 🪶 Chicago Blackhawks **2 : 5** 🏛️ Ottawa Senators\n✅ 🐻 Boston Bruins **1 : 4** 🟠 Philadelphia Flyers\n🔴 Red Wings **0 : 0**  `1. Drittel 04:58 Pause` ⚡ Tampa Bay Lightning\n🔴 Jets **0 : 2**  `1. Drittel 06:28 Pause` Stars",
 "live:NHL:2026-12-21": "1584351668735054026",
@@ -1056,6 +1060,7 @@
 "score:ICE:1856859": "2:1",
 "score:ICE:1856861": "1:5",
 "score:ICE:1856862": "2:5",
+"score:ICE:1856863": "0:0",
 "score:ICE:1856864": "1:5",
 "score:ICE:1856865": "1:3",
 "score:NHL:2026020576": "1:4",
@@ -24827,6 +24832,7 @@
 "n:https://news.google.com/rss/articles/CBMicEFVX3lxTE9Sc2JqQk5MX19tS3ZfZl9mb2hxdlB0TzU4Mnp3bmlHcm03OWloMGVRUmdoVzk3NVUzNjJQYWs1NTNTVk5JZG9tQWJfZnpLbUdWT2p0QmM3aFdvY3NqSjBpaERTY0lMWkJud1VkVTJMTUU?oc=5colorado-avalanche": 1798193399.563098,
 "n:https://news.google.com/rss/articles/CBMicEFVX3lxTE9fRXRVU0hTMU9iZV9ielhFS0Q3VHlVMEM5aU5yZkN5cFNzZy1ST0ZPSjF0Z3hhREZUSENMUG5hZ3NnZWFTd1FpRUNkOUZZVk5MRThUS3QyLTdaSVktbTZtQ2ZNa3ZTWWFXV3Z5TUh3N0E?oc=5": 1797784883.775599,
 "n:https://news.google.com/rss/articles/CBMicEFVX3lxTE9fRXRVU0hTMU9iZV9ielhFS0Q3VHlVMEM5aU5yZkN5cFNzZy1ST0ZPSjF0Z3hhREZUSENMUG5hZ3NnZWFTd1FpRUNkOUZZVk5MRThUS3QyLTdaSVktbTZtQ2ZNa3ZTWWFXV3Z5TUh3N0E?oc=5philadelphia-flyers": 1797790486.375465,
+"n:https://news.google.com/rss/articles/CBMicEFVX3lxTE9jdHNpbVpSWGJaWml0Y3EzSVJIVnJuQ01BZTBmejlaOGlneWw5WTF2WVBtWnVtd3JSd1EyazYtdUdLLThPcGY3S1dRRUtpeG9TUlZ5UE51RnVWZFBzcnVfTkg1UmZueWlDcWdiQml1MjI?oc=5": 1798479357.197751,
 "n:https://news.google.com/rss/articles/CBMicEFVX3lxTE9kSDJnMk9pQ0RZa3VZaURnbGhsRmFENjltbG9ocXR3R0F0RVREZTRWVjBSSFV5U05IMExrMkNkSHR6Z1R0cDVYb0F5WVd5VWtVS0c3b3N5eXFWaXU4Zkxyd2F0SEd0SzFlZk5vd0d2V2E?oc=5": 1797790486.375465,
 "n:https://news.google.com/rss/articles/CBMicEFVX3lxTE9mdG9jUm0xbERFQmFETHd4OW96c1lrSElxdnFycHpaSzlmQzBJWGppUS1wR1VENlE0d3M5SGViY2VpNEo4Xzd0NENmNVAzUHpFWUZrcnRMbHU3X29XamRfaEpnNE9IUTR4dy15a1VrVlk?oc=5": 1798472538.579658,
 "n:https://news.google.com/rss/articles/CBMicEFVX3lxTE9mdG9jUm0xbERFQmFETHd4OW96c1lrSElxdnFycHpaSzlmQzBJWGppUS1wR1VENlE0d3M5SGViY2VpNEo4Xzd0NENmNVAzUHpFWUZrcnRMbHU3X29XamRfaEpnNE9IUTR4dy15a1VrVlk?oc=5carolina-hurricanes": 1798280410.470059,
@@ -29833,6 +29839,7 @@
 "n:https://news.google.com/rss/articles/CBMirwFBVV95cUxPMkh2Tnl1cE9McHVBYVBSQ2lwWHdTaV9WaWRPaHA5VjJDc2w0dkFnZmJydmpPZEsxUGFUX1hNZEw2aC0zazVwQVFlRUlDdEh5UTJ1TXk1ZDdMSVpPWFd0SUp3U0dUWnNqeGxuOEYyQlZCQmdwY003cVI3ckIwMi11Rmw2ZnhWWHlOblV0aHRMUklZdmlhcVdqSDZQQ0FpQTIwbXowNnhCUm5aRExoQmlJ?oc=5new-york-islanders": 1797973774.014519,
 "n:https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0Y1aFZYS3h0Ui1EajNyeldZZGlqcHZ0Q3VKVC1kS2xkMURXS1Vnd1pFYmRFRDUyblRTdVdIUno3ZTk5eDI5eHlDS3l5aEljRFFIQVcyY1hFRG9NSTE5Tnc4ZTJ2ZDhFeXFwdHFzdk9KOG5nSW1JUmpzWUV6dXkyOG13Q3dnMWFtWl9sTFMwZ1FER3YzSk5CQ1lYb3ZJbk1MdEZwVVBXdFl4Q21feE9Z?oc=5new-jersey-devils": 1798362249.175985,
 "n:https://news.google.com/rss/articles/CBMirwFBVV95cUxPNEJGc0Nmd3JRaDJfTFdNZW1jWDRQNEtUZUV4TmRwVFh4dXBDaEJPYUhBQUxYTWQyN3o4aUVqYXVUd3V3U19CNDIweXJWSVh2d1VkZC1zQXhuNmVBRUgtcENxMFB4R1lXODFMVUxmOVpiSG9YWDdpbXR2cmo3NFBKbmxIdzgwLTFhSEw1ejl1eUhsYXhYQnQ5SzdhNjMwTHlLVGUteUplZVBzUEJucDFn?oc=5ottawa-senators": 1798391531.035732,
+"n:https://news.google.com/rss/articles/CBMirwFBVV95cUxPNmE3OW55b2Q2Qi0tQUk5bEtjNGdwenRycV8wVWQ2X19CUEpDcjBDSjBPc3VCck1ic05GZ2dWQVVpUk9EWFJHM19KSi1tQXJqMkVyV2tZdnlFNFd5SC1ZQ21BX1NwVG5MbDNGT09wd1JOZEZtaVNEaUhMcDc0eUROZ1NHUEJrZldQU3FQR2JSX1hoX0dyaXk3NndzOENjYkdrTlpkT2N1QnlkMC1SQ2pR?oc=5": 1798479357.197751,
 "n:https://news.google.com/rss/articles/CBMirwFBVV95cUxPOEJxLWxtZW5GZVVHdGdMUWlrMjMwd25aRjNBQnpxd0Npbnk5aUVTQUxhanVrbUhLUG55ODFaYTRxYXk2dDI5NVNMUkJfT0tjcE40eFowYVp1dktKMzVQWHRxdHQtcXZPV1NiRmY0c3BIZ0VRcGp1TFI3R2xmaUhUYXZVdThvMm02Tk1TODRWRGdUbXlLcU95djhTVjBmeWxJQzdlY09QQTFRVHlCSGYw?oc=5nashville-predators": 1798430587.99932,
 "n:https://news.google.com/rss/articles/CBMirwFBVV95cUxPQVBkZk9UVy1OV2VFeGNSOVhZZUJLTUJNS0RkTG56eUVOZmJDWkVWX1NiUnlhYlRjclB2bUtzeDVkX2NmdmtpUzRXd3VEdE40c2prTHFUVnhHdjNfb3dWZk1zMjFxb3hXMzlWZ0ViOTI4RnFRWjRtVEJmRVVzQnZYWFBHRnBna2xfWWZMNzdfZTdsWWRNbnB5LTVWd1c0MlFoT1hSZzdEWENWQ3lzdnBR?oc=5krefeld-pinguine": 1798251979.470121,
 "n:https://news.google.com/rss/articles/CBMirwFBVV95cUxPR1IzY0pGYUNVblN5em1sbmMxSXdiRXFFZHl2MkpuZGprY2t6S2ZrcldKc0lFeWF1dmsxN3BvZnVfaXg0U1hBVC1mNTUtaEJlS19jcGhQTmo5VVp5cEJuV0NPeURyb0hhanFVb0xDZEcyaExJVVZvcGZtZDFiN2d5SDhCZ1FOYm5zeDJiN28zejhxMUlvLXNqdFRlSGttRHBJMi12SUhzWFZrY1hiVE5r?oc=5ehc-biel-bienne": 1797794470.67179,
@@ -33542,6 +33549,7 @@
 "t:edmonton brings 3 game win streak into matchup with columbus fox sports:columbus-blue-jackets": 1798363261.656071,
 "t:edmonton brings 3 game win streak into matchup with columbus fox sports:edmonton-oilers": 1798363261.656071,
 "t:edmonton oilers 2026 27 regular season nhl schedule espn:edmonton-oilers": 1798474376.311273,
+"t:edmonton oilers boston bruins dec 30 2026 nhl com": 1798479357.197751,
 "t:edmonton oilers columbus blue jackets dec 27 2026 nhl com": 1798194420.993323,
 "t:edmonton oilers columbus blue jackets dec 27 2026 nhl com:columbus-blue-jackets": 1798200313.643242,
 "t:edmonton oilers columbus blue jackets dec 27 2026 nhl com:edmonton-oilers": 1798200313.643242,
@@ -35280,6 +35288,7 @@
 "t:islanders matthew schaefer scores 2 goals on his first 2 shifts against the brui:new-york-islanders": 1797992338.870202,
 "t:islanders star thought devils would take him on draft night new jersey hockey no:new-jersey-devils": 1797964141.273186,
 "t:islanders vs bruins dec 26 2026 odds and spread espn:new-york-islanders": 1798165174.441798,
+"t:islanders wollen das eishockeyjahr 2026 erfolgreich abschliessen eishockey magaz": 1798479357.197751,
 "t:isles day to day josh kotai loaned to hamilton ahl nhl com:new-york-islanders": 1798471514.879913,
 "t:isles day to day sorokin out with lower body injury kotai emergency recalled fro:new-york-islanders": 1797901933.273338,
 "t:israel hochrangiges hisbollah mitglied im libanon getoetet ludwigsburger kreisze:bietigheim-steelers": 1798323164.1211,
