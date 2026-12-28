@@ -672,8 +672,8 @@
 "t": 1798418742.47042
 },
 "NHL:2026020615": {
-"s": "live",
-"t": 1798416449.122816
+"s": "final",
+"t": 1798425788.685429
 },
 "NHL:2026020616": {
 "s": "live",
@@ -974,7 +974,7 @@
 "live:NHL:2026-12-27": "1586519100400734219",
 "live:NHL:2026-12-27:sig": "✅ 🪶 Chicago Blackhawks **3 : 1** 🟠 Philadelphia Flyers\n🔴 Blues **0 : 2**  `2. Drittel 20:00` 🗽 New York Rangers",
 "live:NHL:2026-12-28": "1586881410072059918",
-"live:NHL:2026-12-28:sig": "✅ 💣 Columbus Blue Jackets **3 : 4** (n. V.) 🛢️ Edmonton Oilers\n🔴 🇨🇦 Montréal Canadiens **3 : 2**  `OT 00:08` Stars\n⏳ Devils `01:00` 🐻 Boston Bruins\n🔴 🏝️ New York Islanders **2 : 1**  `3. Drittel 03:46` 🏛️ Ottawa Senators\n🔴 🦆 Anaheim Ducks **2 : 2**  `2. Drittel 01:26` 🏔️ Colorado Avalanche",
+"live:NHL:2026-12-28:sig": "✅ 💣 Columbus Blue Jackets **3 : 4** (n. V.) 🛢️ Edmonton Oilers\n✅ 🇨🇦 Montréal Canadiens **3 : 2** (n. V.) Stars\n⏳ Devils `01:00` 🐻 Boston Bruins\n🔴 🏝️ New York Islanders **2 : 1**  `3. Drittel 02:44` 🏛️ Ottawa Senators\n🔴 🦆 Anaheim Ducks **2 : 2**  `2. Drittel 00:50` 🏔️ Colorado Avalanche",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
@@ -30255,6 +30255,7 @@
 "n:https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHZzQ0J2eG5jVEN0ZENWbF8wZjNVRmd1UGNLUFMtWmZER25SeXhsQTAwVUZwT2Y5bDdDSmtXRWlKQ1EtUVhYc2RraGV3ZmEyS0pWNVAtU1VLcHVlWmJEUXFvSjFTdl9PV0hxaGViZzFHUW16cUZhWWJkb1BwdlUtNjZtNDY4eGItd0JBNC1HaXktQXhjU2pTVF9FRGxadnJERGJnRUdOa29uUEY1eUk3LVVvQWpxcGdLSEhGMk5DZw?oc=5los-angeles-kings": 1798225627.941678,
 "n:https://news.google.com/rss/articles/CBMivwFBVV95cUxObFk1QXFldURDUWRua3RvMnhJVGQxNDdUc0NrN0xJY2dmYUhEY3Y5RHo1S3VSTHE4NVFZUkpTRU85RzNjLXRrVExBSC13eDZhYkEwbUNrTUNFRlJWQktoYklCZjQ1cXgtdlhnUFJtT1AwSzhoenlTWWZsNHNUQWV5eHk5cUlPSmpKdjkzY3dnWUQ1a2Nna3VmeUdMakpvMDZ2Qk5fbkVzWV90UnhFTVFsQm5DV2tQMUFveWZKOGRhOA?oc=5sc-bern": 1798092629.510487,
 "n:https://news.google.com/rss/articles/CBMivwFBVV95cUxOd0NDU0VPQkVNMVVvLVVPZ2JtU2xtbVloU3JBZXRPNjNFUkFNQkwwbFlnVHJtaVo2TElrLV8tdEljM1lyMGgtaDNYM3ZmVFEtSmdldVpRZ3lHczA2WFhnWHZTODY2UTdtSjMydjA5Zkxya3RQV0tjbVMwRll0Q2QzSWp1bXBpRkJMS3lDMFZIVDlpQnV2WXlnT3RqdHdoX2daRmNRV0lDRUpwZmZQeG85OUdoUE1FbUhDMURnR1VwVQ?oc=5new-jersey-devils": 1798388650.705782,
+"n:https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGQzTFVRMWZCYUhkT0tEWEZSTERYc2dLSmY0eURUdUhJcXkwak5FNTJ4ZzhQS3AwZVI0a0FJaC1mYmRpSVk0NVVrMVRIcVczdmdqbUwxbUF4OGZ3UDFRZGdTRGZ4RlhPWHBCT045cjM1Y05iM0JTX1VzMTdVWUFoa0NBbEF5VExibng1ZU5xd1lmOXdPVTBDMF9BZGcyWWRPODM5WExOd0ROa1NEVGQ4SU04NnJYWGY5eWUybDFvVQ?oc=5": 1798425850.204718,
 "n:https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGQzTFVRMWZCYUhkT0tEWEZSTERYc2dLSmY0eURUdUhJcXkwak5FNTJ4ZzhQS3AwZVI0a0FJaC1mYmRpSVk0NVVrMVRIcVczdmdqbUwxbUF4OGZ3UDFRZGdTRGZ4RlhPWHBCT045cjM1Y05iM0JTX1VzMTdVWUFoa0NBbEF5VExibng1ZU5xd1lmOXdPVTBDMF9BZGcyWWRPODM5WExOd0ROa1NEVGQ4SU04NnJYWGY5eWUybDFvVQ?oc=5ehc-red-bull-muenchen": 1798408992.377343,
 "n:https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGQzTFVRMWZCYUhkT0tEWEZSTERYc2dLSmY0eURUdUhJcXkwak5FNTJ4ZzhQS3AwZVI0a0FJaC1mYmRpSVk0NVVrMVRIcVczdmdqbUwxbUF4OGZ3UDFRZGdTRGZ4RlhPWHBCT045cjM1Y05iM0JTX1VzMTdVWUFoa0NBbEF5VExibng1ZU5xd1lmOXdPVTBDMF9BZGcyWWRPODM5WExOd0ROa1NEVGQ4SU04NnJYWGY5eWUybDFvVQ?oc=5erc-ingolstadt": 1798410016.398698,
 "n:https://news.google.com/rss/articles/CBMivwFBVV95cUxPLU9OcnZxQUZMUnVkRXJYZUp3T25HVk12eXBNVU95TmJFT1pIOEY0MEJBRVBoRjBRTXh2Y1daMjdVaVlCai1VQjEyWVl5S3JNZEc3SFd6WWpPc1NpaTkxaW1rNExBeFN6Smg1VjN4VFlnRld0UDBLTzJPcHI2Tks3OWxWVDFBc0s5X195UGNDSnNqc0xubzQzUktkak9vZFJzRlJHdEp5dDJxRERrYXhiUXdiUld6MjVLR1E5eVBBVQ?oc=5colorado-avalanche": 1797955271.657047,
@@ -34859,6 +34860,7 @@
 "t:kubalik rohrer und petrovic treffen die tore im video zuger zeitung:hc-lugano": 1797797387.162549,
 "t:kuenstler in graz eishockey coach sorgt fuer malerische weihnachten kronen zeitu:graz99ers": 1798117233.290477,
 "t:kurashev mit lugano einig hockeyfans ch:hc-lugano": 1797888246.634265,
+"t:kurioses goalie tor in der del sport1": 1798425850.204718,
 "t:kurioses goalie tor in der del sport1:ehc-red-bull-muenchen": 1798408992.377343,
 "t:kurioses goalie tor in der del sport1:erc-ingolstadt": 1798410016.398698,
 "t:kurt platter eishockey magazin com": 1797873544.427651,
