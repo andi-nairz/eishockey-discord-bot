@@ -370,8 +370,8 @@
 "t": 1798576797.134759
 },
 "DEL:1807843": {
-"s": "live",
-"t": 1798569222.63948
+"s": "final",
+"t": 1798577606.102334
 },
 "DEL:1807844": {
 "s": "live",
@@ -386,16 +386,16 @@
 "t": 1798393806.827977
 },
 "DEL:1807849": {
-"s": "live",
-"t": 1798569155.084928
+"s": "final",
+"t": 1798577543.444968
 },
 "DEL:1807850": {
 "s": "final",
 "t": 1798385341.131211
 },
 "DEL:1807853": {
-"s": "live",
-"t": 1798569155.084928
+"s": "final",
+"t": 1798577606.102334
 },
 "ICE:1856734": {
 "s": "final",
@@ -1087,7 +1087,7 @@
 "live:DEL:2026-12-27": "1586519107061289101",
 "live:DEL:2026-12-27:sig": "✅ 🐆 Augsburger Panther **4 : 5** 🐯 Nürnberg Ice Tigers\n✅ 🐻 Grizzlys Wolfsburg **5 : 7** 🐻‍❄️ Eisbären Berlin\n✅ 🐧 Fischtown Pinguins **3 : 2** (n. V.) 🐓 Iserlohn Roosters\n✅ 🐆 ERC Ingolstadt **2 : 5** 🐂 EHC Red Bull München\n✅ 🐅 Straubing Tigers **7 : 2** 🐧 Krefeld Pinguine\n✅ 🦁 Löwen Frankfurt **3 : 1** 🦈 Kölner Haie",
 "live:DEL:2026-12-29": "1587243901800947886",
-"live:DEL:2026-12-29:sig": "✅ 🐻‍❄️ Eisbären Berlin **4 : 0** 🐆 Augsburger Panther\n🔴 🦈 Kölner Haie **1 : 3**  `P3` 🐂 EHC Red Bull München\n🔴 🐧 Krefeld Pinguine **3 : 1**  `P3` 🐧 Fischtown Pinguins\n🔴 🪽 Schwenninger Wild Wings **0 : 3**  `P3` 🦁 Löwen Frankfurt\n🔴 🐅 Straubing Tigers **3 : 3**  `P3` 🐻 Grizzlys Wolfsburg",
+"live:DEL:2026-12-29:sig": "✅ 🐻‍❄️ Eisbären Berlin **4 : 0** 🐆 Augsburger Panther\n✅ 🦈 Kölner Haie **1 : 3** 🐂 EHC Red Bull München\n✅ 🐧 Krefeld Pinguine **4 : 1** 🐧 Fischtown Pinguins\n🔴 🪽 Schwenninger Wild Wings **0 : 3**  `P3` 🦁 Löwen Frankfurt\n✅ 🐅 Straubing Tigers **3 : 4** (n. V.) 🐻 Grizzlys Wolfsburg",
 "live:ICE:2026-12-20": "1584249580940165142",
 "live:ICE:2026-12-20:sig": "✅ 🦅 FTC Ferencváros **5 : 6** 🦅 EC VSV\n✅ 🔵 Fehérvár AV19 **1 : 5** 🐺 HC Pustertal\n✅ 🏛️ Vienna Capitals **4 : 3** 🐂 EC Red Bull Salzburg\n✅ 😈 HC Milano **1 : 2** (n. V.) 9️⃣ Graz99ers\n✅ 🖤 Black Wings Linz **4 : 3** (n. P.) 🦈 HC TWK Innsbruck\n✅ 🔴 EC KAC **1 : 5** 🧭 Pioneers Vorarlberg\n✅ 🦊 HCB Südtirol **2 : 5** 🐉 HK Olimpija Ljubljana",
 "live:ICE:2026-12-22": "1584707787215212636",
@@ -1170,13 +1170,13 @@
 "score:DEL:1807835": "7:2",
 "score:DEL:1807837": "2:5",
 "score:DEL:1807841": "4:0",
-"score:DEL:1807843": "3:1",
+"score:DEL:1807843": "4:1",
 "score:DEL:1807844": "0:3",
 "score:DEL:1807846": "4:5",
 "score:DEL:1807847": "2:2",
 "score:DEL:1807849": "1:3",
 "score:DEL:1807850": "5:7",
-"score:DEL:1807853": "3:3",
+"score:DEL:1807853": "3:4",
 "score:ICE:1856826": "7:1",
 "score:ICE:1856829": "2:6",
 "score:ICE:1856831": "2:1",
