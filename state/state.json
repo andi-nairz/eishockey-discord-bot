@@ -1030,8 +1030,8 @@
 "t": 1798570035.630048
 },
 "SL:1820211": {
-"s": "live",
-"t": 1798569222.63948
+"s": "final",
+"t": 1798577914.299877
 },
 "SL:1820212": {
 "s": "final",
@@ -1087,7 +1087,7 @@
 "live:DEL:2026-12-27": "1586519107061289101",
 "live:DEL:2026-12-27:sig": "✅ 🐆 Augsburger Panther **4 : 5** 🐯 Nürnberg Ice Tigers\n✅ 🐻 Grizzlys Wolfsburg **5 : 7** 🐻‍❄️ Eisbären Berlin\n✅ 🐧 Fischtown Pinguins **3 : 2** (n. V.) 🐓 Iserlohn Roosters\n✅ 🐆 ERC Ingolstadt **2 : 5** 🐂 EHC Red Bull München\n✅ 🐅 Straubing Tigers **7 : 2** 🐧 Krefeld Pinguine\n✅ 🦁 Löwen Frankfurt **3 : 1** 🦈 Kölner Haie",
 "live:DEL:2026-12-29": "1587243901800947886",
-"live:DEL:2026-12-29:sig": "✅ 🐻‍❄️ Eisbären Berlin **4 : 0** 🐆 Augsburger Panther\n✅ 🦈 Kölner Haie **1 : 3** 🐂 EHC Red Bull München\n✅ 🐧 Krefeld Pinguine **4 : 1** 🐧 Fischtown Pinguins\n🔴 🪽 Schwenninger Wild Wings **0 : 3**  `P3` 🦁 Löwen Frankfurt\n✅ 🐅 Straubing Tigers **3 : 4** (n. V.) 🐻 Grizzlys Wolfsburg",
+"live:DEL:2026-12-29:sig": "✅ 🐻‍❄️ Eisbären Berlin **4 : 0** 🐆 Augsburger Panther\n✅ 🦈 Kölner Haie **1 : 3** 🐂 EHC Red Bull München\n✅ 🐧 Krefeld Pinguine **4 : 1** 🐧 Fischtown Pinguins\n🔴 🪽 Schwenninger Wild Wings **1 : 3**  `P3` 🦁 Löwen Frankfurt\n✅ 🐅 Straubing Tigers **3 : 4** (n. V.) 🐻 Grizzlys Wolfsburg",
 "live:ICE:2026-12-20": "1584249580940165142",
 "live:ICE:2026-12-20:sig": "✅ 🦅 FTC Ferencváros **5 : 6** 🦅 EC VSV\n✅ 🔵 Fehérvár AV19 **1 : 5** 🐺 HC Pustertal\n✅ 🏛️ Vienna Capitals **4 : 3** 🐂 EC Red Bull Salzburg\n✅ 😈 HC Milano **1 : 2** (n. V.) 9️⃣ Graz99ers\n✅ 🖤 Black Wings Linz **4 : 3** (n. P.) 🦈 HC TWK Innsbruck\n✅ 🔴 EC KAC **1 : 5** 🧭 Pioneers Vorarlberg\n✅ 🦊 HCB Südtirol **2 : 5** 🐉 HK Olimpija Ljubljana",
 "live:ICE:2026-12-22": "1584707787215212636",
@@ -1127,7 +1127,7 @@
 "live:SL:2026-12-27": "1586519109992972401",
 "live:SL:2026-12-27:sig": "✅ ☀️ HC Sierre **2 : 3** 🔴 EHC Visp\n✅ 🍎 HC Thurgau **3 : 2** 🦈 EHC Basel\n✅ 🏔️ EHC Arosa **3 : 5** 🐍 Bellinzona Snakes\n✅ 🐝 HC La Chaux-de-Fonds **5 : 4** 🦁 GCK Lions\n✅ 🐭 EHC Olten **3 : 1** 🐐 EHC Chur",
 "live:SL:2026-12-29": "1587243903931645963",
-"live:SL:2026-12-29:sig": "🔴 🏔️ EHC Arosa **3 : 2**  `P3` 🐐 EHC Chur\n🔴 🔴 EHC Visp **4 : 3**  `P3` ☀️ HC Sierre\n🔴 🦈 EHC Basel **1 : 2**  `P3` 🐭 EHC Olten",
+"live:SL:2026-12-29:sig": "🔴 🏔️ EHC Arosa **3 : 3**  `P3` 🐐 EHC Chur\n✅ 🔴 EHC Visp **5 : 3** ☀️ HC Sierre\n🔴 🦈 EHC Basel **1 : 3**  `P3` 🐭 EHC Olten",
 "score:DEL2:1818326": "3:2",
 "score:DEL2:1818327": "3:1",
 "score:DEL2:1818328": "5:3",
@@ -1171,7 +1171,7 @@
 "score:DEL:1807837": "2:5",
 "score:DEL:1807841": "4:0",
 "score:DEL:1807843": "4:1",
-"score:DEL:1807844": "0:3",
+"score:DEL:1807844": "1:3",
 "score:DEL:1807846": "4:5",
 "score:DEL:1807847": "2:2",
 "score:DEL:1807849": "1:3",
@@ -1277,9 +1277,9 @@
 "score:SL:1820206": "2:3",
 "score:SL:1820207": "3:2",
 "score:SL:1820208": "3:5",
-"score:SL:1820209": "3:2",
-"score:SL:1820210": "1:2",
-"score:SL:1820211": "4:3",
+"score:SL:1820209": "3:3",
+"score:SL:1820210": "1:3",
+"score:SL:1820211": "5:3",
 "score:SL:1820212": "3:1",
 "score:SL:1820220": "5:4",
 "table:DEL": "1584248258749014120",
