@@ -1026,8 +1026,8 @@
 "t": 1798569155.084928
 },
 "SL:1820210": {
-"s": "live",
-"t": 1798570035.630048
+"s": "final",
+"t": 1798578892.467718
 },
 "SL:1820211": {
 "s": "final",
@@ -1127,7 +1127,7 @@
 "live:SL:2026-12-27": "1586519109992972401",
 "live:SL:2026-12-27:sig": "✅ ☀️ HC Sierre **2 : 3** 🔴 EHC Visp\n✅ 🍎 HC Thurgau **3 : 2** 🦈 EHC Basel\n✅ 🏔️ EHC Arosa **3 : 5** 🐍 Bellinzona Snakes\n✅ 🐝 HC La Chaux-de-Fonds **5 : 4** 🦁 GCK Lions\n✅ 🐭 EHC Olten **3 : 1** 🐐 EHC Chur",
 "live:SL:2026-12-29": "1587243903931645963",
-"live:SL:2026-12-29:sig": "🔴 🏔️ EHC Arosa **3 : 3**  `Verlängerung` 🐐 EHC Chur\n✅ 🔴 EHC Visp **5 : 3** ☀️ HC Sierre\n🔴 🦈 EHC Basel **2 : 4**  `P3` 🐭 EHC Olten",
+"live:SL:2026-12-29:sig": "🔴 🏔️ EHC Arosa **3 : 3**  `live` 🐐 EHC Chur\n✅ 🔴 EHC Visp **5 : 3** ☀️ HC Sierre\n✅ 🦈 EHC Basel **2 : 4** 🐭 EHC Olten",
 "score:DEL2:1818326": "3:2",
 "score:DEL2:1818327": "3:1",
 "score:DEL2:1818328": "5:3",
