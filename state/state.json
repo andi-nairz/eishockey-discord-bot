@@ -1242,7 +1242,7 @@
 "live:NHL:2026-12-29": "1587243899376894146",
 "live:NHL:2026-12-29:sig": "✅ ⚔️ Buffalo Sabres **2 : 6** Red Wings\n✅ 🐆 Florida Panthers **3 : 2** (n. V.) 🐯 Nashville Predators\n✅ Capitals **4 : 2** 🛢️ Edmonton Oilers\n✅ 🌀 Carolina Hurricanes **6 : 2** ⚡ Tampa Bay Lightning\n✅ Jets **0 : 5** Sharks\n✅ 🐳 Vancouver Canucks **2 : 3** Kings",
 "live:NHL:2026-12-30": "1587606200466284776",
-"live:NHL:2026-12-30:sig": "🔴 🏝️ New York Islanders **0 : 0**  `1. Drittel 09:54` Capitals",
+"live:NHL:2026-12-30:sig": "🔴 🏝️ New York Islanders **0 : 0**  `1. Drittel 08:53` Capitals",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
@@ -10486,11 +10486,23 @@
 "n": "Corey Mackin",
 "t": "Duesseldorfer EG"
 },
+"Corey Trivino": {
+"a": 1,
+"g": 0,
+"n": "Corey Trivino",
+"t": "Eisbaeren Regensburg"
+},
 "Dane Fox": {
 "a": 1,
 "g": 0,
 "n": "Dane Fox",
 "t": "Dresdner Eisloewen"
+},
+"David Cerny": {
+"a": 1,
+"g": 0,
+"n": "David Cerny",
+"t": "Bietigheim Steelers"
 },
 "David Stieler": {
 "a": 1,
@@ -10570,6 +10582,12 @@
 "n": "Jarno Kaerki",
 "t": "ETC Crimmitschau"
 },
+"Jeremy Bracco": {
+"a": 2,
+"g": 0,
+"n": "Jeremy Bracco",
+"t": "Eisbaeren Regensburg"
+},
 "John Broda": {
 "a": 0,
 "g": 1,
@@ -10618,6 +10636,12 @@
 "n": "Ken Ograjensek",
 "t": "Lausitzer Fuechse"
 },
+"Kevin Slezak": {
+"a": 0,
+"g": 1,
+"n": "Kevin Slezak",
+"t": "Eisbaeren Regensburg"
+},
 "Kevin Wall": {
 "a": 0,
 "g": 1,
@@ -10630,11 +10654,23 @@
 "n": "Ladislav Zikmund",
 "t": "EVL Landshut"
 },
+"Liron Pellizzari": {
+"a": 1,
+"g": 0,
+"n": "Liron Pellizzari",
+"t": "Eisbaeren Regensburg"
+},
 "Luca Tosto": {
 "a": 1,
 "g": 0,
 "n": "Luca Tosto",
 "t": "EHC Freiburg"
+},
+"Marek Racuk": {
+"a": 0,
+"g": 1,
+"n": "Marek Racuk",
+"t": "Bietigheim Steelers"
 },
 "Mark Rassell": {
 "a": 1,
@@ -10815,6 +10851,12 @@
 "g": 1,
 "n": "Tylor Spink",
 "t": "Dresdner Eisloewen"
+},
+"Yannic Bauer": {
+"a": 0,
+"g": 1,
+"n": "Yannic Bauer",
+"t": "Eisbaeren Regensburg"
 },
 "Yannik Valenti": {
 "a": 1,
@@ -11041,7 +11083,8 @@
 "1818364",
 "1818355",
 "1818353",
-"1818367"
+"1818367",
+"1818363"
 ],
 "p": {
 "Adam Brady": {
@@ -11351,7 +11394,7 @@
 "t": "Duesseldorfer EG"
 },
 "Corey Trivino": {
-"a": 12,
+"a": 13,
 "g": 12,
 "n": "Corey Trivino",
 "t": "Eisbaeren Regensburg"
@@ -11375,7 +11418,7 @@
 "t": "Kassel Huskies"
 },
 "David Cerny": {
-"a": 14,
+"a": 15,
 "g": 11,
 "n": "David Cerny",
 "t": "Bietigheim Steelers"
@@ -11693,7 +11736,7 @@
 "t": "Duesseldorfer EG"
 },
 "Jeremy Bracco": {
-"a": 26,
+"a": 28,
 "g": 5,
 "n": "Jeremy Bracco",
 "t": "Eisbaeren Regensburg"
@@ -11832,7 +11875,7 @@
 },
 "Kevin Slezak": {
 "a": 12,
-"g": 13,
+"g": 14,
 "n": "Kevin Slezak",
 "t": "Eisbaeren Regensburg"
 },
@@ -11963,7 +12006,7 @@
 "t": "ECDC Memmingen"
 },
 "Liron Pellizzari": {
-"a": 2,
+"a": 3,
 "g": 0,
 "n": "Liron Pellizzari",
 "t": "Eisbaeren Regensburg"
@@ -12126,7 +12169,7 @@
 },
 "Marek Racuk": {
 "a": 19,
-"g": 9,
+"g": 10,
 "n": "Marek Racuk",
 "t": "Bietigheim Steelers"
 },
@@ -12888,7 +12931,7 @@
 },
 "Yannic Bauer": {
 "a": 2,
-"g": 8,
+"g": 9,
 "n": "Yannic Bauer",
 "t": "Eisbaeren Regensburg"
 },
@@ -12911,7 +12954,7 @@
 "t": "Duesseldorfer EG"
 }
 },
-"posted": "2026-12-28"
+"posted": "2026-12-30"
 },
 "ICE": {
 "day": {
@@ -27106,6 +27149,7 @@
 "n:https://news.google.com/rss/articles/CBMifkFVX3lxTE5jelp1TXVYUFJlLVRUU3hmQVdwS1IzSWF1eTVuOWZzME1GRWR6NTZIemhmQmFUU2Fqa3RxTWtsTGFsalRpeUV5dmt2SElZQldFZmtQNElfY0o1OGY4c3REcmFUQlpmSVVGWjkwQTQ4LXluQUM2NEFhYkNnVEZJZw?oc=5hc-davos": 1797894024.795413,
 "n:https://news.google.com/rss/articles/CBMifkFVX3lxTE5qRmV0U2U3RExsemYxZGxkVU1odDNjcEZxbTVhOGdUSmlPUE1iWjBXVGJTM196eEJYN2FWOEdnUGdVU2dpd3pNamI5RHllN0tQaGtZQktQOEFvUGJFY2ZGSkNlYlR1Z28wVU9vc3VoN2RpX2hhOFNPM09tQklhUQ?oc=5winnipeg-jets": 1798608304.320428,
 "n:https://news.google.com/rss/articles/CBMifkFVX3lxTE5rMm1abE8zbVRoczdaNmtteDZRVXJoTDBDaUZHdGVORC1TNWYxcW1xVTVqb1l4Y2VDbC1yems3Zm9oX0g4azE5ZUw3N2pGZzVkcHZzeG9VYXF3UFdXRm4wR3NiZ2lFa1NWelFrd283S2dMb1lRLUpvWHg5dk9zUQ?oc=5washington-capitals": 1798622938.162396,
+"n:https://news.google.com/rss/articles/CBMifkFVX3lxTE5tTFhHQmRxV1NRX21WT3NTNUtFb1NoSGFQX01CdmFtOGpOWHRJMUtGZ1ZxWjFuU3FNeFNoeFg4X3NGT1FwNFNvV2s1aW5iVmNWU004c0NMQmZzQWV1azdaSmtPRWlqaGFfMGR3bDJnMDUzOU1QbHE1U0pfbHpXUQ?oc=5": 1798666310.145538,
 "n:https://news.google.com/rss/articles/CBMifkFVX3lxTE5yU2ZEbkFhQzlKUktFWGlDNDFBZUxhSEJXSWJHU0pRR2dhUk1fdVRGNDBCeXMySm5aazVCWlJ6TUFKYm9GRnkxLXpmTzVhNEtMUFlINUoyWVdYMTBFeUZrYmtfWTQ5V0psU0NESTdfOFZGQjhBaEZ4WTFQZFhydw?oc=5boston-bruins": 1798646476.042285,
 "n:https://news.google.com/rss/articles/CBMifkFVX3lxTE81WVhScy1iOHBPck1vMVNZNjZOS1lVVFdDUTNvNHhyZm81QU5zWjhYdzk0aXdPWFJCZEJTU3RLZ091ai1tR2poUHJxaDJ6Z1hHSGl4YzFTNVQxMEdjdXJMaVdoTjBhV0VJTFRFd1M5UVBrU1RoUWdEck9BX3ZaZw?oc=5florida-panthers": 1797908892.50581,
 "n:https://news.google.com/rss/articles/CBMifkFVX3lxTE82NlU4VERyaWxfdVhBQ2tydnRXU3hHTzVqODlXYlNaNk9UcUFyMXFkY3dLTTM0c2wxZWdJYi02dGJjQ0x4QzJmQWpPdjZaMldvMWUtTV9YME95QTNURVdfeGMweEJ5bDNCX0hjSUp2RDJCYTFsb3drU1hRbjlXZw?oc=5san-jose-sharks": 1798477242.79739,
@@ -27543,6 +27587,7 @@
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxPRkpDWUVGQzMwOHFuNU1ES0x5WmMwbXdOd3NaNmdWdlhiQnZnZG9RLVMxdm1aVHlzOWRUMlFBU2ZrcDdwSVZXWDhWakFOZTFmSEphajhBY015c19uLWhYdnh3ZlZLQ0pPcW45Umt5V0ZpaVhUa3RFeVlLQkJBb3U2QUd2Z2c?oc=5": 1798066850.50338,
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxPRkpDWUVGQzMwOHFuNU1ES0x5WmMwbXdOd3NaNmdWdlhiQnZnZG9RLVMxdm1aVHlzOWRUMlFBU2ZrcDdwSVZXWDhWakFOZTFmSEphajhBY015c19uLWhYdnh3ZlZLQ0pPcW45Umt5V0ZpaVhUa3RFeVlLQkJBb3U2QUd2Z2c?oc=5nashville-predators": 1798064907.980874,
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxPRkpDWUVGQzMwOHFuNU1ES0x5WmMwbXdOd3NaNmdWdlhiQnZnZG9RLVMxdm1aVHlzOWRUMlFBU2ZrcDdwSVZXWDhWakFOZTFmSEphajhBY015c19uLWhYdnh3ZlZLQ0pPcW45Umt5V0ZpaVhUa3RFeVlLQkJBb3U2QUd2Z2c?oc=5new-jersey-devils": 1798064907.980874,
+"n:https://news.google.com/rss/articles/CBMihAFBVV95cUxPSERhRDg2ekljRGp0VV9ILXlZZWRjbjNvUUFZN2dkTExCbWJRT1hXZ09vaXhYSjJva09zUDhFYXpLdEtZV25nTER6V01JeDVGSklUVkhOYTQ3Yzd2SDJhOUxydUgtRVZhdGlqbi01b0E5TXhCS2pQT2JfbnZkcWdlb0w5OFg?oc=5": 1798666310.145538,
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlMzNEVJYm5sTlFsa2pBUERWaEV5N1hSTXNRcFF3OFVVeHNfNDZnUXl5bUpnV2djZVd3c3JqaS1RSlhLdm9YcDRyWm9ETnJOTklva2RrX01BZUszTkRSRkpGODdtcGJFbnUxYmFTaVp6TTNDV2QzZEJIbHc3RnlFdjNLVnM?oc=5erc-ingolstadt": 1797960231.681738,
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ0hKNlNXNE5LNjBQdGMxWGZVSmhXQlJ6RUhUQTJqeEQ0anJsdjloVjlmWXlpQmZLTXgxdjg2bUlzNkRGNEdwM0dRYWNScmduSjlHLXpYenlTVTVnM293ZTFoWjZmdTdoTC15U0xzTlpxdmJFUVpVZWpoMFFXMmhSYld5ekk?oc=5carolina-hurricanes": 1798319593.811831,
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxPZW02Ni1QeW5hS3R2MmYwdXFpWEp3MXo2M2xQTTVNMWdBT2M2RXFwNU1Sa3dqQWFvYjRnLTlrSTBxMUdndk4zcTBOV01iYVk1ZWNvM21uUFBPVDZHRHNyekhCdUVVY0ozSWhnS3pScnBHWDdySHNCZ1I0RFFkWWZCemttaF8?oc=5carolina-hurricanes": 1798582235.65837,
@@ -34339,6 +34384,7 @@
 "n:https://www.hockey-news.info/grosse-trauer-im-deutschen-eishockey-3/": 1798628925.378861,
 "n:https://www.hockey-news.info/gute-stimmung-nach-capitals-kantersieg-es-war-eine-super-teamleistung/": 1798358367.331431,
 "n:https://www.hockey-news.info/hc-innsbruck-gastiert-beim-ec-red-bull-salzburg/": 1798646476.042285,
+"n:https://www.hockey-news.info/hcb-suedtirol-baut-seine-tabellenfuehrung-beim-hc-milano-aus/": 1798666310.145538,
 "n:https://www.hockey-news.info/hcb-suedtirol-setzt-sich-im-brenner-derby-gegen-innsbruck-durch/": 1798319593.811831,
 "n:https://www.hockey-news.info/heimspiel-gegen-fehervar-zwei-comebacks-bei-den-black-wings/": 1798280410.470059,
 "n:https://www.hockey-news.info/heute-gibt-es-wieder-ein-orf-livespiel/": 1797947427.150533,
@@ -38797,6 +38843,7 @@
 "t:hcb suedtirol alperia verteidigt tabellenspitze gegen innsbruck italien news:hcb-suedtirol": 1798038148.335155,
 "t:hcb suedtirol alperia vs ec red bull salzburg ec red bull salzburg:ec-red-bull-salzburg": 1798376786.096082,
 "t:hcb suedtirol alperia vs ec red bull salzburg red bull eishockey:hcb-suedtirol": 1798493094.640177,
+"t:hcb suedtirol baut seine tabellenfuehrung beim hc milano aus": 1798666310.145538,
 "t:hcb suedtirol setzt sich im brenner derby gegen innsbruck durch": 1798319593.811831,
 "t:hcb suedtirol will tabellenspitze gegen innsbruck und salzburg verteidigen itali:ec-red-bull-salzburg": 1798194420.993323,
 "t:hcb suedtirol will tabellenspitze gegen innsbruck und salzburg verteidigen itali:hc-pustertal": 1798186715.109167,
@@ -39829,6 +39876,7 @@
 "t:krimi in mailand pustertal dominiert hadert und feiert stol it:hc-milano": 1798495965.529692,
 "t:krupp bleibt landshuts trainer bis 2028 eishockey net": 1798485156.801271,
 "t:kubalik rohrer und petrovic treffen die tore im video zuger zeitung:hc-lugano": 1797797387.162549,
+"t:kucherov suspended without pay by lightning will be traded nhl com": 1798666310.145538,
 "t:kuenstler in graz eishockey coach sorgt fuer malerische weihnachten kronen zeitu:graz99ers": 1798117233.290477,
 "t:kurashev mit lugano einig hockeyfans ch:hc-lugano": 1797888246.634265,
 "t:kuriose szene verteidiger gibt sein torhueter debuet": 1798529024.684383,
@@ -41495,6 +41543,7 @@
 "t:nyi vs bos 12 22 pete deboer nhl com:new-york-islanders": 1797964141.273186,
 "t:nyi vs nyr 12 20 kyle maclean nhl com:new-york-islanders": 1797811210.643951,
 "t:nyi vs ott 12 27 pete deboer nhl com:new-york-islanders": 1798416818.56096,
+"t:nyi vs wsh 12 30 pete deboer nhl com": 1798666310.145538,
 "t:nylander benched by maple leafs for egregious mistake hiller says nhl com": 1797904025.294034,
 "t:nyr at nyi recap nhl com:new-york-rangers": 1797826134.319126,
 "t:nyr nyi perreault scores goal against ilya sorokin nhl com:new-york-rangers": 1797816252.096971,
@@ -44757,6 +44806,7 @@
 "tr:kraken acquire veteran center rask nhl com": 1797833379.212044,
 "tr:kraken could have nhl trade deadlines most coveted forward heavy com": 1798341780.602172,
 "tr:krefeld pinguine adam payerl bis 2029 in krefeld vertrag verlaengert eishockey i": 1798063869.660368,
+"tr:kucherov suspended without pay by lightning will be traded nhl com": 1798666310.145538,
 "tr:kyle walker assigned to the rush rapid city rush": 1798315653.519498,
 "tr:langnau gewinnt auf dem eis und verliert wohl den transferpoker www bote ch": 1798485156.801271,
 "tr:latest update revealed on artturi lehkonen s contract situation the hockey news": 1797984461.232959,
