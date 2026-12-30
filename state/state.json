@@ -559,6 +559,10 @@
 "s": "final",
 "t": 1798489332.255864
 },
+"ICE:1856871": {
+"s": "live",
+"t": 1798652771.179141
+},
 "ICE:1856872": {
 "s": "live",
 "t": 1798651849.540713
@@ -1166,7 +1170,7 @@
 "live:ICE:2026-12-28": "1586881413095882876",
 "live:ICE:2026-12-28:sig": "✅ 9️⃣ Graz99ers **4 : 2** 🐉 HK Olimpija Ljubljana\n✅ 🦅 EC VSV **0 : 6** 🏛️ Vienna Capitals\n✅ 🔵 Fehérvár AV19 **4 : 3** (n. V.) 🦅 FTC Ferencváros\n✅ 🦈 HC TWK Innsbruck **5 : 2** 🧭 Pioneers Vorarlberg\n✅ 🦊 HCB Südtirol **3 : 2** 🐂 EC Red Bull Salzburg\n✅ 😈 HC Milano **2 : 3** (n. P.) 🐺 HC Pustertal",
 "live:ICE:2026-12-30": "1587606206455877667",
-"live:ICE:2026-12-30:sig": "🔴 🦅 FTC Ferencváros **0 : 0**  `P1` 9️⃣ Graz99ers\n⏳ 🖤 Black Wings Linz `18:45` 🦅 EC VSV\n⏳ 🐉 HK Olimpija Ljubljana `19:15` 🔵 Fehérvár AV19\n⏳ 🐂 EC Red Bull Salzburg `19:15` 🦈 HC TWK Innsbruck\n⏳ 🏛️ Vienna Capitals `19:15` 🔴 EC KAC\n⏳ 🧭 Pioneers Vorarlberg `19:30` 🐺 HC Pustertal\n⏳ 😈 HC Milano `19:45` 🦊 HCB Südtirol",
+"live:ICE:2026-12-30:sig": "🔴 🦅 FTC Ferencváros **1 : 0**  `P1` 9️⃣ Graz99ers\n🔴 🖤 Black Wings Linz **0 : 0**  `P1` 🦅 EC VSV\n⏳ 🐉 HK Olimpija Ljubljana `19:15` 🔵 Fehérvár AV19\n⏳ 🐂 EC Red Bull Salzburg `19:15` 🦈 HC TWK Innsbruck\n⏳ 🏛️ Vienna Capitals `19:15` 🔴 EC KAC\n⏳ 🧭 Pioneers Vorarlberg `19:30` 🐺 HC Pustertal\n⏳ 😈 HC Milano `19:45` 🦊 HCB Südtirol",
 "live:NHL:2026-12-20": "1584249579363373249",
 "live:NHL:2026-12-20:sig": "✅ 🪶 Chicago Blackhawks **2 : 5** 🏛️ Ottawa Senators\n✅ 🐻 Boston Bruins **1 : 4** 🟠 Philadelphia Flyers\n🔴 Red Wings **0 : 0**  `1. Drittel 04:58 Pause` ⚡ Tampa Bay Lightning\n🔴 Jets **0 : 2**  `1. Drittel 06:28 Pause` Stars",
 "live:NHL:2026-12-21": "1584351668735054026",
@@ -1200,7 +1204,7 @@
 "live:SL:2026-12-29": "1587243903931645963",
 "live:SL:2026-12-29:sig": "✅ 🏔️ EHC Arosa **4 : 3** (n. P.) 🐐 EHC Chur\n✅ 🔴 EHC Visp **5 : 3** ☀️ HC Sierre\n✅ 🦈 EHC Basel **2 : 4** 🐭 EHC Olten",
 "live:SL:2026-12-30": "1587606212042559590",
-"live:SL:2026-12-30:sig": "🔴 🐐 EHC Chur **1 : 0**  `live` 🏔️ EHC Arosa",
+"live:SL:2026-12-30:sig": "🔴 🐐 EHC Chur **1 : 0**  `P2` 🏔️ EHC Arosa",
 "score:DEL2:1818326": "3:2",
 "score:DEL2:1818327": "3:1",
 "score:DEL2:1818328": "5:3",
@@ -1274,7 +1278,8 @@
 "score:ICE:1856868": "4:3",
 "score:ICE:1856869": "5:2",
 "score:ICE:1856870": "0:6",
-"score:ICE:1856872": "0:0",
+"score:ICE:1856871": "0:0",
+"score:ICE:1856872": "1:0",
 "score:ICE:1856874": "2:2",
 "score:ICE:1856878": "3:2",
 "score:NHL:2026020576": "1:4",
