@@ -806,8 +806,8 @@
 "t": 1798521242.577254
 },
 "NHL:2026020626": {
-"s": "live",
-"t": 1798589218.722503
+"s": "final",
+"t": 1798598587.749438
 },
 "NHL:2026020627": {
 "s": "final",
@@ -840,6 +840,10 @@
 "NHL:2026020634": {
 "s": "live",
 "t": 1798596440.61543
+},
+"NHL:2026020635": {
+"s": "live",
+"t": 1798598833.568144
 },
 "NL:1791211": {
 "s": "final",
@@ -1160,7 +1164,7 @@
 "live:NHL:2026-12-29": "1587243899376894146",
 "live:NHL:2026-12-29:sig": "✅ ⚔️ Buffalo Sabres **2 : 6** Red Wings\n✅ 🐆 Florida Panthers **3 : 2** (n. V.) 🐯 Nashville Predators\n✅ Capitals **4 : 2** 🛢️ Edmonton Oilers\n✅ 🌀 Carolina Hurricanes **6 : 2** ⚡ Tampa Bay Lightning\n✅ Jets **0 : 5** Sharks\n✅ 🐳 Vancouver Canucks **2 : 3** Kings",
 "live:NHL:2026-12-30": "1587606200466284776",
-"live:NHL:2026-12-30:sig": "⏳ 🇨🇦 Montréal Canadiens `01:00` 💣 Columbus Blue Jackets\n✅ 🏛️ Ottawa Senators **5 : 2** Stars\n🔴 ⚡ Tampa Bay Lightning **4 : 3**  `3. Drittel 00:29` 🐯 Nashville Predators\n🔴 🗽 New York Rangers **5 : 3**  `3. Drittel 03:34` Red Wings\n✅ 🐧 Pittsburgh Penguins **4 : 7** 🌀 Carolina Hurricanes\n🔴 🪶 Chicago Blackhawks **1 : 2**  `2. Drittel 12:20 Pause` ⚔️ Vegas Golden Knights\n🔴 Flames **4 : 1**  `2. Drittel 05:03` Sharks\n🔴 🏔️ Colorado Avalanche **1 : 0**  `1. Drittel 02:42` Blues\n🔴 🦣 Utah Mammoth **0 : 1**  `1. Drittel 04:33` Devils\n⏳ 🦑 Seattle Kraken `03:40` 🟠 Philadelphia Flyers\n⏳ 🦆 Anaheim Ducks `04:00` 🍁 Toronto Maple Leafs",
+"live:NHL:2026-12-30:sig": "✅ 🇨🇦 Montréal Canadiens **3 : 4** 💣 Columbus Blue Jackets\n✅ 🏛️ Ottawa Senators **5 : 2** Stars\n🔴 ⚡ Tampa Bay Lightning **4 : 4**  `OT 05:00` 🐯 Nashville Predators\n🔴 🗽 New York Rangers **5 : 4**  `3. Drittel 02:14` Red Wings\n✅ 🐧 Pittsburgh Penguins **4 : 7** 🌀 Carolina Hurricanes\n🔴 🪶 Chicago Blackhawks **1 : 2**  `2. Drittel 08:18 Pause` ⚔️ Vegas Golden Knights\n🔴 Flames **4 : 1**  `2. Drittel 02:58` Sharks\n🔴 🏔️ Colorado Avalanche **1 : 1**  `1. Drittel 00:50` Blues\n🔴 🦣 Utah Mammoth **0 : 1**  `1. Drittel 01:38` Devils\n⏳ 🦑 Seattle Kraken `03:40` 🟠 Philadelphia Flyers\n⏳ 🦆 Anaheim Ducks `04:00` 🍁 Toronto Maple Leafs",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
@@ -1305,12 +1309,12 @@
 "score:NHL:2026020625": "2:3",
 "score:NHL:2026020626": "3:4",
 "score:NHL:2026020627": "5:2",
-"score:NHL:2026020628": "4:3",
-"score:NHL:2026020629": "5:3",
+"score:NHL:2026020628": "4:4",
+"score:NHL:2026020629": "5:4",
 "score:NHL:2026020630": "4:7",
 "score:NHL:2026020631": "1:2",
 "score:NHL:2026020632": "4:1",
-"score:NHL:2026020633": "1:0",
+"score:NHL:2026020633": "1:1",
 "score:NHL:2026020634": "0:1",
 "score:NL:1791211": "5:1",
 "score:NL:1791212": "1:1",
@@ -33276,6 +33280,7 @@
 "n:https://news.google.com/rss/articles/CBMizAFBVV95cUxQczgyb2dVcFZ5WlRRZ3ZrV2hFQktzbWhfUEdlZ0dlOVJiTFY4MWpGWGZBTDhXXzVDTjREbWlWRW93bGQxQVdUaTVYTmo2VTVRMEsxUjMzOFNDZzczOGhmWXlMSGRXSzlJeGx1NElPUVJNX1p0SVp0a1BVbnRyUWtobW9PLWVvcDIwTUxjX1AzQ0hzZ0FLWXlFU0ZFa3AyUExDdkZodGxFOE1iMDAtZjRnMXdkYjI3LWhoWU85Nm1QajhHcXk1WjF6cXZncXg?oc=5eispiraten-crimmitschau": 1798070781.929506,
 "n:https://news.google.com/rss/articles/CBMizgFBVV95cUxNMENrdHVkdE1kV3ZXUHZrU2ZCWWNUMUJVT0dUeEd0QUpLRUFmZ0Rhc2VHX1JycG1XbmJLWnNGSThUUnBXZzZKSDVqclFiUjY2RHYyUGdhUExGSXUxemE3Yl9pOXhCeks5TEVlTDE1aGxWaGd6dmtuSEtUdDNQYUViT0ZkMUY0WUh5OHdnV2ktMmtMcVJoc2NFTG5sSGJEUWZkamh1QXptdm42dDQ4cDJJcS04Q3BlZ2J5V01CaU9qZHIxWjA0RWNWU2JIMHpxQQ?oc=5toronto-maple-leafs": 1798038148.335155,
 "n:https://news.google.com/rss/articles/CBMizgFBVV95cUxNZmM2MElabkI2QURyRGtUOGNjRm4xR1FpNndIX1JvQVZ2ejY4S3NCX2V5MG9aS0hsSUpsbUJCd21uWGVKN1R4U0d3R2pERFU0NWd0ZG1OQVI0d2tvY3B0Uks2MDFfblhlRkVzNjFZRkhCdjFseS1tcGk0NmdCd3NqR3hLaTA0REZ0ZWgwTjJaSXhuSmNHd0hYQWZpdEVLYnBGZk1zRkpjMjU5YnpWbExIQ0tGWUhDRXpmSVZ2TDZ3NV9FMUN4eXhQd0JEN2djQQ?oc=5": 1798552646.919572,
+"n:https://news.google.com/rss/articles/CBMizgFBVV95cUxNb3ZwTU8yb2tfT2NZVHJZN2EzT1A4TVdOWkg2V0dFVTFtLTRsbDhMS2pjQU9vMEdzcm9kSWxQRGhRMWZVb1FUMTlLNjNJVU1vc25jVWZQb3hyZ3RrUXVrVHRucDRVYjNBWTg5Q2h3bUpkRjFBcUtRRnRGakJZajYwcG8wbVhKZkdNRWlDb3NPd2tlclg4cG83bWVSMG1oQTdHd3dZUlNPbi1tVThHT21LYjd6OGZjWlFyX2pZNFRkY2dQNkxaVjByWmtZR2lzQQ?oc=5": 1798598833.568144,
 "n:https://news.google.com/rss/articles/CBMizgFBVV95cUxNb3ZwTU8yb2tfT2NZVHJZN2EzT1A4TVdOWkg2V0dFVTFtLTRsbDhMS2pjQU9vMEdzcm9kSWxQRGhRMWZVb1FUMTlLNjNJVU1vc25jVWZQb3hyZ3RrUXVrVHRucDRVYjNBWTg5Q2h3bUpkRjFBcUtRRnRGakJZajYwcG8wbVhKZkdNRWlDb3NPd2tlclg4cG83bWVSMG1oQTdHd3dZUlNPbi1tVThHT21LYjd6OGZjWlFyX2pZNFRkY2dQNkxaVjByWmtZR2lzQQ?oc=5loewen-frankfurt": 1798582235.65837,
 "n:https://news.google.com/rss/articles/CBMizgFBVV95cUxNcWZwa3JTRnJGOWhUTVNMYTRHWUFlU0pRSXhQTGZ2bWRuekpwQ0dHLTI4LVhyMzh0bW8yWFhfZDZZUGNHWU5LcnlXNnFqT1ZzM1Z3QkFxMndxV1FRZk12dG1sa0N3LUJYMmdUenlHazVhX1kxa0s2NW1UMVFVS2pQYnd1VTkyQzd3MGl1WXFWVUVDQWFHSTJESnhiQkJwZ253S0REdlhMTFVia2NheTNHVjVaZDcxUXNvd0FySXlXenpMZnJSUUlSUXhMMkY2Zw?oc=5nuernberg-ice-tigers": 1798567460.209127,
 "n:https://news.google.com/rss/articles/CBMizgFBVV95cUxNcWZwa3JTRnJGOWhUTVNMYTRHWUFlU0pRSXhQTGZ2bWRuekpwQ0dHLTI4LVhyMzh0bW8yWFhfZDZZUGNHWU5LcnlXNnFqT1ZzM1Z3QkFxMndxV1FRZk12dG1sa0N3LUJYMmdUenlHazVhX1kxa0s2NW1UMVFVS2pQYnd1VTkyQzd3MGl1WXFWVUVDQWFHSTJESnhiQkJwZ253S0REdlhMTFVia2NheTNHVjVaZDcxUXNvd0FySXlXenpMZnJSUUlSUXhMMkY2Zw?oc=5straubing-tigers": 1798568496.837531,
@@ -35467,6 +35472,7 @@
 "t:del live bei df1 heute nuernberg ice tigers vs straubing tigers live ab 16 15 uh:straubing-tigers": 1797784608.583879,
 "t:del loewen frankfurt bezwingen wolfsburg im penalty schiessen hessenschau de:grizzlys-wolfsburg": 1797804173.987338,
 "t:del loewen frankfurt bezwingen wolfsburg im penalty schiessen hessenschau de:loewen-frankfurt": 1797804173.987338,
+"t:del loewen frankfurt feiern wichtigen sieg zum jahresabschluss hessenschau de": 1798598833.568144,
 "t:del loewen frankfurt feiern wichtigen sieg zum jahresabschluss hessenschau de:loewen-frankfurt": 1798582235.65837,
 "t:del loewen frankfurt geben derby aus der hand sportschau de:loewen-frankfurt": 1797786852.964717,
 "t:del loewen frankfurt kassieren klatsche in nuernberg hessenschau de": 1798060872.141849,
