@@ -1094,6 +1094,10 @@
 "SL:1820220": {
 "s": "final",
 "t": 1798395254.351948
+},
+"SL:1820221": {
+"s": "live",
+"t": 1798650021.040028
 }
 },
 "initialized": true,
@@ -1174,7 +1178,7 @@
 "live:NHL:2026-12-29": "1587243899376894146",
 "live:NHL:2026-12-29:sig": "✅ ⚔️ Buffalo Sabres **2 : 6** Red Wings\n✅ 🐆 Florida Panthers **3 : 2** (n. V.) 🐯 Nashville Predators\n✅ Capitals **4 : 2** 🛢️ Edmonton Oilers\n✅ 🌀 Carolina Hurricanes **6 : 2** ⚡ Tampa Bay Lightning\n✅ Jets **0 : 5** Sharks\n✅ 🐳 Vancouver Canucks **2 : 3** Kings",
 "live:NHL:2026-12-30": "1587606200466284776",
-"live:NHL:2026-12-30:sig": "✅ 🇨🇦 Montréal Canadiens **3 : 4** 💣 Columbus Blue Jackets\n✅ 🏛️ Ottawa Senators **5 : 2** Stars\n✅ ⚡ Tampa Bay Lightning **4 : 5** (n. P.) 🐯 Nashville Predators\n✅ 🗽 New York Rangers **5 : 4** Red Wings\n✅ 🐧 Pittsburgh Penguins **4 : 7** 🌀 Carolina Hurricanes\n✅ 🪶 Chicago Blackhawks **2 : 5** ⚔️ Vegas Golden Knights\n✅ Flames **5 : 1** Sharks\n✅ 🏔️ Colorado Avalanche **5 : 3** Blues\n✅ 🦣 Utah Mammoth **5 : 2** Devils\n✅ 🦑 Seattle Kraken **3 : 1** 🟠 Philadelphia Flyers\n✅ 🦆 Anaheim Ducks **2 : 5** 🍁 Toronto Maple Leafs",
+"live:NHL:2026-12-30:sig": "⏳ 🏝️ New York Islanders `22:00` Capitals",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
@@ -1192,7 +1196,7 @@
 "live:SL:2026-12-29": "1587243903931645963",
 "live:SL:2026-12-29:sig": "✅ 🏔️ EHC Arosa **4 : 3** (n. P.) 🐐 EHC Chur\n✅ 🔴 EHC Visp **5 : 3** ☀️ HC Sierre\n✅ 🦈 EHC Basel **2 : 4** 🐭 EHC Olten",
 "live:SL:2026-12-30": "1587606212042559590",
-"live:SL:2026-12-30:sig": "⏳ 🐐 EHC Chur `18:00` 🏔️ EHC Arosa",
+"live:SL:2026-12-30:sig": "🔴 🐐 EHC Chur **0 : 0**  `P1` 🏔️ EHC Arosa",
 "score:DEL2:1818326": "3:2",
 "score:DEL2:1818327": "3:1",
 "score:DEL2:1818328": "5:3",
@@ -1358,6 +1362,7 @@
 "score:SL:1820211": "5:3",
 "score:SL:1820212": "3:1",
 "score:SL:1820220": "5:4",
+"score:SL:1820221": "0:0",
 "table:DEL": "1584248258749014120",
 "table:DEL2": "1584248274640961649",
 "table:ICE": "1584248294916366458",
