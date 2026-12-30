@@ -248,8 +248,8 @@
 "t": 1798059079.38599
 },
 "DEL2:1818367": {
-"s": "live",
-"t": 1798657429.278684
+"s": "final",
+"t": 1798665251.019941
 },
 "DEL2:1818368": {
 "s": "final",
@@ -1204,7 +1204,7 @@
 "live:DEL2:2026-12-28": "1586881415922983074",
 "live:DEL2:2026-12-28:sig": "✅ ⚙️ Bietigheim Steelers **2 : 0** 🦊 Lausitzer Füchse\n✅ 🔴 Düsseldorfer EG **3 : 5** 🏰 EV Landshut\n✅ 🔴 EC Bad Nauheim **9 : 1** 😈 Blue Devils Weiden\n✅ 🪶 Memmingen Indians **5 : 1** 🦁 Dresdner Eislöwen\n✅ 🏴‍☠️ Eispiraten Crimmitschau **4 : 5** (n. P.) 🐺 EHC Freiburg\n✅ 🐺 Kassel Huskies **4 : 1** 🐂 Starbulls Rosenheim\n✅ ⭐ Ravensburg Towerstars **5 : 4** (n. V.) 🐻‍❄️ Eisbären Regensburg",
 "live:DEL2:2026-12-30": "1587606210511765545",
-"live:DEL2:2026-12-30:sig": "✅ 🦁 Dresdner Eislöwen **2 : 1** 🐺 Kassel Huskies\n✅ 🔴 Düsseldorfer EG **3 : 2** 🏴‍☠️ Eispiraten Crimmitschau\n✅ 🐺 EHC Freiburg **2 : 1** 🔴 EC Bad Nauheim\n✅ 🦊 Lausitzer Füchse **2 : 5** 🏰 EV Landshut\n✅ 🐂 Starbulls Rosenheim **3 : 4** (n. V.) ⭐ Ravensburg Towerstars\n🔴 😈 Blue Devils Weiden **3 : 4**  `P3` 🪶 Memmingen Indians\n🔴 🐻‍❄️ Eisbären Regensburg **1 : 1**  `P3` ⚙️ Bietigheim Steelers",
+"live:DEL2:2026-12-30:sig": "✅ 🦁 Dresdner Eislöwen **2 : 1** 🐺 Kassel Huskies\n✅ 🔴 Düsseldorfer EG **3 : 2** 🏴‍☠️ Eispiraten Crimmitschau\n✅ 🐺 EHC Freiburg **2 : 1** 🔴 EC Bad Nauheim\n✅ 🦊 Lausitzer Füchse **2 : 5** 🏰 EV Landshut\n✅ 🐂 Starbulls Rosenheim **3 : 4** (n. V.) ⭐ Ravensburg Towerstars\n🔴 😈 Blue Devils Weiden **3 : 5**  `P3` 🪶 Memmingen Indians\n🔴 🐻‍❄️ Eisbären Regensburg **1 : 1**  `P3` ⚙️ Bietigheim Steelers",
 "live:DEL:2026-12-20": "1584249580017557597",
 "live:DEL:2026-12-20:sig": "✅ 🐆 Augsburger Panther **3 : 2** (n. V.) 🐧 Fischtown Pinguins\n✅ 🐻‍❄️ Eisbären Berlin **3 : 4** 🐆 ERC Ingolstadt\n✅ 🦈 Kölner Haie **2 : 1** (n. V.) 🦅 Adler Mannheim\n✅ 🐂 EHC Red Bull München **2 : 0** 🐧 Krefeld Pinguine\n✅ 🐯 Nürnberg Ice Tigers **4 : 2** 🐅 Straubing Tigers\n✅ 🪽 Schwenninger Wild Wings **4 : 2** 🐓 Iserlohn Roosters\n✅ 🦁 Löwen Frankfurt **5 : 4** (n. P.) 🐻 Grizzlys Wolfsburg",
 "live:DEL:2026-12-23": "1585069616689057964",
@@ -1242,7 +1242,7 @@
 "live:NHL:2026-12-29": "1587243899376894146",
 "live:NHL:2026-12-29:sig": "✅ ⚔️ Buffalo Sabres **2 : 6** Red Wings\n✅ 🐆 Florida Panthers **3 : 2** (n. V.) 🐯 Nashville Predators\n✅ Capitals **4 : 2** 🛢️ Edmonton Oilers\n✅ 🌀 Carolina Hurricanes **6 : 2** ⚡ Tampa Bay Lightning\n✅ Jets **0 : 5** Sharks\n✅ 🐳 Vancouver Canucks **2 : 3** Kings",
 "live:NHL:2026-12-30": "1587606200466284776",
-"live:NHL:2026-12-30:sig": "🔴 🏝️ New York Islanders **0 : 0**  `1. Drittel 19:57` Capitals",
+"live:NHL:2026-12-30:sig": "🔴 🏝️ New York Islanders **0 : 0**  `1. Drittel 16:39` Capitals",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
@@ -1290,7 +1290,7 @@
 "score:DEL2:1818364": "2:1",
 "score:DEL2:1818365": "2:2",
 "score:DEL2:1818366": "5:1",
-"score:DEL2:1818367": "3:4",
+"score:DEL2:1818367": "3:5",
 "score:DEL2:1818368": "1:3",
 "score:DEL2:1818370": "4:4",
 "score:DEL2:1818371": "9:1",
@@ -1453,272 +1453,6 @@
 "mvp": {
 "DEL": {
 "day": {
-"2026-12-09": {
-"Adam Smith": {
-"a": 1,
-"g": 0,
-"n": "Adam Smith",
-"t": "Eisbaeren Berlin"
-},
-"Alexander Blank": {
-"a": 1,
-"g": 0,
-"n": "Alexander Blank",
-"t": "Augsburger Panther"
-},
-"Andreas Eder": {
-"a": 1,
-"g": 0,
-"n": "Andreas Eder",
-"t": "Eisbaeren Berlin"
-},
-"Anthony Greco": {
-"a": 1,
-"g": 0,
-"n": "Anthony Greco",
-"t": "Adler Mannheim"
-},
-"Austin Wagner": {
-"a": 1,
-"g": 0,
-"n": "Austin Wagner",
-"t": "Loewen Frankfurt"
-},
-"Colin Schlenker": {
-"a": 0,
-"g": 1,
-"n": "Colin Schlenker",
-"t": "Loewen Frankfurt"
-},
-"Colin Ugbekile": {
-"a": 1,
-"g": 0,
-"n": "Colin Ugbekile",
-"t": "Iserlohn Roosters"
-},
-"D.J. Busdeker": {
-"a": 1,
-"g": 1,
-"n": "D.J. Busdeker",
-"t": "Augsburger Panther"
-},
-"Daniel Pfaffengut": {
-"a": 0,
-"g": 1,
-"n": "Daniel Pfaffengut",
-"t": "Loewen Frankfurt"
-},
-"Dominik Kahun": {
-"a": 0,
-"g": 1,
-"n": "Dominik Kahun",
-"t": "EHC RB Muenchen"
-},
-"Dominik Uher": {
-"a": 0,
-"g": 1,
-"n": "Dominik Uher",
-"t": "Loewen Frankfurt"
-},
-"Eric Uba": {
-"a": 1,
-"g": 0,
-"n": "Eric Uba",
-"t": "Loewen Frankfurt"
-},
-"Gabriel Fontaine": {
-"a": 1,
-"g": 0,
-"n": "Gabriel Fontaine",
-"t": "Eisbaeren Berlin"
-},
-"Gage Quinney": {
-"a": 1,
-"g": 0,
-"n": "Gage Quinney",
-"t": "EHC RB Muenchen"
-},
-"Jimmy Lambert": {
-"a": 0,
-"g": 1,
-"n": "Jimmy Lambert",
-"t": "Augsburger Panther"
-},
-"Justin Scott": {
-"a": 0,
-"g": 1,
-"n": "Justin Scott",
-"t": "Iserlohn Roosters"
-},
-"Konrad Abeltshauser": {
-"a": 1,
-"g": 0,
-"n": "Konrad Abeltshauser",
-"t": "Loewen Frankfurt"
-},
-"Kyle Wood": {
-"a": 1,
-"g": 0,
-"n": "Kyle Wood",
-"t": "Augsburger Panther"
-},
-"Leo Pfoederl": {
-"a": 2,
-"g": 0,
-"n": "Leo Pfoederl",
-"t": "Eisbaeren Berlin"
-},
-"Leon Gawanke": {
-"a": 1,
-"g": 1,
-"n": "Leon Gawanke",
-"t": "Adler Mannheim"
-},
-"Liam Kirk": {
-"a": 0,
-"g": 2,
-"n": "Liam Kirk",
-"t": "Eisbaeren Berlin"
-},
-"Linus Froeberg": {
-"a": 0,
-"g": 1,
-"n": "Linus Froeberg",
-"t": "Loewen Frankfurt"
-},
-"Luke Esposito": {
-"a": 0,
-"g": 1,
-"n": "Luke Esposito",
-"t": "Adler Mannheim"
-},
-"Luke Toporowski": {
-"a": 0,
-"g": 1,
-"n": "Luke Toporowski",
-"t": "Augsburger Panther"
-},
-"Marc Michaelis": {
-"a": 1,
-"g": 1,
-"n": "Marc Michaelis",
-"t": "Adler Mannheim"
-},
-"Markus Phillips": {
-"a": 1,
-"g": 0,
-"n": "Markus Phillips",
-"t": "Loewen Frankfurt"
-},
-"Markus Schweiger": {
-"a": 1,
-"g": 0,
-"n": "Markus Schweiger",
-"t": "Loewen Frankfurt"
-},
-"Matthew Wedman": {
-"a": 1,
-"g": 0,
-"n": "Matthew Wedman",
-"t": "Loewen Frankfurt"
-},
-"Matthias Plachta": {
-"a": 1,
-"g": 0,
-"n": "Matthias Plachta",
-"t": "Adler Mannheim"
-},
-"Mitch Reinke": {
-"a": 0,
-"g": 1,
-"n": "Mitch Reinke",
-"t": "Eisbaeren Berlin"
-},
-"Mitchell Hoelscher": {
-"a": 1,
-"g": 0,
-"n": "Mitchell Hoelscher",
-"t": "Augsburger Panther"
-},
-"Nicolas Mattinen": {
-"a": 1,
-"g": 0,
-"n": "Nicolas Mattinen",
-"t": "Adler Mannheim"
-},
-"Noel Hoefenmayer": {
-"a": 2,
-"g": 0,
-"n": "Noel Hoefenmayer",
-"t": "Augsburger Panther"
-},
-"Norwin Panocha": {
-"a": 1,
-"g": 0,
-"n": "Norwin Panocha",
-"t": "Iserlohn Roosters"
-},
-"Patrick Hager": {
-"a": 1,
-"g": 0,
-"n": "Patrick Hager",
-"t": "EHC RB Muenchen"
-},
-"Peter Quenneville": {
-"a": 1,
-"g": 0,
-"n": "Peter Quenneville",
-"t": "Iserlohn Roosters"
-},
-"Peter Spornberger": {
-"a": 0,
-"g": 1,
-"n": "Peter Spornberger",
-"t": "Iserlohn Roosters"
-},
-"Philipp Krening": {
-"a": 0,
-"g": 1,
-"n": "Philipp Krening",
-"t": "EHC RB Muenchen"
-},
-"Taro Hirose": {
-"a": 1,
-"g": 0,
-"n": "Taro Hirose",
-"t": "EHC RB Muenchen"
-},
-"Tobias Rieder": {
-"a": 1,
-"g": 1,
-"n": "Tobias Rieder",
-"t": "EHC RB Muenchen"
-},
-"Trevor Carrick": {
-"a": 2,
-"g": 0,
-"n": "Trevor Carrick",
-"t": "EHC RB Muenchen"
-},
-"Ty Glover": {
-"a": 1,
-"g": 0,
-"n": "Ty Glover",
-"t": "Loewen Frankfurt"
-},
-"Veit Oswald": {
-"a": 1,
-"g": 0,
-"n": "Veit Oswald",
-"t": "EHC RB Muenchen"
-},
-"Ville Pokka": {
-"a": 1,
-"g": 1,
-"n": "Ville Pokka",
-"t": "EHC RB Muenchen"
-}
-},
 "2026-12-10": {
 "Constantin Braun": {
 "a": 1,
@@ -4994,6 +4728,86 @@
 "n": "Zack Dybowski",
 "t": "Krefeld Pinguine"
 }
+},
+"2026-12-30": {
+"Alex Breton": {
+"a": 2,
+"g": 0,
+"n": "Alex Breton",
+"t": "ERC Ingolstadt"
+},
+"Blaine Byron": {
+"a": 0,
+"g": 1,
+"n": "Blaine Byron",
+"t": "ERC Ingolstadt"
+},
+"Christian Thomas": {
+"a": 0,
+"g": 2,
+"n": "Christian Thomas",
+"t": "Iserlohn Roosters"
+},
+"Cole Maier": {
+"a": 3,
+"g": 0,
+"n": "Cole Maier",
+"t": "Iserlohn Roosters"
+},
+"Colin Ugbekile": {
+"a": 0,
+"g": 1,
+"n": "Colin Ugbekile",
+"t": "Iserlohn Roosters"
+},
+"Daniel Schmoelz": {
+"a": 1,
+"g": 0,
+"n": "Daniel Schmoelz",
+"t": "ERC Ingolstadt"
+},
+"Julian Napravnik": {
+"a": 1,
+"g": 0,
+"n": "Julian Napravnik",
+"t": "Iserlohn Roosters"
+},
+"Leon Huettl": {
+"a": 0,
+"g": 1,
+"n": "Leon Huettl",
+"t": "ERC Ingolstadt"
+},
+"Morgan Ellis": {
+"a": 0,
+"g": 1,
+"n": "Morgan Ellis",
+"t": "ERC Ingolstadt"
+},
+"Myles Powell": {
+"a": 1,
+"g": 0,
+"n": "Myles Powell",
+"t": "ERC Ingolstadt"
+},
+"Peter Abbandonato": {
+"a": 1,
+"g": 0,
+"n": "Peter Abbandonato",
+"t": "ERC Ingolstadt"
+},
+"Riley Sheen": {
+"a": 2,
+"g": 1,
+"n": "Riley Sheen",
+"t": "ERC Ingolstadt"
+},
+"Tyler Boland": {
+"a": 1,
+"g": 0,
+"n": "Tyler Boland",
+"t": "Iserlohn Roosters"
+}
 }
 },
 "done": [
@@ -5214,7 +5028,8 @@
 "1807849",
 "1807843",
 "1807844",
-"1807853"
+"1807853",
+"1807845"
 ],
 "p": {
 "Abbott Girduckis": {
@@ -5254,7 +5069,7 @@
 "t": "Augsburger Panther"
 },
 "Alex Breton": {
-"a": 17,
+"a": 19,
 "g": 5,
 "n": "Alex Breton",
 "t": "ERC Ingolstadt"
@@ -5369,7 +5184,7 @@
 },
 "Blaine Byron": {
 "a": 2,
-"g": 3,
+"g": 4,
 "n": "Blaine Byron",
 "t": "ERC Ingolstadt"
 },
@@ -5465,7 +5280,7 @@
 },
 "Christian Thomas": {
 "a": 13,
-"g": 7,
+"g": 9,
 "n": "Christian Thomas",
 "t": "Iserlohn Roosters"
 },
@@ -5476,7 +5291,7 @@
 "t": "Bremerhaven"
 },
 "Cole Maier": {
-"a": 7,
+"a": 10,
 "g": 9,
 "n": "Cole Maier",
 "t": "Iserlohn Roosters"
@@ -5489,7 +5304,7 @@
 },
 "Colin Ugbekile": {
 "a": 14,
-"g": 3,
+"g": 4,
 "n": "Colin Ugbekile",
 "t": "Iserlohn Roosters"
 },
@@ -5560,7 +5375,7 @@
 "t": "ERC Ingolstadt"
 },
 "Daniel Schmoelz": {
-"a": 14,
+"a": 15,
 "g": 13,
 "n": "Daniel Schmoelz",
 "t": "ERC Ingolstadt"
@@ -5914,7 +5729,7 @@
 "t": "Grizzlys Wolfsburg"
 },
 "Julian Napravnik": {
-"a": 11,
+"a": 12,
 "g": 9,
 "n": "Julian Napravnik",
 "t": "Iserlohn Roosters"
@@ -6047,7 +5862,7 @@
 },
 "Leon Huettl": {
 "a": 14,
-"g": 1,
+"g": 2,
 "n": "Leon Huettl",
 "t": "ERC Ingolstadt"
 },
@@ -6365,7 +6180,7 @@
 },
 "Morgan Ellis": {
 "a": 9,
-"g": 1,
+"g": 2,
 "n": "Morgan Ellis",
 "t": "ERC Ingolstadt"
 },
@@ -6388,7 +6203,7 @@
 "t": "EHC RB Muenchen"
 },
 "Myles Powell": {
-"a": 10,
+"a": 11,
 "g": 5,
 "n": "Myles Powell",
 "t": "ERC Ingolstadt"
@@ -6508,7 +6323,7 @@
 "t": "Koelner Haie"
 },
 "Peter Abbandonato": {
-"a": 19,
+"a": 20,
 "g": 7,
 "n": "Peter Abbandonato",
 "t": "ERC Ingolstadt"
@@ -6598,8 +6413,8 @@
 "t": "Eisbaeren Berlin"
 },
 "Riley Sheen": {
-"a": 8,
-"g": 10,
+"a": 10,
+"g": 11,
 "n": "Riley Sheen",
 "t": "ERC Ingolstadt"
 },
@@ -6874,7 +6689,7 @@
 "t": "Eisbaeren Berlin"
 },
 "Tyler Boland": {
-"a": 13,
+"a": 14,
 "g": 9,
 "n": "Tyler Boland",
 "t": "Iserlohn Roosters"
@@ -6982,7 +6797,7 @@
 "t": "Krefeld Pinguine"
 }
 },
-"posted": "2026-12-29"
+"posted": "2026-12-30"
 },
 "DEL2": {
 "day": {
@@ -10635,11 +10450,23 @@
 "n": "Bryan Lemos",
 "t": "Lausitzer Fuechse"
 },
+"Calvin Pokorny": {
+"a": 1,
+"g": 0,
+"n": "Calvin Pokorny",
+"t": "1. EV Weiden"
+},
 "Carter Turnbull": {
 "a": 2,
 "g": 0,
 "n": "Carter Turnbull",
 "t": "Duesseldorfer EG"
+},
+"Charlie Jahnke": {
+"a": 2,
+"g": 0,
+"n": "Charlie Jahnke",
+"t": "1. EV Weiden"
 },
 "Clarke Breitkreuz": {
 "a": 1,
@@ -10671,11 +10498,23 @@
 "n": "David Stieler",
 "t": "EVL Landshut"
 },
+"Denis Fominych": {
+"a": 1,
+"g": 1,
+"n": "Denis Fominych",
+"t": "ECDC Memmingen"
+},
 "Denis Pfaffengut": {
 "a": 1,
 "g": 0,
 "n": "Denis Pfaffengut",
 "t": "EV Ravensburg"
+},
+"Dennis Miller": {
+"a": 0,
+"g": 1,
+"n": "Dennis Miller",
+"t": "1. EV Weiden"
 },
 "Dominik Tiffels": {
 "a": 0,
@@ -10683,11 +10522,23 @@
 "n": "Dominik Tiffels",
 "t": "EC Bad Nauheim"
 },
+"Edgars Homjakovs": {
+"a": 3,
+"g": 0,
+"n": "Edgars Homjakovs",
+"t": "ECDC Memmingen"
+},
 "Fabian Herrmann": {
 "a": 1,
 "g": 0,
 "n": "Fabian Herrmann",
 "t": "Duesseldorfer EG"
+},
+"Felix Brassard": {
+"a": 1,
+"g": 1,
+"n": "Felix Brassard",
+"t": "ECDC Memmingen"
 },
 "Hunter Garlent": {
 "a": 1,
@@ -10706,6 +10557,12 @@
 "g": 0,
 "n": "Jakob Mayenschein",
 "t": "EVL Landshut"
+},
+"Jamal Watson": {
+"a": 2,
+"g": 0,
+"n": "Jamal Watson",
+"t": "ECDC Memmingen"
 },
 "Jarno Kaerki": {
 "a": 2,
@@ -10731,6 +10588,12 @@
 "n": "Jordan Bellerive",
 "t": "Starbulls Rosenheim"
 },
+"Jordan Knackstedt": {
+"a": 0,
+"g": 2,
+"n": "Jordan Knackstedt",
+"t": "1. EV Weiden"
+},
 "Jordan Taupert": {
 "a": 1,
 "g": 1,
@@ -10755,6 +10618,12 @@
 "n": "Ken Ograjensek",
 "t": "Lausitzer Fuechse"
 },
+"Kevin Wall": {
+"a": 0,
+"g": 1,
+"n": "Kevin Wall",
+"t": "ECDC Memmingen"
+},
 "Ladislav Zikmund": {
 "a": 0,
 "g": 1,
@@ -10772,6 +10641,18 @@
 "g": 0,
 "n": "Mark Rassell",
 "t": "EV Ravensburg"
+},
+"Markus Lillich": {
+"a": 1,
+"g": 1,
+"n": "Markus Lillich",
+"t": "ECDC Memmingen"
+},
+"Marvin Schmid": {
+"a": 1,
+"g": 0,
+"n": "Marvin Schmid",
+"t": "ECDC Memmingen"
 },
 "Mateu Spaeth": {
 "a": 0,
@@ -10809,6 +10690,12 @@
 "n": "Mirko Sacher",
 "t": "ETC Crimmitschau"
 },
+"Nick Maul": {
+"a": 1,
+"g": 0,
+"n": "Nick Maul",
+"t": "ECDC Memmingen"
+},
 "Nickolas Latta": {
 "a": 1,
 "g": 1,
@@ -10820,6 +10707,12 @@
 "g": 0,
 "n": "Nikita Kessler",
 "t": "EV Ravensburg"
+},
+"Niklas Postel": {
+"a": 1,
+"g": 0,
+"n": "Niklas Postel",
+"t": "1. EV Weiden"
 },
 "Nikolas Linsenmaier": {
 "a": 1,
@@ -10869,6 +10762,12 @@
 "n": "Simon Gnyp",
 "t": "EHC Freiburg"
 },
+"Simon Thiel": {
+"a": 0,
+"g": 1,
+"n": "Simon Thiel",
+"t": "ECDC Memmingen"
+},
 "Tariq Hammond": {
 "a": 0,
 "g": 1,
@@ -10898,6 +10797,12 @@
 "g": 0,
 "n": "Tomas Sykora",
 "t": "Dresdner Eisloewen"
+},
+"Tommy Muck": {
+"a": 2,
+"g": 0,
+"n": "Tommy Muck",
+"t": "1. EV Weiden"
 },
 "Tor Immo": {
 "a": 2,
@@ -11135,7 +11040,8 @@
 "1818362",
 "1818364",
 "1818355",
-"1818353"
+"1818353",
+"1818367"
 ],
 "p": {
 "Adam Brady": {
@@ -11319,7 +11225,7 @@
 "t": "Lausitzer Fuechse"
 },
 "Calvin Pokorny": {
-"a": 7,
+"a": 8,
 "g": 0,
 "n": "Calvin Pokorny",
 "t": "1. EV Weiden"
@@ -11355,7 +11261,7 @@
 "t": "EC Bad Nauheim"
 },
 "Charlie Jahnke": {
-"a": 11,
+"a": 13,
 "g": 7,
 "n": "Charlie Jahnke",
 "t": "1. EV Weiden"
@@ -11499,8 +11405,8 @@
 "t": "Dresdner Eisloewen"
 },
 "Denis Fominych": {
-"a": 4,
-"g": 1,
+"a": 5,
+"g": 2,
 "n": "Denis Fominych",
 "t": "ECDC Memmingen"
 },
@@ -11518,7 +11424,7 @@
 },
 "Dennis Miller": {
 "a": 2,
-"g": 0,
+"g": 1,
 "n": "Dennis Miller",
 "t": "1. EV Weiden"
 },
@@ -11595,7 +11501,7 @@
 "t": "1. EV Weiden"
 },
 "Edgars Homjakovs": {
-"a": 13,
+"a": 16,
 "g": 5,
 "n": "Edgars Homjakovs",
 "t": "ECDC Memmingen"
@@ -11655,8 +11561,8 @@
 "t": "EV Ravensburg"
 },
 "Felix Brassard": {
-"a": 13,
-"g": 13,
+"a": 14,
+"g": 14,
 "n": "Felix Brassard",
 "t": "ECDC Memmingen"
 },
@@ -11763,7 +11669,7 @@
 "t": "EVL Landshut"
 },
 "Jamal Watson": {
-"a": 20,
+"a": 22,
 "g": 5,
 "n": "Jamal Watson",
 "t": "ECDC Memmingen"
@@ -11860,7 +11766,7 @@
 },
 "Jordan Knackstedt": {
 "a": 17,
-"g": 5,
+"g": 7,
 "n": "Jordan Knackstedt",
 "t": "1. EV Weiden"
 },
@@ -11932,7 +11838,7 @@
 },
 "Kevin Wall": {
 "a": 15,
-"g": 10,
+"g": 11,
 "n": "Kevin Wall",
 "t": "ECDC Memmingen"
 },
@@ -12261,8 +12167,8 @@
 "t": "Lausitzer Fuechse"
 },
 "Markus Lillich": {
-"a": 7,
-"g": 12,
+"a": 8,
+"g": 13,
 "n": "Markus Lillich",
 "t": "ECDC Memmingen"
 },
@@ -12279,7 +12185,7 @@
 "t": "EVL Landshut"
 },
 "Marvin Schmid": {
-"a": 5,
+"a": 6,
 "g": 5,
 "n": "Marvin Schmid",
 "t": "ECDC Memmingen"
@@ -12465,7 +12371,7 @@
 "t": "Eisbaeren Regensburg"
 },
 "Nick Maul": {
-"a": 2,
+"a": 3,
 "g": 3,
 "n": "Nick Maul",
 "t": "ECDC Memmingen"
@@ -12513,7 +12419,7 @@
 "t": "ECDC Memmingen"
 },
 "Niklas Postel": {
-"a": 3,
+"a": 4,
 "g": 5,
 "n": "Niklas Postel",
 "t": "1. EV Weiden"
@@ -12790,7 +12696,7 @@
 },
 "Simon Thiel": {
 "a": 7,
-"g": 5,
+"g": 6,
 "n": "Simon Thiel",
 "t": "ECDC Memmingen"
 },
@@ -12915,7 +12821,7 @@
 "t": "Dresdner Eisloewen"
 },
 "Tommy Muck": {
-"a": 1,
+"a": 3,
 "g": 1,
 "n": "Tommy Muck",
 "t": "1. EV Weiden"
@@ -16178,6 +16084,12 @@
 "n": "Adam Brooks",
 "t": "Salzburg"
 },
+"Alex Grant": {
+"a": 0,
+"g": 1,
+"n": "Alex Grant",
+"t": "Milano"
+},
 "Alexander Rauchenwald": {
 "a": 1,
 "g": 0,
@@ -16214,6 +16126,12 @@
 "n": "Blake Murray",
 "t": "Vorarlberg"
 },
+"Brad McClure": {
+"a": 0,
+"g": 1,
+"n": "Brad McClure",
+"t": "Bolzano"
+},
 "Clay Hanus": {
 "a": 1,
 "g": 0,
@@ -16232,11 +16150,23 @@
 "n": "Csanad Erdely",
 "t": "Fehervar AV19"
 },
+"Dante Hannoun": {
+"a": 0,
+"g": 1,
+"n": "Dante Hannoun",
+"t": "Milano"
+},
 "David Waschnig": {
 "a": 1,
 "g": 0,
 "n": "David Waschnig",
 "t": "Klagenfurter AC"
+},
+"Diego Kostner": {
+"a": 1,
+"g": 0,
+"n": "Diego Kostner",
+"t": "Milano"
 },
 "Elias Wallenta": {
 "a": 1,
@@ -16273,6 +16203,12 @@
 "g": 2,
 "n": "Guus van Nes",
 "t": "Vorarlberg"
+},
+"Isaac Ratcliffe": {
+"a": 1,
+"g": 0,
+"n": "Isaac Ratcliffe",
+"t": "Bolzano"
 },
 "Istvan Terbocs": {
 "a": 1,
@@ -16382,11 +16318,23 @@
 "n": "Mario Huber",
 "t": "Salzburg"
 },
+"Matt Bradley": {
+"a": 1,
+"g": 0,
+"n": "Matt Bradley",
+"t": "Bolzano"
+},
 "Max Gerlach": {
 "a": 0,
 "g": 1,
 "n": "Max Gerlach",
 "t": "Fehervar AV19"
+},
+"Michael Dal Colle": {
+"a": 1,
+"g": 0,
+"n": "Michael Dal Colle",
+"t": "Milano"
 },
 "Michael Farren": {
 "a": 2,
@@ -16466,6 +16414,12 @@
 "n": "Reid McNeill",
 "t": "HK Olimpija"
 },
+"Rok Ticar": {
+"a": 1,
+"g": 1,
+"n": "Rok Ticar",
+"t": "Bolzano"
+},
 "Rozle Bohinc": {
 "a": 1,
 "g": 0,
@@ -16502,17 +16456,35 @@
 "n": "Trevor Cheek",
 "t": "Fehervar AV19"
 },
+"Turner Elson": {
+"a": 0,
+"g": 1,
+"n": "Turner Elson",
+"t": "Bolzano"
+},
 "Ty Rattie": {
 "a": 0,
 "g": 1,
 "n": "Ty Rattie",
 "t": "Salzburg"
 },
+"Wyatte Wylie": {
+"a": 1,
+"g": 0,
+"n": "Wyatte Wylie",
+"t": "Milano"
+},
 "Zach Boychuk": {
 "a": 1,
 "g": 0,
 "n": "Zach Boychuk",
 "t": "HK Olimpija"
+},
+"Zachary Leslie": {
+"a": 1,
+"g": 0,
+"n": "Zachary Leslie",
+"t": "Bolzano"
 },
 "Ziga Jeglic": {
 "a": 0,
@@ -16766,7 +16738,8 @@
 "1856875",
 "1856876",
 "1856873",
-"1856879"
+"1856879",
+"1856877"
 ],
 "p": {
 "Adam Brooks": {
@@ -16801,7 +16774,7 @@
 },
 "Alex Grant": {
 "a": 17,
-"g": 4,
+"g": 5,
 "n": "Alex Grant",
 "t": "Milano"
 },
@@ -16975,7 +16948,7 @@
 },
 "Brad McClure": {
 "a": 13,
-"g": 26,
+"g": 27,
 "n": "Brad McClure",
 "t": "Bolzano"
 },
@@ -17131,7 +17104,7 @@
 },
 "Dante Hannoun": {
 "a": 7,
-"g": 9,
+"g": 10,
 "n": "Dante Hannoun",
 "t": "Milano"
 },
@@ -17196,7 +17169,7 @@
 "t": "Milano"
 },
 "Diego Kostner": {
-"a": 2,
+"a": 3,
 "g": 2,
 "n": "Diego Kostner",
 "t": "Milano"
@@ -17424,7 +17397,7 @@
 "t": "Val Pusteria"
 },
 "Isaac Ratcliffe": {
-"a": 9,
+"a": 10,
 "g": 9,
 "n": "Isaac Ratcliffe",
 "t": "Bolzano"
@@ -17946,7 +17919,7 @@
 "t": "Vorarlberg"
 },
 "Matt Bradley": {
-"a": 24,
+"a": 25,
 "g": 8,
 "n": "Matt Bradley",
 "t": "Bolzano"
@@ -18012,7 +17985,7 @@
 "t": "Fehervar AV19"
 },
 "Michael Dal Colle": {
-"a": 16,
+"a": 17,
 "g": 12,
 "n": "Michael Dal Colle",
 "t": "Milano"
@@ -18342,8 +18315,8 @@
 "t": "HK Olimpija"
 },
 "Rok Ticar": {
-"a": 2,
-"g": 1,
+"a": 3,
+"g": 2,
 "n": "Rok Ticar",
 "t": "Bolzano"
 },
@@ -18571,7 +18544,7 @@
 },
 "Turner Elson": {
 "a": 12,
-"g": 8,
+"g": 9,
 "n": "Turner Elson",
 "t": "Bolzano"
 },
@@ -18618,7 +18591,7 @@
 "t": "Salzburg"
 },
 "Wyatte Wylie": {
-"a": 10,
+"a": 11,
 "g": 0,
 "n": "Wyatte Wylie",
 "t": "Milano"
@@ -18642,7 +18615,7 @@
 "t": "HK Olimpija"
 },
 "Zachary Leslie": {
-"a": 24,
+"a": 25,
 "g": 4,
 "n": "Zachary Leslie",
 "t": "Bolzano"
@@ -18690,7 +18663,7 @@
 "t": "Ferencvaros"
 }
 },
-"posted": "2026-12-28"
+"posted": "2026-12-30"
 },
 "NHL": {
 "posted": "2026-12-30"
@@ -24697,6 +24670,7 @@
 "n:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTEpmUy1TbjBfMTAwZy1raHJFUnVNOXpDOEtmZzRTbWxwalBud0tVY2xHZ3ZDa1N1ZjlyekM1NHZDaDVOdUlnWmtYQXlFZkFZX1ZNNU9QWi05eGZNV0NCWkxvYUtyNzJzbkZBcXExa3ptVzRYX2JscmdRQ2F4X3oxTzBobVY4akRxRTVDajZ4UTV3MWU3SDRqT3h6TmMxb3FZSzQzeGtJVzF1UnlmVUh2dEprQ1F3dDllb0tPcmlkRjRwb3JHeXU5SnZuSWk5VUY1VW5neFZQNVlOdw?oc=5schwenninger-wild-wings": 1798650327.699212,
 "n:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUG1zNFpLX2pVYXJLb1NzU1hHaHVTUnVVTG1XWGZFWjJIVmtIN00yWFFhN0Naald0SGpwX3B2c09qbXRPZzNsVHhpQzZPVU51aGNHdHNMdGgyTFFrSDBRUDlLVmF4d0dsc09KdXZIYzJOVkcyYjg1VFZkNWtlVnFEcVVTbklHRkJwdktWdVZRWWY4NUZoMTVncDBRXzAwNEtQTlJpS1RNQWFzNXlIZ2M4ZFlRN2ZzU0pGLUc4dl9EZUVHa0Y0OFhLQUsxMVFra3NsNHVmQTVQYmZ0Zw?oc=5blue-devils-weiden": 1798560433.304945,
 "n:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUUV5RE53elFHTW40ZURaUEtJZXNXM2R5d2xkT0dZQUYzOU12c3lFVkFnbnlTRmxmd3NqaE5xTnRsYkdQTnpnYzhBS0VleGFWb0ZTUU9ESEd0Wko2RjUzS0VUQ0VoX0VRNm5rQ3RaajQxV2NsR2ZDSnFVZF9UbHZjWHM0MXpOMmxBN0FXR3IwdjkwaGh4SURZTkRRbElPaWxXamh4UmFKWjlVelhhc1NMd0wxaHZSMjktM2Y2ZzZZUHFiMjhEaFJmVkd6OExFY0tJVHFYRWVYWGlIUQ?oc=5adler-mannheim": 1798070781.929506,
+"n:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUmFOb1cyNnpQZDNiSXRDS2d0OXNqV2FGZkJRaFpVb3dlMHZaWThrdDR6bVhwTjFGQ1JQbHhZamxITWRFMmU0bXZFUXF4N2Uxc0lwN0hWVHdqQlk3NzN6V2JuNUlqVmMtLUVhRGRyT3hMUFJyWmd2bWVJTkdnQml4SVNkVDVVMDdnNnlVcmVBVkRPenE4OUlvY3NoMm80T1g4M3lnNDhzbXpXMjR3VEZxZ25MWmVXd2FnZUZnWXFWNzBGUHJKM3lwcFVyU1ViOVZTSVhPZndqMGNKZw?oc=5erc-ingolstadt": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVloydTFNQnVuRjRsWEcyZk1nbUh1VzdJUFc4STRGemNKU1dWWUNWX3NhNVJSbGtmbTBsOElEZWpWcGtON3FXNWhkYlUxc3NHT2NCNGl1MHhqODJUeDVkTEJXOHJCbVJEdTNYUlZTdklVU0VwZ2FqbS1lUHFYTUhkWlRpa0x5cWw0akNGV0lKdFFkZC1TWTJIT0c2S3ZrekFnbE04VmNCRG1oNGR4RElsTmFUTVY1MFM0MFJUM0dvSFJ6LUF4UFVJallUdjhra1ZPZkVRSWdEZXRWUQ?oc=5": 1797879368.565169,
 "n:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYUhMRkxPOEpId2pNTWVSZTVKY1FJd1N0YWJMSFNNMERac3Itd2h3Q21YUG1TYkRMWUQtVndPTVpHTXpJdzFubG95b24zTElZa3p2cGhHQXd6c2dtb0RZOUN0ZWxCSVFTSVltMjh5UXFrMnB3aGN2cll4MUdCV2JXcHhaejFONzV5RkdSdW55bmdFSVdqZ0lpOUtKUVdOaFRocHYzaVdIVW5rY0lMZGdrYnNzLXpJeEFSMkZoMUhzV2dIUHJYOXh2V1RLSEZrekNHV0s4WTlkakh4UQ?oc=5fehervar-av19": 1798488117.489643,
 "n:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYUhMRkxPOEpId2pNTWVSZTVKY1FJd1N0YWJMSFNNMERac3Itd2h3Q21YUG1TYkRMWUQtVndPTVpHTXpJdzFubG95b24zTElZa3p2cGhHQXd6c2dtb0RZOUN0ZWxCSVFTSVltMjh5UXFrMnB3aGN2cll4MUdCV2JXcHhaejFONzV5RkdSdW55bmdFSVdqZ0lpOUtKUVdOaFRocHYzaVdIVW5rY0lMZGdrYnNzLXpJeEFSMkZoMUhzV2dIUHJYOXh2V1RLSEZrekNHV0s4WTlkakh4UQ?oc=5graz99ers": 1798384738.336584,
@@ -25179,6 +25153,9 @@
 "n:https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZGxuNlVuNXA5WlFFSEZkSVVNM1prVDNKcklackt3NFRkXzF3STdVYWRzakx0WFpVQjRYZ3A2TkJLd2UzWF93Y2lNZnlPeEs4MXlUWEFUR3EwNEp3MEtlbC1Dd3B5NlJLVkFDWnFvczdkdm5OMkNIR0VETFQzU0Nyb0RVSUxUN3BhaDJMNXF3NDlvLThLRkgtOWVUcS0zYzRkNXlxQWV3cURLU013aDYtZEtZV3dNUXQxeDYwYlo4ZWNZT3NsNHktNjNjLWZzRkx2VG8xdm8xeGhSTVlsLTVjdmRxY2xTUnJDdlBhWmZRVFg?oc=5": 1797784883.775599,
 "n:https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbER6aERfT0h5Mm16VkNwVmNOZ0R6bzdmc1hwMzhuRkFmYjJXcFJHclZkMmI0OHVrUlR0TjZkRFJGelp4enctc2R2bDZnTnhZRzdDWndHbDFnSHJkalZCNzhqUTZPOGNmY0gwa1FsVHBfYzZFcGVZS1hQQVR6NWZweUdnY0FQYmRJRWMxNUJ1QzIxczhPbjJPeE5UNUJtSGxpQWRxX0hkTmZVTVc5YjRIeDZkSFBOX0Vud1FCMEdfLUVQV0xzQkxCZEN0RXJuMHZzcUtUamJOVWM2cXNyalpSdFBGQ1pyQVlwdDY1SDAzbkI?oc=5augsburger-panther": 1798035254.137628,
 "n:https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQnIyTW5yc2swMmZGNXl5Q0tPcWJvNE5MN2RZQkozYThVd3oweUg1ckNzY2dmejZZWVNTYWhBMFhGWThWajNoQUJIdXQ3NVVTTFhIbXUtRWlrOWE4eldlcU9XdXpFalFmUlRyNTlPNlUwS0NyNFVFaFNXWWNzY1FFRFJSVWVHWWpXbWJUdXlPNkRvU2djQXZzY192cEtzR0dJZUZxbXlMU1ZSaG1tUjJOVkpsU2p3N2JNZE9faUYxNzhpZ0RGRUJTdVphV1VKM2o5ejZhdUFqb3VESU9TWUtzZFBxYW1NdHVGSkkzd0lxemFZdw?oc=5": 1798060872.141849,
+"n:https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY2d2UWR3SmsydDBkbG82aEVHb042OTBUT2ZvcHFUTVZrcm5hVkJHUTNkQjl5NEl3YU5BaG5lTlhiNUFDcHpBZkdSYzl6UVNVTkgxRkM3Vnc2WVZaUHJRRE9tZlFoRjMwX3VHZnFRSHFSR1NhV0lsbXFINVFhMHc5MjU3STZRZ1JZQjFBSUxZNERwMDJBWXdNeDQ1MVkyUm1pT3gyQVkzV204cHdoYTM3cm9lc19VMEVybmZIU0NoSnZrUUt5OXBjNElsN0lpclBnSFcxX0JWUHl4YkI2RmRsM1RaV3QxNTNWaEJMRTU3Njlfdw?oc=5": 1798665251.019941,
+"n:https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY2d2UWR3SmsydDBkbG82aEVHb042OTBUT2ZvcHFUTVZrcm5hVkJHUTNkQjl5NEl3YU5BaG5lTlhiNUFDcHpBZkdSYzl6UVNVTkgxRkM3Vnc2WVZaUHJRRE9tZlFoRjMwX3VHZnFRSHFSR1NhV0lsbXFINVFhMHc5MjU3STZRZ1JZQjFBSUxZNERwMDJBWXdNeDQ1MVkyUm1pT3gyQVkzV204cHdoYTM3cm9lc19VMEVybmZIU0NoSnZrUUt5OXBjNElsN0lpclBnSFcxX0JWUHl4YkI2RmRsM1RaV3QxNTNWaEJMRTU3Njlfdw?oc=5ravensburg-towerstars": 1798665251.019941,
+"n:https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY2d2UWR3SmsydDBkbG82aEVHb042OTBUT2ZvcHFUTVZrcm5hVkJHUTNkQjl5NEl3YU5BaG5lTlhiNUFDcHpBZkdSYzl6UVNVTkgxRkM3Vnc2WVZaUHJRRE9tZlFoRjMwX3VHZnFRSHFSR1NhV0lsbXFINVFhMHc5MjU3STZRZ1JZQjFBSUxZNERwMDJBWXdNeDQ1MVkyUm1pT3gyQVkzV204cHdoYTM3cm9lc19VMEVybmZIU0NoSnZrUUt5OXBjNElsN0lpclBnSFcxX0JWUHl4YkI2RmRsM1RaV3QxNTNWaEJMRTU3Njlfdw?oc=5starbulls-rosenheim": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeUJfVTgydmNQTmhwcUE2aFFJSkl5Rkc1dXR6R01tUGpjS2ZyZEI1R0JueHlZTE5ETzBCUWhjbUtPakczRDhlbzI0d1JtVWF5Sk15aHBqR0FELXRjbXhpZEUyczh2Y3RFT01GRFpFQ2RpaXFVWDNPaFV2cTNZSXVFT2tvSEt5bWZ3YkZiLUVobVNCVGE4ZFNfUWczWG1hTjR6UGlJY0VCcDRRa1JHRjNxT2Ria0Z0cEdpengwYTFpZ3ZRVmhRRW1aZnl2eldSS3EwZmxHRUZGWXBrZTV6UnhWN2l3VTNiR1JwSnJvUHFLN0RHdw?oc=5toronto-maple-leafs": 1798399429.546809,
 "n:https://news.google.com/rss/articles/CBMi8gFBVV95cUxOT0NrSVZ5cjROQ0lsNW1nYXMwSVc5TXN0Tkk5UDRsaW1oSzVwclV2dGR2ZVpmTUJyMWNhRmJ2cmZuM0hKQzFWcDQzTWFFX1RjYi04b3BzUEN5Y3dFNmx2NXhxTmNiTVRYWXJUc212UWlmanFGTm1oZGJHemd5TUV6X2cxWU9QcmxNd216NmU3dFFXNG92cGFjdmpvdnZCMHZGdzl5NlhFamlqSXBfTWdGZTJBeU1ILWVGMDVRbks3TXdNV0pKZVpXMlVsWXpFV1VJb0JYRG5ob2FITUNFamFMb0piUUx1cHJ0eWxIQVRMT2J6d9IB9wFBVV95cUxOSk1oR3MtYUR1TlowRkpXblVxQ2Q2blV0ckVrcXFrUGlQeElBQ2hjSmdNTi1weHVDeHprZF9LSVNCc253eTE1MXJrR2dheUI3X2dxV2pmbXk2c0RuaTJlemVROHdUV2lxbENPZWRSbFBRTFZiSnNNX3prUGdHWlU4a1EtdUJxdlRYSmV2bUhfeEZiSUl2S0swU0hDdmlHR1JiRW1RMnJ2TF83aGV4VU5KcXk1eUVmUGstSXlLVWJwWlRWd29FTFZtcmpQcERnQnZidE0zWnc3V3RGWmFYMHFEbkFIejNMOXd4bXd6QVVUbzJGZHFlVE5j?oc=5new-jersey-devils": 1797959205.550985,
 "n:https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZUlNVDNUMG9VZVVsQVJkNGhwX29qaWh6WDBwWG1uQk5GUHN1MUMxZHl4UEo2SkdyeWtJQkQ2UktYeDVLNDF2Y3BFanJUWWNELU15MGFDRGJxWG9MS25qRkRZLTBjMzVDbDJZZ0ZKSEV3emVUUTJzYUQtWnlRalZZVjRlOVNBOGJMNGVCWmFTeWUzMEpNRWZyY21fWDFFMkYyc0IyeDIwREI5VV94VnBjLURsVVltY0lVdVFhbzJyZGxScXFTZmVhMzJVeU9qaWd6TDBfYW43bk1EblpRemxsbjFiUVpIMi13OHI4ekhsS3N1QQ?oc=5eispiraten-crimmitschau": 1797908892.50581,
@@ -25451,6 +25428,7 @@
 "n:https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxdm9QZlg5TndfMTVLRHJneXc1N1NhcEpPTlM0SDZGYW9NTkNLRzZKeDhJYkFnb1NpNHEtQk02SG1WMnRhUVlwQjl4M0VKdkhfb0NaRG4zdm5ZT1E?oc=5san-jose-sharks": 1798618028.376892,
 "n:https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xbERRQWhwR3BjTUptUUV1LThxRFRtVW9oaEN1Sl9Tb3dhOFpGSmk0cWxkV0UwRktCUnNuQzdjTVdnSXo3dHRxX3N2clF5MmpyalBXTGZVeTE?oc=5": 1797798423.2412,
 "n:https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xbERRQWhwR3BjTUptUUV1LThxRFRtVW9oaEN1Sl9Tb3dhOFpGSmk0cWxkV0UwRktCUnNuQzdjTVdnSXo3dHRxX3N2clF5MmpyalBXTGZVeTE?oc=5duesseldorfer-eg": 1797862663.786865,
+"n:https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xbERRQWhwR3BjTUptUUV1LThxRFRtVW9oaEN1Sl9Tb3dhOFpGSmk0cWxkV0UwRktCUnNuQzdjTVdnSXo3dHRxX3N2clF5MmpyalBXTGZVeTE?oc=5ravensburg-towerstars": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xbERRQWhwR3BjTUptUUV1LThxRFRtVW9oaEN1Sl9Tb3dhOFpGSmk0cWxkV0UwRktCUnNuQzdjTVdnSXo3dHRxX3N2clF5MmpyalBXTGZVeTE?oc=5starbulls-rosenheim": 1798300861.3355,
 "n:https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNLTR2UWs4YTRtUml3Z0czeERoWVprcnFSeVJGcl9VMjNwQnB6NndGdUlNRmV4VDJLcEEwM0dOMF9UYjJ5M1JRNkNqSUlDdlJseU94N1NOcGU?oc=5graz99ers": 1798262843.190352,
 "n:https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNLTR2UWs4YTRtUml3Z0czeERoWVprcnFSeVJGcl9VMjNwQnB6NndGdUlNRmV4VDJLcEEwM0dOMF9UYjJ5M1JRNkNqSUlDdlJseU94N1NOcGU?oc=5hcb-suedtirol": 1798261821.884811,
@@ -25550,6 +25528,7 @@
 "n:https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BMFU5WUpOR2F3UTladm9rNWlQckk0czlfYmMwRmZzRXdINXd5ZkZMMWU5MG4yeUtrd0FfaUN3dFl2WGw0eHBuaGl2NWsyMmE5Uzg3R0lvX2gwM2g5aVVUcw?oc=5philadelphia-flyers": 1797870537.080629,
 "n:https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NSno4UkdSVHQ0Uy0yTm9ZYzQtU1g0MFY5UlRKVTc3R3ZBRXk0SVdoX0dxeElVbUVXRjItWHhQWFRSQ2dHOGdqYkJZM0stUENBYzFOazJReklJam5tOUFSWg?oc=5dallas-stars": 1797995146.935069,
 "n:https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QN0EwTzhaZTBNalRFU3FtYmc4NzhiSTJnNzUyUGdxSmZXbUticERpVlZxV2JQRzhNV2piRVd4NzRGWU41ZXRzSnc0UHlHdTRSVE9YQ0tTd0dWdVBCLVdiVw?oc=5winnipeg-jets": 1797877439.011082,
+"n:https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZMng1NTBrM21SSGd1OEpIMEpEWmRTZ1JZYWFHQVFKaVNfNXhEeUdrSDJQVllIWnNWMkVXM3c2dU9mck4zc0hYMDRoYkYwQXZiYklSaFU4YlFKMnRVSDlPaQ?oc=5tampa-bay-lightning": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aX3E3MHB5bDA1UzJ0Tk9GdXlXZHc4VEd5eHByemhPeGZFV294b0xLTW45amRYZzFaSEFkNE11bzNIWExZTHVQbG90THpMb3Yzenl5NEFTQWVFYV9LLWllNA?oc=5anaheim-ducks": 1798336895.097992,
 "n:https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kTXBsTnc3OVlGN2IyNXRTbzVGdy16NWtyeUJEUkkxbnpGTjR6UjBndXdodkZxc2NGRkFfZXM0REVHbUprV3VJVnpJVFNGa3dvckhiQ2UzZVRJVU1LSTRqcA?oc=5edmonton-oilers": 1797870537.080629,
 "n:https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rajVxVnUzcDRxOTJsYnNBSnFGSFYtWnhoUldMSXF1bVVWbTFRR3hHUWZsVHFCcnlyYnZYdmc0UkR6OUdQNThkWnJvME9wWGROQlpvZFU1RVRVcDhLX1VKeA?oc=5ehc-arosa": 1798485156.801271,
@@ -25664,6 +25643,7 @@
 "n:https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sM3BpSlQ5SFhuajhYaTdUbGZzbmJoYlVhazZoZjVyQU9uY2FEcGpVZ2J6Y0hIT2JYeEY2SHlZRDFaQmU0WGZpLXNVZHcwU19Fa0JGOTdRSHp2S0dlaWhsQzdpX1M?oc=5los-angeles-kings": 1797790486.375465,
 "n:https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFb0VpdFgtMTJRdklxNGkyY1VqQndiRDVodzRNLXJEYVB3M3VlQTRiRFhFUml2RmtySkhtbjRzOTNMcjk0QUhGR05BT0xrakl6YVpuRHItdEpkaThEWktxdkp1M2s?oc=5": 1797804173.987338,
 "n:https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKVXgtOWVvTnBXV21jQzN6NjgxU3VrVjJ4M2h4ajU0WjBHeER6VFY5OVp3ejRYV280LWIyUGVFWDB1cXR0SUFCTTVzRDV5NF9iUDI5RXl2WGw5T0lnLTNsNXl0M1E?oc=5sc-bern": 1798149602.240115,
+"n:https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMNldYWVhjZkpBV3lzMXhXbndMOFFxakxKT3RxYVpRaW5DaG5rcm9uU3E5SDgwSUtPaXVLMnlkekhKRnotbXdfZnFVWlVneFg5ZE9tM2RUakVUUHZGUjdadk5kdFc?oc=5colorado-avalanche": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMiZkFVX3lxTE00OXJfd3l5NDZYX0ZoZEdnQ19mMGdNWW9CUzdSZlJURlNEdVdoRDdCamNrWDZkNThDT2FiZDRFUGVhUk8tdE0xWXJMS3pwbC1qcnk3Ymk3c3k2SC04LWNFcFlPc2Vudw?oc=5hk-olimpija-ljubljana": 1797952378.202492,
 "n:https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CVXV2eGdiZkp3TWRQNks5U0JjZlg4RHNwREZkY0d3a2FUeGdRblpxMjRfdzgtalhMOGtJNkY3c1ozdFN5LWNFUlVkdnl5WXNTVG5Gd25weDFzaDRvVkNtbWUzMF92dw?oc=5st-louis-blues": 1798066850.50338,
 "n:https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mRVFhS2RIYjNzMlVHajNySkprMV9pU25Ucmg4SERBc1NOVHUxTjdmUURHbXpaZ2RLUkdVR0U0Zm1CTzJUWDFtU19YcTZETTIwYkNONkpiSDBSaVpvNndTXzlSckh6Zw?oc=5calgary-flames": 1798485156.801271,
@@ -25698,6 +25678,7 @@
 "n:https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYUQxV0psNTA3VUZOU3REanB6OHhDd0pzRUkwdW95NlZ0T1RDaXFfS3ZMWHF2QzhpVWVHUnZfZEFoZFJfMzRDenhQSUhjQTRBbE51YVI3TTNnRWNWbWhobWJRd2JGYjJrSmlmbmJyU1V4Z1NXcEdpb1lSZGVqcnFmMGl5clIxRmJFalZncVNXUDdvV2paYU4xV0tWMndrNUR2aWNPR1U1RUM4bm50WkFRYVNGVDBoVktoQlBpTmNDSFM4YWJZYmpLVzgtcFFvRjMyZXotTHBLODVIbkRFNnhDNlExY3NMSGhvY1p5ZXBfcWxCQkxtQ3lEdGdmcXloQQ?oc=5calgary-flames": 1798150659.970631,
 "n:https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYldLU05TZ1o0RFlqQVB4QUllZmYweVNkUWNScTVEcW1pNmNUWDdtOEUxdmFyZFJ5NU1ZUm9XUkR0MnhpV0dZay1acVhjaWRMQXBCUm12U3lUdXA5NnZjZjVLbDhPMEs5MWlnZnNWNlhUY045aW9zYWFFVWN6T3RnVTg1dEZrRFVWX1VKYUVoLV9UeGJKUE9uaERPUnV1cUZOUVpiU1Z0bjRmUndCQnJuSlV3V20zVFpXUDFEVEl1Sk1BZjJDY0MzeGJkVzd0ZUFYTnNLb3BxOVdITDVSRzE1UGNhX3F4aGtwbmQyQk9ZemQzR2poc0lLbUloZzhpQQ?oc=5": 1797819126.40185,
 "n:https://news.google.com/rss/articles/CBMi_gFBVV95cUxQM0pzWDdOYldkRUk2SzdIWmV6andBMmVteWlIMHB6VFkzWjJyVTM0cWdYcVBTd0ZMbm9BakdIbWpNY0hxZ3FkUHVrNmlOeGpOckE0VlNjX0E5UXZ5QmhzOHU0T0VmalpLSUJreHNfY2lIYVNLNXMybTk2RWhYU1U2NzNvaUdTVDBVcWNEQmZhbG9hZGlpUWx3ak53VHNTcGdiOUhJTU1oZ0NtaG9scExrQU83ei1WSFNrQl9WakdiNm9VNlcyd2RnR1ZFem5aYUdGdHNYbzNZb1lvd1VmeDhXbE5zTjlUa1Y4VUhsbU0tdTRuQVFfOEd5LVpZbGNJQQ?oc=5columbus-blue-jackets": 1798655300.529896,
+"n:https://news.google.com/rss/articles/CBMi_gFBVV95cUxQN0VicDFvUXd3dkIxQU5WWWJqV3Z4VDFJODJIRk1EMmpiVmhIbms4aVI4OHpsaUdqWXhkQ3B2LThUNHhqVmFOV0xRUnhWLThLR2VFaFNGUHk0bGNqR0cwZDBZNGxFNGVETGtyUE8zcVRuUGdnOFJMVTR2LW1vMXJWRFA2YXBtY1JCUEhPbHdrbm5aRXRoTWtzX1FlbW8tMTN1bVI0S0plQTY0OTJoMmJRMmhicm5LM214cUV5LTFVOU9jdktQVEFIby1DU3dfZS15MDdQWWZ3UFJzZkN6SkIzUVhBSjdndXVKYl90RHlFSkJNYmVxZmxBa2JtZlRHQQ?oc=5eispiraten-crimmitschau": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVUlwQkZnd2JRSUFoZEp1T3BNX1pFMVFNTEttMk1BR0RXWVhsaWUwcXFLbV9aQUNVUkxnYk9mWXpaaU50T1lwSk9MdDdhMktiT1ZDXzl3dk40dHJBR0ptcG83MTFfTDNhNjJ3VUREc2RMVlJrY3cybWthb3dzNlpfLThxZXJkbks2TGF5WTZMOTZKZUFMalRncDdpUG5lUms0b3ZKUmpPR0hIX3F3ZklSdkxaYjJhdmtrNlI3LUVxWnZXY3Yta3c3S1FRNFZjTXJlMlhoaUFTRG10UEVCM0hKZlV1M1doRm5ZLUNJNmh3enNsck9yeF9kTUpVWXBFS1k?oc=5": 1798219941.606044,
 "n:https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVUlwQkZnd2JRSUFoZEp1T3BNX1pFMVFNTEttMk1BR0RXWVhsaWUwcXFLbV9aQUNVUkxnYk9mWXpaaU50T1lwSk9MdDdhMktiT1ZDXzl3dk40dHJBR0ptcG83MTFfTDNhNjJ3VUREc2RMVlJrY3cybWthb3dzNlpfLThxZXJkbks2TGF5WTZMOTZKZUFMalRncDdpUG5lUms0b3ZKUmpPR0hIX3F3ZklSdkxaYjJhdmtrNlI3LUVxWnZXY3Yta3c3S1FRNFZjTXJlMlhoaUFTRG10UEVCM0hKZlV1M1doRm5ZLUNJNmh3enNsck9yeF9kTUpVWXBFS1k?oc=5ehc-red-bull-muenchen": 1798283272.699077,
 "n:https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVUlwQkZnd2JRSUFoZEp1T3BNX1pFMVFNTEttMk1BR0RXWVhsaWUwcXFLbV9aQUNVUkxnYk9mWXpaaU50T1lwSk9MdDdhMktiT1ZDXzl3dk40dHJBR0ptcG83MTFfTDNhNjJ3VUREc2RMVlJrY3cybWthb3dzNlpfLThxZXJkbks2TGF5WTZMOTZKZUFMalRncDdpUG5lUms0b3ZKUmpPR0hIX3F3ZklSdkxaYjJhdmtrNlI3LUVxWnZXY3Yta3c3S1FRNFZjTXJlMlhoaUFTRG10UEVCM0hKZlV1M1doRm5ZLUNJNmh3enNsck9yeF9kTUpVWXBFS1k?oc=5eisbaeren-berlin": 1798287108.471337,
@@ -25716,6 +25697,7 @@
 "n:https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdWY4MDQ3MWNiTmhkcEhhTzBLSEVRUGtfSXVQSXFQZXloa0xEM2cwbVI3WENPLVdsYmZlLWY5N0tMcDFjODNYZV9JMldlcjM1UUtneEFIaHU3UXJJTERiM3p6OXBBemZTYnNRUDB3RjF1aW9IZHlacFpDSUFUMHdYMEkxcHpZZDVielo5Q05mTEVCbkVVSjI1SnU0U0Q2aV9fSklnZ2dTQVBGUGd3YzV4dWF0a1I1RXZuc243SkN4UVBUUVktb2xKRmo1OXRoclZEdDZwa1IyMGdfd2lJZ1lvSHZOYkFPNEdTTGZjRnB1eHBpTjZCZHNRcHpnQ1RnVVE?oc=5st-louis-blues": 1798514462.328781,
 "n:https://news.google.com/rss/articles/CBMi_wFBVV95cUxPS0Q2NXF5V25kbDM5aWhjM2ZWQ0tDQzctcHlTUWpzdGNBYTZTYmhRbEhJVDlMdi1LYlF1WU9wcjQ4am9IanJjMkswTkRYNUpPVFhkZ2k5SUVHNHlsZzBhd1pUc1A5a29GR3UtaGhKTnd3akRUaFRXWU5UTVQxb3JjU3ZTUWtycjdqc3RLcUtCY0tQX0l0YmpCRVpnUDJBUEUwSDFXWlp5NHVjdkVKTUYzV1BnUjFacEdvWFkxZmhDLUFCc2VBQmtacVVLWnpWdmE5eTJFS1lKelpnNDVQUzZTc2h6bTNyODVQY3gtZXpERUc5c3FaVElUTmdPMS0xRlE?oc=5blue-devils-weiden": 1798575310.586918,
 "n:https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWXFsODlReUVmMWNQY2F2SHhzV1NJdTVuellIYldCdWRRaS1hMVVmNThUTFJzd0VOcDlBa2hMOGpOMmVUM3V5WTRRRF9HSkZ6bHRrR2h5TjYtaUlTTWl5WHhUUEtROUV0RWVFbVlhNWdXVmQyUmFQQ3dNYlZGOTRqYldSLU9iZ0tFSzRLSXYwbjFsNHhXTzZPU1paM3p2UkNjN0pnSkZ4QVF2R1ZLcGZLUmtwZm9OckcteWNJckI4WnQ2cmVuOVVIcEs3RUc4ZXFBZXNuMnNmT0VOY2I4dzZWRkpYdEZKTjh2M0pubW5RQy1rM1FBTUs1bmtyVkQyWkE?oc=5ottawa-senators": 1797880289.034433,
+"n:https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdnRxazg2dlFVQ3Z4NTB0RUNNWTJCcW5aYUpuRzZXNTZsSVpiMVdFYWRRaE1NdzBkQkNpUFZKV1RDRU5KV2RPWWhvUkVlenVKSmI5STJnMFlrbkJpNU1HNkJKOWNBRjlHcFpwWnVsY1hZTDdLcUdmQUFtdTVOdk1SSVZ2cHk1LW5sVDBOd0dxeEMzdGJYbkZLanpYYXlIS2MzSzVPS3R6V1lERUVFYjFhU2dCTEFkU3JuYTZxdnl1eDg3cUY1WVNYRktoSHAyVTliQVFvLVBIY3ZQRlRJOG5Vell2eVIwTXhCUlZvcWR5clR0d1BkT0VDbDhGVld2OGM?oc=5utah-mammoth": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMi_wFBVV95cUxQT3FSMF9JMHVJTmxpSVlFZjZpbENfSFNXZGtBa0JkcHVtaVk0QzNzNWE4Z1pIemxNVE9NdGpEYV9sc05XbFp5b1drVFoyT05fbm1zY19qVC1FN0ZwYzkzb0tJUTJmWElQNHNRdFFkSVZSbXAyeEJpUGtsc0pyc1dRWUJZZEpEOVFGSDhGOG1tZExrQjZpdVZsdllYS1pUR1BWZVBUNl9BdHBvOFBSaGhiQnl4ejd2bUJ2NmVMNFB3UUtHdjdTcHlpM0U3Ul9kWXVFUVlqUWk2UmRkcEl1b3NBaURzNjRUcllUX196Y3pLRS1UbHV6RXUxNXNXcWQ5TzA?oc=5anaheim-ducks": 1797834419.098897,
 "n:https://news.google.com/rss/articles/CBMi_wFBVV95cUxQT3FSMF9JMHVJTmxpSVlFZjZpbENfSFNXZGtBa0JkcHVtaVk0QzNzNWE4Z1pIemxNVE9NdGpEYV9sc05XbFp5b1drVFoyT05fbm1zY19qVC1FN0ZwYzkzb0tJUTJmWElQNHNRdFFkSVZSbXAyeEJpUGtsc0pyc1dRWUJZZEpEOVFGSDhGOG1tZExrQjZpdVZsdllYS1pUR1BWZVBUNl9BdHBvOFBSaGhiQnl4ejd2bUJ2NmVMNFB3UUtHdjdTcHlpM0U3Ul9kWXVFUVlqUWk2UmRkcEl1b3NBaURzNjRUcllUX196Y3pLRS1UbHV6RXUxNXNXcWQ5TzA?oc=5edmonton-oilers": 1797829478.987657,
 "n:https://news.google.com/rss/articles/CBMi_wJBVV95cUxOR29fcjV4VGZBWnlReEZxRzdfTFhqR3VRNl9ndGttZ204aExremlMa3VUemE4TVNHTl9vSGZUOWRidTZsQW5rS0RtR2hnSmRGeGZkc3RtMDBDY245ZWlKNWxzZnhHNnZoVThjNmh6SlY2R1IyMzl6cF9KbGF0OEU1Tk9MZ2RHVWdCZ1ROZy1qMkd5ajIxVEFJSWVKU2JCREVWTzhyTlZBTVU1MzdMT09HalcwMTB5eTRtaW5BelZjTUVWOUVMRVVRc0xrWDJ0N0kzVmpmSlFMRHA4WlpycWxfLVJGbV84dE80NVFnX3BKbTNFbFdDbmkyYzNLMnc0a3VGc0ttUUZVbXF0ZWtkZHNtN3B6N3M1R0I0a24tcU5EY0gzMUZhcDVpSW9lSDVaR1lwWklKeEFCM3NlU1E1cE5tdGdremtKVjFjZXp1MHdfUHFBREJaeElLN2pjNUg4RXkzZTRiZXBrdmIyMXlFdkxLZXZlOUdFbkl4N1pTOWhXaw?oc=5straubing-tigers": 1798534856.496208,
@@ -26068,6 +26050,7 @@
 "n:https://news.google.com/rss/articles/CBMic0FVX3lxTE9vX2FkZDR2WnVEbHNqeTkzNm1xMFRWd1hERlZuVm95emluZ1dNcnc2dHBwek5xNzlKNFZmYlNqUUpvblotX2J1eFhrMHdLSERvbHVNLVByR2djcW03b2l4SUt6NjllN19jMnVNLWh0S0JQbVk?oc=5": 1797902964.69919,
 "n:https://news.google.com/rss/articles/CBMic0FVX3lxTE9vX2FkZDR2WnVEbHNqeTkzNm1xMFRWd1hERlZuVm95emluZ1dNcnc2dHBwek5xNzlKNFZmYlNqUUpvblotX2J1eFhrMHdLSERvbHVNLVByR2djcW03b2l4SUt6NjllN19jMnVNLWh0S0JQbVk?oc=5washington-capitals": 1797895089.565962,
 "n:https://news.google.com/rss/articles/CBMic0FVX3lxTE9wYUNQUUx5XzU5alk0bV9JbWRvdE5OY2M2aVhsUHROTXh3a19peGdKNDhEd2RyejJuRVQ0TzZkZ1ZaSUVlUTN1S09lTnpzWHlUMTJGaW9VLW1wRG55a3ZxZnl2TkNPNEVkX0l3a2lvbVRkY1E?oc=5minnesota-wild": 1798308786.9991,
+"n:https://news.google.com/rss/articles/CBMic0FVX3lxTE9zVzF2ckxCTThMQzdSdWNMTlFlWWFHa3h0YlBrN2NSbzRYSURrOW5yOTd1Mk5aelN6dXhXWGhQR0x3LXlSdXZjczBjVGw4ZkZ3SzA5SVZndkVHMFo2VHBiT1gzTWtkYjdBWXB0MGZWeTlobFE?oc=5dallas-stars": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMic0FVX3lxTFA3U1cxSnJfYWVwZEJlTXFLRExsMDZuMFV2OTlJbncyWk8wdm9xQzVPMkhCbmt5RWZpQkhoS0xNZmo1VlM4ZlZrdjJkR2c2WGhZa3ZPSUtjSUxqbXFyb1lVbE5KLV95Rm9ra3BnYXZDbWtIV1U?oc=5gck-lions": 1798031149.576055,
 "n:https://news.google.com/rss/articles/CBMic0FVX3lxTFB0clY1SE1zMGlfLVZ0Tk8wV3pXWDNnS093RGp5aWJ6dWFUeXVFcGtuVE1tSVB1amNzY1NvSU1ZaTNSRkNiU2g0Vk45a0tZeUtHNG9adGxRaEZmQVpqVXBkQ3Z3amZmYlViU3hkY0Z5aW12ZWM?oc=5": 1797961252.556935,
 "n:https://news.google.com/rss/articles/CBMic0FVX3lxTFB0clY1SE1zMGlfLVZ0Tk8wV3pXWDNnS093RGp5aWJ6dWFUeXVFcGtuVE1tSVB1amNzY1NvSU1ZaTNSRkNiU2g0Vk45a0tZeUtHNG9adGxRaEZmQVpqVXBkQ3Z3amZmYlViU3hkY0Z5aW12ZWM?oc=5eisbaeren-regensburg": 1797977693.700568,
@@ -26099,6 +26082,7 @@
 "n:https://news.google.com/rss/articles/CBMicEFVX3lxTE1JVThjNnFLUTlvRFg1ZzVlMm5FN2ZNWHdOdUdWYXVsU2ltNzgxOFVWZHVIYmRuZ2xlOXBsWTUxcGdzMktqdE9JT201T0hhYXVwV2hQNm1rSy05M25HSGJYdVZiMjIyZ0FOZE9rVUNQdnk?oc=5": 1798149602.240115,
 "n:https://news.google.com/rss/articles/CBMicEFVX3lxTE1JVThjNnFLUTlvRFg1ZzVlMm5FN2ZNWHdOdUdWYXVsU2ltNzgxOFVWZHVIYmRuZ2xlOXBsWTUxcGdzMktqdE9JT201T0hhYXVwV2hQNm1rSy05M25HSGJYdVZiMjIyZ0FOZE9rVUNQdnk?oc=5carolina-hurricanes": 1798106474.585321,
 "n:https://news.google.com/rss/articles/CBMicEFVX3lxTE1JVThjNnFLUTlvRFg1ZzVlMm5FN2ZNWHdOdUdWYXVsU2ltNzgxOFVWZHVIYmRuZ2xlOXBsWTUxcGdzMktqdE9JT201T0hhYXVwV2hQNm1rSy05M25HSGJYdVZiMjIyZ0FOZE9rVUNQdnk?oc=5pittsburgh-penguins": 1798110358.73953,
+"n:https://news.google.com/rss/articles/CBMicEFVX3lxTE1Md3drZlhzWkY0UTFrTHdDMDl5YTBuTmM2U3NwRFZTc3VNNDg4bDFBNkJ3bXF5aEItaS1xdnE4bG5Idk1Qeml3TVZYYjI5ekl2ai0wT1JvX2diaUd0M2RSM1JvOEpLN0ZmVjVQcERaLUc?oc=5washington-capitals": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMicEFVX3lxTE1NMWVjX3Z2MFVDdmdmMmtvV0RTUzAzY3ZPZVhydTktSXVaTjI1dzNRcG42WXBLZFJIamROQTFENkxIbHpxQ2dMcExoMlNrWGNUX0FEUF8wTHlFZUl6N0hTUkI1TGhQcjJ5dXg1d1Q3R20?oc=5anaheim-ducks": 1798635690.27622,
 "n:https://news.google.com/rss/articles/CBMicEFVX3lxTE1hNGtQTHJRTVNCeGZkWGl6RENTMUEyUy1YTTR5eEtfN3dVSUdMVnIzV1k0N0Jzb2RGblJFRVpMYmRDUXY0U292STdRNU11WjFrWWtiY2RYcXB1aUZXSkhHc09vMEJpMTZ4RGc2a1dBT1c?oc=5vegas-golden-knights": 1798603727.377893,
 "n:https://news.google.com/rss/articles/CBMicEFVX3lxTE1kdFZiTXdqeXo5THc0YWlxX1BCQTd6OUdjZjc5eHEzdkZqUHVDNEJUZTQ2SFk3aDJMckloM2M2UDN6eFNWSXFYd2ZQbWdNYXZZZGxQZGxlajdDNU05RkNMeFNkWFhTMk1MNXdUQmhMdFA?oc=5new-jersey-devils": 1798614149.447445,
@@ -26339,6 +26323,7 @@
 "n:https://news.google.com/rss/articles/CBMickFVX3lxTFBza2h0QnZ4Q2pGYXFGemxGbzkwQlhrX1NWTmxpam4zRDBjeGhyUkVxQnJHVXBlOTNTa1RoM3ZkNUgzSmVQekU0NHlrSUtZYVdXdHhDVkhGeTY5NDMyYVBicG9DZVlGMmtFNXo2NmVyUy13QQ?oc=5ehc-olten": 1798517367.706785,
 "n:https://news.google.com/rss/articles/CBMid0FVX3lxTE04d2RVN3IwTUxwRnFuMDZ2UXg0cGx1MkVBWXFSYkl3alM0MkFMb1Z4WWd1eUtCOUZ1WUF4SlduTVROZU43bEhOaXZxY1NZYjNDNTExR01qNmZuN2t2UFppT2ROLTQtS1dWaUFQT3ltY2I1bmxFd1g4?oc=5florida-panthers": 1797923332.313962,
 "n:https://news.google.com/rss/articles/CBMid0FVX3lxTE04d2RVN3IwTUxwRnFuMDZ2UXg0cGx1MkVBWXFSYkl3alM0MkFMb1Z4WWd1eUtCOUZ1WUF4SlduTVROZU43bEhOaXZxY1NZYjNDNTExR01qNmZuN2t2UFppT2ROLTQtS1dWaUFQT3ltY2I1bmxFd1g4?oc=5st-louis-blues": 1797923332.313962,
+"n:https://news.google.com/rss/articles/CBMid0FVX3lxTE11bVdSZTF5TFBDX1R1LWNfUTFVVmJZR2I0VTRfUmZkTUNhRTlFc1JGUExBNmJpbWZJLXEwa0JiUElZX0VBRUpzN1l1QmNIQXNKUG5rX0NvQ05md3dqWWFHX0JKUWZCNVRuNzJLZHUtcVJQeDZybGZJ?oc=5ec-vsv": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMid0FVX3lxTE12NDJnQUVFNlBLUW9iZUVyWXMxcm03LVdxN3ZUMHBfRXpZaXhqREJiLXIzUGdWS0pJQ1pJbFJlNUZjU1VGWTBoUTBMbC1VbVRlN1d1bThsZWFqLWVZV09XR0J2UmtwV1hBUU1KZlAyU2J2S0I3Ukhn?oc=5buffalo-sabres": 1797790486.375465,
 "n:https://news.google.com/rss/articles/CBMid0FVX3lxTE14NENBMlREMkxrMzVzM3N2cm1hUlZBUkFGRHprcUQwN25UcDdnM2xLbmY3c1lrQ3hValVIX1Jyd2JsVmxoWnFVZnMtd1VCckR4alE5Tm9NeEpyNzNUM2dZeFJqSzc5WE1aTGRNaWFKVDVaTm9LcWQw?oc=5los-angeles-kings": 1798531887.193056,
 "n:https://news.google.com/rss/articles/CBMid0FVX3lxTE1RVGIxczNSSDVZYTQ4Wjd4YXZLbDFIZjJ3d2RBUXBYNjhKdTF1QUpyemZSWmxsWm5KcmFaUEFOSzVWaUdIYkI4S2lhdFd1MFR1RllKRVhJRHlROTl6VFZfRXJRMXRHdGx6QmpYYjd6M3FZSlVrdE9v?oc=5utah-mammoth": 1798341780.602172,
@@ -26662,6 +26647,9 @@
 "n:https://news.google.com/rss/articles/CBMieEFVX3lxTE1PYTIzalZrSFNxSDNfdW80MG5PbFV0clh5eXJ2d2JmY3Bxc2JqUUdwTlRMVzZFRDJJLTdXYi1WUGNRZ0x3NmNZMmxMRmNzR3F2VHJlNDQwWjZjYVYyX09OdGpWZFB5c1NOajdiNWgyLV95UzRCaFBXYQ?oc=5ottawa-senators": 1797790486.375465,
 "n:https://news.google.com/rss/articles/CBMieEFVX3lxTE1RV3NxU0VPdkczMEVMa3U3NWtmczRHOFZZTnI3SF9rSEpQQ1NHRXc2SWM1U2MwcEFqUDNzZERUQkJyeHJlWHdIa3hhb2wtQ3VuNGRxVmFiemwwdjlqVDlTeU9rTUZrZ0VGQ0tBMGNhajB3RlhNckUyWg?oc=5nashville-predators": 1798351587.935957,
 "n:https://news.google.com/rss/articles/CBMieEFVX3lxTE1TTmc4TFlEcU15ZlJKdmR0QXg1cTZmYnZIU1F1dEpGbHlUSUF4WS16VEJLY3FFTFdZb3hxN2VPY3VWeDFITThpSG9fMUFZUWZRZE44YmRKbUEwR2psU1Yxcy1JbGota0xLamM4aWN4UEx3M0JlZ0tmLQ?oc=5": 1798505631.198069,
+"n:https://news.google.com/rss/articles/CBMieEFVX3lxTE1hTlREanFKeFQ5Y1k5S0o4RV9GRm96cmJlbkg1eDliMnJmSlNGV21Pd1ViU0FNVGFfNkE5dGFXUU1mQkFsZ1FWWDFweEhoaW5XUFo2UUl4WWdFbllIUFFZbmpBUGNxeDVnUlB3ZVBZdWV6WHYyVFBKUg?oc=5chicago-blackhawks": 1798665251.019941,
+"n:https://news.google.com/rss/articles/CBMieEFVX3lxTE1hTlREanFKeFQ5Y1k5S0o4RV9GRm96cmJlbkg1eDliMnJmSlNGV21Pd1ViU0FNVGFfNkE5dGFXUU1mQkFsZ1FWWDFweEhoaW5XUFo2UUl4WWdFbllIUFFZbmpBUGNxeDVnUlB3ZVBZdWV6WHYyVFBKUg?oc=5st-louis-blues": 1798665251.019941,
+"n:https://news.google.com/rss/articles/CBMieEFVX3lxTE1hTlREanFKeFQ5Y1k5S0o4RV9GRm96cmJlbkg1eDliMnJmSlNGV21Pd1ViU0FNVGFfNkE5dGFXUU1mQkFsZ1FWWDFweEhoaW5XUFo2UUl4WWdFbllIUFFZbmpBUGNxeDVnUlB3ZVBZdWV6WHYyVFBKUg?oc=5vegas-golden-knights": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMieEFVX3lxTE1kTFFwc3lZRUwyNHhMN0p0VjVWbnJkYkI2VDFCamVkTDFxLWZvNEZ5LThrTXUtLXpJc05SSU9jVzIwWmNwTkNkRWRjZ3QxdUNteTloZFhDM0Y3TlpfSW1GOFZRR1FKUUd2YUJrVldtcU1LaHZGRWNReg?oc=5new-jersey-devils": 1798596748.738974,
 "n:https://news.google.com/rss/articles/CBMieEFVX3lxTE1kTFFwc3lZRUwyNHhMN0p0VjVWbnJkYkI2VDFCamVkTDFxLWZvNEZ5LThrTXUtLXpJc05SSU9jVzIwWmNwTkNkRWRjZ3QxdUNteTloZFhDM0Y3TlpfSW1GOFZRR1FKUUd2YUJrVldtcU1LaHZGRWNReg?oc=5utah-mammoth": 1798596748.738974,
 "n:https://news.google.com/rss/articles/CBMieEFVX3lxTE1mZ0thdjRHeGFCSGNOM0lMLVlRcDRDalRTc2l4d09faDVwQ3U2MGx2MzVndzJncHBramZlUVY2RmdJaVIzaXpITzg1dHJVS0tOZFo5YVl4WVRiOU45SlhfVW5ZOXpDVHl2RDY5ajdnbm1vOVhrTUs2Uw?oc=5": 1798480287.294088,
@@ -26911,6 +26899,7 @@
 "n:https://news.google.com/rss/articles/CBMif0FVX3lxTE9YVThtTl9CMEhZektRWWJBSVpMOUwtXzF6dnEwX1Z2OGlnVmZYQVJ6eXNGZzdOOTFVZThEWmZXUzV1YnMxQTlRN25Vc2JfX2lscFN4QlpxTmJ2b1IwQ2FUQTFENk9WcDd5c2Qxb0xlMWk3X1MyNU5RTDVIN3JhS2M?oc=5florida-panthers": 1798341780.602172,
 "n:https://news.google.com/rss/articles/CBMif0FVX3lxTE9YVThtTl9CMEhZektRWWJBSVpMOUwtXzF6dnEwX1Z2OGlnVmZYQVJ6eXNGZzdOOTFVZThEWmZXUzV1YnMxQTlRN25Vc2JfX2lscFN4QlpxTmJ2b1IwQ2FUQTFENk9WcDd5c2Qxb0xlMWk3X1MyNU5RTDVIN3JhS2M?oc=5seattle-kraken": 1798331089.682782,
 "n:https://news.google.com/rss/articles/CBMif0FVX3lxTE9YVThtTl9CMEhZektRWWJBSVpMOUwtXzF6dnEwX1Z2OGlnVmZYQVJ6eXNGZzdOOTFVZThEWmZXUzV1YnMxQTlRN25Vc2JfX2lscFN4QlpxTmJ2b1IwQ2FUQTFENk9WcDd5c2Qxb0xlMWk3X1MyNU5RTDVIN3JhS2M?oc=5tampa-bay-lightning": 1798341780.602172,
+"n:https://news.google.com/rss/articles/CBMif0FVX3lxTE9Yd2tGTnAtR2w3akI1eUlIbU1SOFVrQlRHdXE4Yi1ZTWRCTXJuVUw3djRUeGViSWItY2N6RVFTX1FYdmtGU2NTd3Y3WVIyR3pXUnB2NGxQMFJIUmJSQkNNQ25qTUxyaUg1Vkw4Rjd4OHdhUHNmeVV4d1E2ZE1XY3c?oc=5st-louis-blues": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMif0FVX3lxTE9aaWVzVDIwNy14czhDUUF0ZkFfQnJNWTlqSFUyU2IxZWNGM0FBR09BdnN1cEoyRU82SHVVN25zZU1EUDN5clBMNFNtS2JaVWxYVTFxNTFMVEpKWk5XeUt4ai1ubmliNS1zcDVjU2lKdE1FOFVXdFdsaVp5Qkc4d00?oc=5columbus-blue-jackets": 1798592808.493193,
 "n:https://news.google.com/rss/articles/CBMif0FVX3lxTE9iZDItWHpHNzdtbzlOeGZOVGh5MDgyODlNdDkweFJlSXVwZUVrMFRXeFVlNndlZlBkcXc3aUZaN1hGVVZNTXg0bnk5cG43NWhGQXAwUzhBS05iSml6dUdnUUdhbUxzelppYnF0T1dZZVQtNmZFQ3F5WDdMa0V3OVk?oc=5straubing-tigers": 1797833379.212044,
 "n:https://news.google.com/rss/articles/CBMif0FVX3lxTE9lZHpGMXpZckx0RkgxMWlhaUxhekRxZHppSTRpQ1hrQW9XSkZDUVp0QkhxaGNSbkkwT2RLVWRkYTc1VkFEOUFCSWxaUDFSQXNKMW1Idkw5TFJ6TTk4NWVvTURFaFJGRll5YnFhN0laWmNtLVh1cG11TlVEcldsRWc?oc=5colorado-avalanche": 1798614149.447445,
@@ -27198,6 +27187,7 @@
 "n:https://news.google.com/rss/articles/CBMigAFBVV95cUxOMEdfclVId2Y0YTI5RkoxSG5rVjM1UV96WHFvdnJncG5qUmF1NjdTQndUNDdpajNaZEttSXN0Zl9zOUFxeHFVRTc4LUl6TVRYMnprbXowMG9nZ2N0WWZDa01EVmo1OW9aeXhGd3VEMDhnZk9tUy1IbUZoUFRiSGdWWQ?oc=5black-wings-linz": 1797977693.700568,
 "n:https://news.google.com/rss/articles/CBMigAFBVV95cUxOMEdfclVId2Y0YTI5RkoxSG5rVjM1UV96WHFvdnJncG5qUmF1NjdTQndUNDdpajNaZEttSXN0Zl9zOUFxeHFVRTc4LUl6TVRYMnprbXowMG9nZ2N0WWZDa01EVmo1OW9aeXhGd3VEMDhnZk9tUy1IbUZoUFRiSGdWWQ?oc=5hcb-suedtirol": 1797977693.700568,
 "n:https://news.google.com/rss/articles/CBMigAFBVV95cUxOMzZYR1dIUWxMS2ZwVTdZXzZHTnRIWHRuaFNGSzVscHNTQVJEdlBDajJsR0ZYNXR6SjB1TzRFOTVQdjVOelVDRG9RTmNNUHhpRE1nSW9QNG9JQjBZTVhkTUpnaE14MkpYbmVuSmIyVlBlUTB5cnVTM3ZaY1ZlUkowVg?oc=5new-jersey-devils": 1797984461.232959,
+"n:https://news.google.com/rss/articles/CBMigAFBVV95cUxONUxaNE9hSFM2dHV0WFFjbnBTMEhrMk9KWkM2c05KQkVpZExJc3RZbkZoVmJrTnZLU0dyVHNGbGhfLWtZWUFCNWczREFma09JREFPM29jV0ZMemxfZDQ1YklhdEgwTzdycWJhYmFOaVA0aG05TVdybDVOWmpFOHpMRA?oc=5ec-kac": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMigAFBVV95cUxONVhQQUExeFN0eHI5Sk1tU2dfSTdJM0MtQU9nNXJGajZtNTlCTHJITEczSDhtLUhWLXM0YXpCVEJCY1J2SkFiWWMwR2d1bHY0WFdBbEhsSnJyOXo2MEpvUmJwTVNlQjhxczdGMUtlaTFfeXFicTFvdXN5WVBGT3pLUA?oc=5new-york-rangers": 1798225627.941678,
 "n:https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2g5QlNKUDA1MDdIUVQtcDJqMUlCVWs5NmFqanJQR0Z6RG82OEtWZ09vU0h6alRJVWpGSkRiR0JCWFVISmFWZzVkbXlwQmxoOVBpLVpGZmRtX0dMb3hWWjZJUTdVRGVTNVpuOFUxMjd3RVhuQWk4UGFZcWZaQ2x1Xw?oc=5colorado-avalanche": 1797830516.498385,
 "n:https://news.google.com/rss/articles/CBMigAFBVV95cUxORTc0MGtGNkt3QVh2TWM2WXlPeWlNYnJySFVZazJQTjRrUHBfWFFjN3E2VGlzZFFZc0pNQ1p0QktHeTFfZVJiTXUtMm1JUVdOQzM3ZGxqRmQ2ckhQUVJWVWpGdVV4cVhqX3FRMDFieG5KSUtlUDdWRzRsN2xnS3IwMA?oc=5new-york-islanders": 1798363261.656071,
@@ -27466,6 +27456,7 @@
 "n:https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1AwbmwweUlGVV8zMV9BV1RuTWlMRkJOUDZRMklneE0tbUxOLTdJVjFwd0YyLXh5TVpSRmZJdW1SMVo0OVpSWlE2WHRZM09QTlQzZGlIZkdqeG5ONVFISEVXQmlpLU9PSXdmNGhrbWU3YndiOE1PakRPQWx0eHQ0VS1Pbw?oc=5graz99ers": 1797826134.319126,
 "n:https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWp3UzNOSDBlQmdSSjVFRW1HNEV2cWI5bXZuS3k0ZW82enV3Zjh4aEVGMmQyc0p5d05yM3BwQ3hKdWpoWGVkUWRQaXM2cXpYRnNoaFBuTEZxM29HekVMSHppLTBPcEwxWl9nTmhGR0hySkY1bkxkM09pam1Rc0dZdU1acw?oc=5edmonton-oilers": 1797944441.966559,
 "n:https://news.google.com/rss/articles/CBMigwFBVV95cUxQRmNOaVM1aV81RWt0NkktN0dnbVF6Wmx1bklKWENQUWk0TVBKZ1VfY05vUWx1ZFFVOEh0WlZLMkxWYVhRNE5FN3RUZEpvUTloZ0gwUU9OczBXNXRnMXJxTWc0SW1haGtCR21oRVpaY2d5d1h1LWVTaEkwYlNrUXVVUUd4d9IBgwFBVV95cUxNOHBzTVVzQzNLYjZqVjJWeTBZZGVpQ0l5LWZLM1RMcEZ3ZEg2X0ZLMVBvOS1iU0tKNFhHazhTVmRXUlFPdDZaSWVKRzFnM3pmMlgzd1BBV1Z2RXVZRG1rRkN0cFJKNXJ0ZU1hVG1MbDRLTmR5MWFjV0dHUExzNVZjQThxOA?oc=5florida-panthers": 1797959205.550985,
+"n:https://news.google.com/rss/articles/CBMigwFBVV95cUxQSTlmOEwxanNZT1pjUTAtZ3BwcDFkVlV6LTJwZ2RuU1ZRbVNrcmY0Nk1zUmZIWWo5R0pFZlhIQ0YtTGV6dktGNTM0U2hhZ1E4ajVaakNfR2lFSk1keGREUTFRalhCUE9INUxFZTBHUjRYTmJWUXVjTHNHNGpDZ1FFMWVwZw?oc=5pioneers-vorarlberg": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMigwFBVV95cUxQVUVOUTZPZkVxQ2kxYXRNeEZGMWhHa0lERnp3SmdyWEJEbHRQWms1Ykp6NnFkemlOM3dKUW5fU211Y2hYQmdOcnJCeWhlRk02YkxocG9sYkdwN2JJLWYweWstanZIYzhIRlNGS0tGMTFtSV9uOWNvZHRqYjRoWmxKT0Z0QQ?oc=5ottawa-senators": 1798323164.1211,
 "n:https://news.google.com/rss/articles/CBMigwFBVV95cUxQVUlscUY3MVgzUnQwa2FCN0VNaHNIWFc3ZF82LXhsdUpnTTNTNWYxNmMydWxTNEE5WlluTVlvUjJuSGxHZkZtclNsNzdXU3NHMkQzU3FJQ2Y1bmJQY0tLTWlzRmxOZ3BQNFB1OFNZbzhlUnZPMWRNa2Fic0QzZmliMlNnaw?oc=5minnesota-wild": 1798045932.735546,
 "n:https://news.google.com/rss/articles/CBMigwFBVV95cUxQVVNUOG44cDdtbGt4NVZiUFBUbjA0dTVESE55MmFUU0RpdXUwdmRoSDRzekRhUUZsa1ZwSUIxSlh4UmZ3enpPMDdWRzA1UHNWZ1lpa0dTWkZRbjZfTkM4T1JMTzRuZDV4RzlDeldaeGljSmxPdmJJTk93cm1weDNrSHJfbw?oc=5buffalo-sabres": 1798280410.470059,
@@ -27499,6 +27490,7 @@
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxNT1U1UWJZak1jNlR4Q2R5LVYtXzItc2dsaWVBMERjeFRRRkFfVE5acG0tSVRRLXprOWpHQmZFd1JGR3VUdmllbGx6VFhZMWJXaGpCY25NczhVZkNMQWp5YjlyekVaQnY2dTkzTTJHRHI3NVZ2dXF4UFFjTm0zZmpDUEI0S1c?oc=5detroit-red-wings": 1798161314.782588,
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxNT1U1UWJZak1jNlR4Q2R5LVYtXzItc2dsaWVBMERjeFRRRkFfVE5acG0tSVRRLXprOWpHQmZFd1JGR3VUdmllbGx6VFhZMWJXaGpCY25NczhVZkNMQWp5YjlyekVaQnY2dTkzTTJHRHI3NVZ2dXF4UFFjTm0zZmpDUEI0S1c?oc=5nashville-predators": 1798161314.782588,
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxNU3hwLTRCdEp1bmhWUnlxbDBzNVV2YnpidUhJMHNIQ1VqNkY2YzdJdlR1VmxzN0ZlWHBXYVU0SFVUbkFVWmVDUXB5NXZFVHAwcllsQmo2RGJ6MkkxdzQ5R0FSUnpfLW5Vc25JWHlDQy1TNHlZZUtub1JkZEtvOG9nNUVPaWc?oc=5new-jersey-devils": 1798412899.158696,
+"n:https://news.google.com/rss/articles/CBMihAFBVV95cUxNVUhyMFc5a0k0a3l5dUhBcENPcnJmZTNtRjNaWnVKNUFZVEliSjZkZjh0RjVlYXlhY2dDVEgyMjM3NGVRbngyckVnZXVQU0owQ0NvUld6VTVPdDY3aWZHZU5Pb3c5UGdwMG5td2lQRXRVVVZXWUNEN2RqQThhYzduSl9iV24?oc=5new-york-islanders": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxNWmZYcWlXeHJndVVlUkxOMHE4SWdxVkZuclFaQ1Z2TG1JOFZGb3F2bUtBSTVYTnNTak9FZ3RQYkV2VHR2MU4wOHltNGt6RFo0QUZOQTRZTlBxb09LQmE0S0xRay1QMlhhUXU1aHRMdVFjSE9FTWFrT25oMHE5ZjV2SERVSjQ?oc=5detroit-red-wings": 1797804173.987338,
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxNX2VqZjNCMkREWlFOZlZCVS1ISlBNVTV3UURVWGg0azcxOW9XQVBoOE41THdKRlhlYWZRd2VpSjNWQ19ORWwzYl96TWt2YU5yTHozMXJHeGQ0Wi1Fa1dUOWJfMEJ6cUQyb1JZQ0tFdzFJRjZzRWwtZFJqbEdyREdsNVJyRk4?oc=5st-louis-blues": 1798315653.519498,
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxNX2VqZjNCMkREWlFOZlZCVS1ISlBNVTV3UURVWGg0azcxOW9XQVBoOE41THdKRlhlYWZRd2VpSjNWQ19ORWwzYl96TWt2YU5yTHozMXJHeGQ0Wi1Fa1dUOWJfMEJ6cUQyb1JZQ0tFdzFJRjZzRWwtZFJqbEdyREdsNVJyRk4?oc=5tampa-bay-lightning": 1798324194.218881,
@@ -27564,6 +27556,7 @@
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxQQk1KTzQ0b3N0dmlINE1lVlhBeThDam9oVW9HRWRnLUdNMkh2akNmWG50OVZFRTQ2OHBGUlo2SDlfY3dZOXlHdWpzR0w1Y29ZTkEtMUl2NjY5aHZNeWw5Ym5Pd2ZUUjZpZ1NyLUx5NjQyWnhwZnpiMlh4MGdWODN5a1VyUHo?oc=5anaheim-ducks": 1798280410.470059,
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxQQk1KTzQ0b3N0dmlINE1lVlhBeThDam9oVW9HRWRnLUdNMkh2akNmWG50OVZFRTQ2OHBGUlo2SDlfY3dZOXlHdWpzR0w1Y29ZTkEtMUl2NjY5aHZNeWw5Ym5Pd2ZUUjZpZ1NyLUx5NjQyWnhwZnpiMlh4MGdWODN5a1VyUHo?oc=5colorado-avalanche": 1798280410.470059,
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxQREFSeDhVekhCTlVVUjNxX1h6V2NralVnYXc0MVowU3FFTzhNaTBmUUJoM21qeTZkSFZTRFBmWkpINnFFWDVCRmRDNlVwbVBzNGgyOTMwVC1Jc0tQYWNucDl6WmVZUXFrcTlzQnJ5MHdibHJXTEdLckF3SGNtUGZOUXFxLUI?oc=5bellinzona-snakes": 1797794470.67179,
+"n:https://news.google.com/rss/articles/CBMihAFBVV95cUxQRFFJOVp4NFJzYmxXcmFKUVl5dGlHRVZJT3NMNGJuN055blR5QTh6aWdYZUUzU2V5MXQ4Ung3dW8wM29TQVZNXzF6eTg4eHlZWlpkaUFBam8zR2VBY3pWU01qWVZhOGdsU0NWVGItaHgxWWU3UC1kUXZDR0R3N1RiOTlURUw?oc=5new-jersey-devils": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxQRGI4UTdBUXk3Y1otYU1TWDlyeGlDZFotRWk1Vk1oVUxiM1loZlREeGxQNWtUQzdQeUVyemptWkRHQjJIT0R1ZWNaV3pETGFBX2FnZGZ1T1E5X254bVdmVnlmLTd0UXV6RThiOWluRENpZnRsUXVHRVlRNGFxRVRHWXI5aC0?oc=5new-york-islanders": 1798416818.56096,
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxQSXZyTUhQTmdFUk5QTmU0ZG9EbjJfS1BCQVowYTFWQWlMam4ta1c5RnBYSktpRXBRcHpaYkN6dWNoUTVBLUs0YTVTdTdKV3czUWpzUU92YzVUbHlLd05TZThscWJxWVFTdXNjbGVCazRrZ0xWNHJnQ1duWEV6cURUZzRrZnM?oc=5san-jose-sharks": 1798628925.378861,
 "n:https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEl2QnBTMTJuWGdoMENWX2w5c0pBRUlrRnZnZEM2T3hGUFZPS1c2SFhaanVYZVJiWEtfa3BCNEwxU3ZiRDJPMHZIeVpQQWFsMm14amFLQVNoRTg0SmV1LXN6S3oydXgzWHU4T29uYUt2aUw4eDQwNmJHenVnZHpKd2dVWljSAYoBQVVfeXFMT2d5OVNOaFNYTFJTWEtJWk5VNzhod1o2X2ItUGF2aXdyaDVueWxzRmRVQnFkTGQzTVBldnpXZGJsSWhjTTBfbVB4dk9sVEJSMDNpaFRFY1Ffb3AwQ0U4RC1kREstcmFIOTFFWTRSb2I3MGpnbVlDc2UyUUpaYV8tSllQemNXOEI2YWNn?oc=5st-louis-blues": 1798326152.463134,
@@ -27650,6 +27643,7 @@
 "n:https://news.google.com/rss/articles/CBMihgFBVV95cUxObEJ1Z291dkJxeW1hV2tJSmRnNU9uQ0xJSW5fdzdYUVgyeUdzbERxc3pxelFpUFUyb3BSbnp3UUpqbmxHRS1FdlJtOFFvR2ItNzlFLU9WUmNnM1BUcU1VVUwxSWJMUU5yTVYxaUFHc0JVMVhYYkI5ckNHTFA5M0RWcEgxMGNKQQ?oc=5buffalo-sabres": 1798175847.764151,
 "n:https://news.google.com/rss/articles/CBMihgFBVV95cUxOcjFRNkc0NkVUZkJWUGpQU1Fvb01fd25KNmdraTcwcGcwcnJySHdRUWdFYnlmRXpwMlJ0NGZkWDEwNjZ3UUFCLWRSVFBWMWtTZ1dGWkNjN2RKYXdmdUNHWTN0OGRBY3FLN0tzYjByZGc0SUxPUGJWX0NXQWFpSnVuYXMxUEJUZw?oc=5boston-bruins": 1798498956.690591,
 "n:https://news.google.com/rss/articles/CBMihgFBVV95cUxOcjlNS3Vfa3VxX0RTRElpQ191WmlndTlOWnh1WUE3OVB0LUxxamdidVU2ZXRLbFc3Z3lhOF9tcXhvbVVPSWN6M21WUzJBdUROeUFURjg5aEM1bXVlMDhfYzhORXVNYnFYZzRpVE0xd2lXcUFpdkdNc1pmTVlTMUxxZmlGNTZTdw?oc=5philadelphia-flyers": 1797790486.375465,
+"n:https://news.google.com/rss/articles/CBMihgFBVV95cUxOeG9KTThkdk9uTHVOeC1rZjQycE1FVW96UWhpajlERnVzR3dUTXE4MVlaVHZpbmprZXJaSUoyYWVWdzdkckRPUzdvOUhLNE5nemdqSWtKX0dmOU11NEZldklaUERyWUxSWGFBNzVCWmF0enl6YktxLVppRGhmbE5jSDRSRWZMdw?oc=5utah-mammoth": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMihgFBVV95cUxPMzRQeFJLZjZhOUExVFlLZFJwbEpHZldyNC1mWlZOS19oUHhHUkNxcWpxLWhfUlZMdzNFbmh0enVRVlgxX196dWpVSUZIS250SFQyZ2dtVmNPcUI3YUl2MEJCQVh3aHc4S01pcExUVjR5QmkzXzdrRW1OcHNWREkyWjV5alR3Zw?oc=5ehc-kloten": 1797988396.081485,
 "n:https://news.google.com/rss/articles/CBMihgFBVV95cUxPN3d0VVJjQWVmZ0ppazRZRlhNQ3I4ZjhEdmpWSzZwM0dKNzZnMHhKX1RhQnZzNFNiXzdYSU1xNWhMWmpfQ1VtTndhVVpEQmJWdWRlVnJwR3phd29Kbk5wa0g1ZTRVRkhVaW1Qb1FNTlk2dnBMNUtQbHFLek8wZ3RHaGpVNWdVZw?oc=5": 1797956344.5925,
 "n:https://news.google.com/rss/articles/CBMihgFBVV95cUxPN3d0VVJjQWVmZ0ppazRZRlhNQ3I4ZjhEdmpWSzZwM0dKNzZnMHhKX1RhQnZzNFNiXzdYSU1xNWhMWmpfQ1VtTndhVVpEQmJWdWRlVnJwR3phd29Kbk5wa0g1ZTRVRkhVaW1Qb1FNTlk2dnBMNUtQbHFLek8wZ3RHaGpVNWdVZw?oc=5seattle-kraken": 1797955271.657047,
@@ -27752,6 +27746,9 @@
 "n:https://news.google.com/rss/articles/CBMihwFBVV95cUxOM1J5QWhJU2kzVGI0Z2xQS3lZYnQ4dlFrcDRYZjhxRFpMWGVfNnkzaTc3SUZMZ2t2dDZKQjJuNzBMVXVXS1ltNWxKcEk0VFNfSEtiUmt6WWhzYXZJVG9kVkVYb190WXhGanZwUE5DazFXYkRVMU5GSGk1bUhDblR5TktCN2JObE0?oc=5edmonton-oilers": 1798153486.82421,
 "n:https://news.google.com/rss/articles/CBMihwFBVV95cUxOMWRKa3pFSk1lRVNoYUJ6NXZkWFVXUzQ5eTVaODFxMW90ZmNvblNXbC1wZkttY3otdzJFc1M2R3FfOFhuaFUyTnZGVm1QY2pwc1ZRRW95XzFncjBPbV9vTEpZQ0sxakZCM01fdHZxdFdsTFZYdmUzSkFzTDgtdGpQeUxXTU8tY0U?oc=5detroit-red-wings": 1798064907.980874,
 "n:https://news.google.com/rss/articles/CBMihwFBVV95cUxOMWRKa3pFSk1lRVNoYUJ6NXZkWFVXUzQ5eTVaODFxMW90ZmNvblNXbC1wZkttY3otdzJFc1M2R3FfOFhuaFUyTnZGVm1QY2pwc1ZRRW95XzFncjBPbV9vTEpZQ0sxakZCM01fdHZxdFdsTFZYdmUzSkFzTDgtdGpQeUxXTU8tY0U?oc=5ottawa-senators": 1798064907.980874,
+"n:https://news.google.com/rss/articles/CBMihwFBVV95cUxON09LaUs4R1hQN1AtU3lKNXpmMnlnYkhhMGNQUEpIcXpNS0tqUnhwcGFhbGEtZks2bWxCZ0pFUk92elNvcjM4bXBRdHlwMXFLLW1RYUpjWWVpeTZPUm9BamVjbTV5ei11M0ViaklRdlRqbk45b1kxM1JWSDVXZDlaWm1LeFpZS3M?oc=5carolina-hurricanes": 1798665251.019941,
+"n:https://news.google.com/rss/articles/CBMihwFBVV95cUxON09LaUs4R1hQN1AtU3lKNXpmMnlnYkhhMGNQUEpIcXpNS0tqUnhwcGFhbGEtZks2bWxCZ0pFUk92elNvcjM4bXBRdHlwMXFLLW1RYUpjWWVpeTZPUm9BamVjbTV5ei11M0ViaklRdlRqbk45b1kxM1JWSDVXZDlaWm1LeFpZS3M?oc=5nashville-predators": 1798665251.019941,
+"n:https://news.google.com/rss/articles/CBMihwFBVV95cUxON09LaUs4R1hQN1AtU3lKNXpmMnlnYkhhMGNQUEpIcXpNS0tqUnhwcGFhbGEtZks2bWxCZ0pFUk92elNvcjM4bXBRdHlwMXFLLW1RYUpjWWVpeTZPUm9BamVjbTV5ei11M0ViaklRdlRqbk45b1kxM1JWSDVXZDlaWm1LeFpZS3M?oc=5tampa-bay-lightning": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMihwFBVV95cUxONXUtem5QNTlreHpFR3Z0b2Q0LVM3VUJvOFFfR3REanNRZmRNTlhtZ1hIQVQ4cFNSMUVBNmhMSWpxLUpvX2xET01sTjV0cjFFdHFtck4zOHNJY2pBVHpwcGpveV9STWc0S2xMZnNqdUZzdWFjX3lPQ1VVSVRzSnhnZEdSblM1OXM?oc=5ec-vsv": 1797977693.700568,
 "n:https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFNWc3UybkZBUGJuLWVRdFZUUlF4enlVZjE5bHZaWkx2aC1ZeXVnY0lnZlV5U1lleW9DNzZNT0JYRVhGYnJXNkVtdGZtZEFpZ2ZxQ1dZU1Y3TEJmRi00T3g2OVBjc0hnbmc4TjhZaVgxWFliQ3BPXzRiOWVxUWw3bXdpbVhyZU0?oc=5detroit-red-wings": 1798596748.738974,
 "n:https://news.google.com/rss/articles/CBMihwFBVV95cUxOOVZVSXk1clNJbWdGam1TQ2lJRTl0d2JpN2pZT2h3XzN0V0tRbktIc2tjU2dQdXNWd1hZXzFCZUtqbnBYVUVqeVB3MnFRSXpuaWo5X2RpdF8zSV92NFpkT3NiWTN5ZHV4eG5oVVpOTVBwcTk2MGxUazhKbU5Hcy1xUnVmcUlVMEU?oc=5loewen-frankfurt": 1798064907.980874,
@@ -27916,6 +27913,7 @@
 "n:https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0hscW9iTlJiZU1TU3ZwOUlZRFV2YTNUTVBDa19QeWRTVEhKRGFJZ0FOVEtKRFNCVERhOU9saWNEcGE2blg2eUJFRHhBc0N4VjhPZGdEVXNXVHBYS3RNellWS2gxTktGS1BIT1VQNjFNRklOSmd4ZkRDMlB6VTd6bWNjTkhaMnhR?oc=5boston-bruins": 1798009948.253246,
 "n:https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU1ItQnNtRUhKQ3pGNVh5bENneFJpM0JNbW5YdVR6VFZTYnFCVlVXNVRxTlUzeGNwVGRYanNUY2EzMmJiUngxMk9qZjhhRG1WeWZwbUNuaHh0bzE2YnN4Yk8yZUVUdmJSdnQ5NUNZRUtYM0hoTk1SRG9WTG16dXpiSzBESUlHOXYy?oc=5": 1798435467.510494,
 "n:https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU1ItQnNtRUhKQ3pGNVh5bENneFJpM0JNbW5YdVR6VFZTYnFCVlVXNVRxTlUzeGNwVGRYanNUY2EzMmJiUngxMk9qZjhhRG1WeWZwbUNuaHh0bzE2YnN4Yk8yZUVUdmJSdnQ5NUNZRUtYM0hoTk1SRG9WTG16dXpiSzBESUlHOXYy?oc=5new-jersey-devils": 1798477242.79739,
+"n:https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUktMM3cxMk1Gd1luVmlMdGdiaVJaLTNEZ1E2QlpiSVJtdy1CWGxpX1B3U2hXYkluVUdUV29qMkJ1SVdJbUNidE15b2I1NnFmclFRMmd2aUNXa1VtTHpDMGRjRzVDeURWSWJxd0NOT21XV0plNTEtOUpYRkpURGtiWTdJMFBQbWRp?oc=5pittsburgh-penguins": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVJqTmxVSE5FWFFNRTB0Y29lb0pLYU5laGhESV9VeEtKTnJvSEpIRjVRQVZIQmhNdzZtX1A0enNYalhaWUNEdzEwTnVpcDZxZ0VCYm9jbVFkUmpFY2c5TUVpdW5yS0ktSS01aloxTUFVam9Fenl4blJJaEgwSl9sR1dZc3Q4WWN3?oc=5": 1798280410.470059,
 "n:https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVJqTmxVSE5FWFFNRTB0Y29lb0pLYU5laGhESV9VeEtKTnJvSEpIRjVRQVZIQmhNdzZtX1A0enNYalhaWUNEdzEwTnVpcDZxZ0VCYm9jbVFkUmpFY2c5TUVpdW5yS0ktSS01aloxTUFVam9Fenl4blJJaEgwSl9sR1dZc3Q4WWN3?oc=5adler-mannheim": 1798284282.954687,
 "n:https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVJqTmxVSE5FWFFNRTB0Y29lb0pLYU5laGhESV9VeEtKTnJvSEpIRjVRQVZIQmhNdzZtX1A0enNYalhaWUNEdzEwTnVpcDZxZ0VCYm9jbVFkUmpFY2c5TUVpdW5yS0ktSS01aloxTUFVam9Fenl4blJJaEgwSl9sR1dZc3Q4WWN3?oc=5iserlohn-roosters": 1798280410.470059,
@@ -28182,6 +28180,7 @@
 "n:https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQWpUeUw5OENKZUxaaUI0dzZ6dk9yeUxNRVRTZ1E4Tkw0dU82T0dCMmF4S29oYms0Wl8tLWJJQ1ptSnZrVS1GUjI4d2JqU1pNRjNPbUc4RzU4T21CZ0tJYnc1VHZjNjBRbGNqMFZzNHV2clNYeE9TRkRTZi1HVXRYcjdCWWl6cHduS1NJ?oc=5florida-panthers": 1798564293.578561,
 "n:https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR0REc2VMX0xlVldHTDFuX2loXzFKc0ViRzFQaVd6TjRBeTN6UzJYQU1XUFRydjlXQUpzZl9iOXJqNndXM2dKQmFuMTJ5RGVldklvLUt5eUNxamFkZ2lqSFFBS3VCTFBLVmlZZmdGMmJlWmt1UTJHcC1temdsUlhkN1FrUlE1bTNRSzNz?oc=5calgary-flames": 1798636734.428179,
 "n:https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS011NDc4Y0E3ZUU4LVhzM0RheEVuZmxXMmJOY0d3eUxxUkRDOFhjdWU5MUV4U0c4R3BJcG4tNkxHLUtHR2RRaTduUzMxYjNPZkEzRW91NHg4bUR4blpuTUh5R0hpeWJPamZTRWpOT0s5TzdFYU5ZX2x1V1hzMGZma0hBNXZiNFc2WGxr?oc=5edmonton-oilers": 1797895089.565962,
+"n:https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUHRhS2M5YmJMRUhBZGUzb2Vla2Itckl2ODJSTmFHY3VVdXBKa2FlVV94T0dXRnVZOWVTRzR1OEpscExuWEg0WVVtZXVOSV9Yc21jdFlEMGtiVkI3cnBCNGc3bXhmdU9vVUE5M05BdGdIVmZPVjRMS2Y5RVNtdFNqX3lUSGVsYjFmNUZr?oc=5ottawa-senators": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2JjWlhuT3RvMlhma3ZRRGVfWDA5ZHBlbll6YS1YSXdzTXIwMFNSY3MtUEhlY0F4ZFZJR1lKVjhycTVCYnU4d3c1QjBzY3FhbHF5SVpmQ1dYZUF0aVY3ZFpoWGVMMEdqVkxRR2FQQmpxVHdjLWo0SFJkV1JQRlFwZkpFOUNZSEN0YXUw?oc=5toronto-maple-leafs": 1798575310.586918,
 "n:https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVUVna0ZiS0o4ZTVacl90OEhKZjNUcm5yazNDUUdKa014SWMzMDV6RUpWZXlTZlVRRFJtTVVXdVZ0S2lFUVlCOHlVTElyOTZXRlN1MDQyaVI4RldoZmhjLVJXOVE1T3dYX1ZBdjg4T3pSX0c0Rms2Zy1SaDM4dV9fX2RzR1NGeGZXN2Rz?oc=5montreal-canadiens": 1798146660.791855,
 "n:https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVmhIQXJVSFNvMHN1d1d5YzRsTWx2MUdRT0ViM2JLZ2lodkY3ZmY4MzdPNWNQdV82WDVkdDhxeXBQNDFZcEgxak9ETEo0TnhsblBzUGp3NWdIRFQyZWZPRm94Mi1hbzhkVDJHQUZlOHhoVHpUTGpiQm5kWkJmUm84aFAyTWQtYjF6Umxj?oc=5detroit-red-wings": 1798056737.288715,
@@ -29208,6 +29207,7 @@
 "n:https://news.google.com/rss/articles/CBMikwFBVV95cUxPcnJWMnlKYkd5dUZxNzQxWl9LenFMRjNtNkV1TzFycWpobk1FQ3BHdTBOT1hTSTI4OF9ORkUxNTZvUmV6QmZPbmlINVROM3NJUW41Q0lLZmZZUmlJQ3FpRVNmREdpaWNPLVdKLW1jRkEtd042M1FHVk9IU3M1ODB2N3c3RG1KYTgtbzVBSFI0bjVkY1E?oc=5ravensburg-towerstars": 1797917365.791661,
 "n:https://news.google.com/rss/articles/CBMikwFBVV95cUxQLWZJekx4aDg5cEZFbGVCS0I1d3l1b0p6NTBNWFBkNlVWcFpYY2hDZGM4dkpRc1lNX0M2cFZ0dXlMSE11YldSQmxtdFhkSnN0R3BLZHRfZjZ1OEpkdEttSWJWVU1zeVQ5R01rLThTS0V3TXNpUzFyd2lFeXJ0R1gzdVd6ejJPZzhVTk5xMG1BRWU0eWM?oc=5black-wings-linz": 1798315653.519498,
 "n:https://news.google.com/rss/articles/CBMikwFBVV95cUxQLWZJekx4aDg5cEZFbGVCS0I1d3l1b0p6NTBNWFBkNlVWcFpYY2hDZGM4dkpRc1lNX0M2cFZ0dXlMSE11YldSQmxtdFhkSnN0R3BLZHRfZjZ1OEpkdEttSWJWVU1zeVQ5R01rLThTS0V3TXNpUzFyd2lFeXJ0R1gzdVd6ejJPZzhVTk5xMG1BRWU0eWM?oc=5fehervar-av19": 1798315653.519498,
+"n:https://news.google.com/rss/articles/CBMikwFBVV95cUxQM1gycVpjczM0NkVOXzlXazZCTm13aEh1QmJVUE51M1QzUkJISzNBTzFNR1FiNkY2VXNZcF9wOW9fMC1CUGVPUEJ5b2ZjRVluc2VvQU91NXpfV3dMenpLek5BcDk4WUJLeDVGTllwMzZNaWlZeE83aDBKVHdGQUJnRWc4dUhDZkphd0xIUnZJN3VEbjQ?oc=5fehervar-av19": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMikwFBVV95cUxQMjctTFlQaEZZUWlkSFFoaEtMX2NuRWdtM0ZZeWdXakpVa2ItVmY0QXNYYzVsZHE2eHZhY3Vldm93QlFMSWlUem42T1hZWTg3Y29uSnVzd09ac1loeGtGblNWSmMyZVprNUoxd0EzejJEckZ4VHA3ajg5WUxucmp1ZDlQQ1Q2Y20tTnFSaTlibUpPLVE?oc=5nashville-predators": 1797973774.014519,
 "n:https://news.google.com/rss/articles/CBMikwFBVV95cUxQMjctTFlQaEZZUWlkSFFoaEtMX2NuRWdtM0ZZeWdXakpVa2ItVmY0QXNYYzVsZHE2eHZhY3Vldm93QlFMSWlUem42T1hZWTg3Y29uSnVzd09ac1loeGtGblNWSmMyZVprNUoxd0EzejJEckZ4VHA3ajg5WUxucmp1ZDlQQ1Q2Y20tTnFSaTlibUpPLVE?oc=5winnipeg-jets": 1797973774.014519,
 "n:https://news.google.com/rss/articles/CBMikwFBVV95cUxQNTd5NE9EXzZfYUFHby1kMTRCNXUwWVF2TUdsZnZ2dS1RN2NKcE1GcTdwVmxBOW5IYVZMSWNsWTRyQzdad1h0cVJMRnlPQzJQbDJwdGw4ZWYyVzNHVmpRNmZoOWpJcld3TmVMWC01TVNkYXFrNkhvSEJLVjQ3TXR4SmRfcWlNNUxxd3h2ZVV0eUhQQjA?oc=5montreal-canadiens": 1798059831.165581,
@@ -29831,6 +29831,7 @@
 "n:https://news.google.com/rss/articles/CBMimAFBVV95cUxNZGxoclZ2ck9hbFo0V19tcFhfanNqdzlyLXR4VWp5b0FZakh1UUpSNmtnNGhscWxORW11ME9xTy1IZEtFNXV0Z2FieGE1bnBOWEE0eDFDaVhMVzlxZzBWUVRVTTVrRUZWRW9tTEFaMzI5NUQ2Zmx0Z2xsUlM2REo5N2VISUZfRy1YZjZRRUhKOHZIN3pUZENRUA?oc=5hc-davos": 1798049933.145893,
 "n:https://news.google.com/rss/articles/CBMimAFBVV95cUxNZWRMZDFPdHB1aUtxcGdKVmR1TzZSM2VyalJXQUJqZnBZbUhGY1MtNkMwTmZUeDdjMlU0RUpJUjYtbXJ1RlZPdk1Ga0VuMWFFOE9rc09yc0EwZHFId1U1ZWVXMUd1bXFENUdjbmpwaDJwYjU4MVBNOVppNDRnS3dVWmtfZmlPZHVrN0Z1MTRDcWNZZXloai1vYdIBngFBVV95cUxOQXloYTlmaFlYZEEyUEhGVE1oZThRMDBNSl82Zi1sV3lleWFYQnVwb1E1V0NZanBUR3l5M1NxWnpNbEJBa2NUT2ZPaDI1WV81UU11V2ltV1FheDlPV3N6SUk2Um96SnUzbXZfZkx5RUJLdzZ6QVlkYmpmTm9sX09QQjh5My1WdVdLSWxjM1RrYUhuUWl1S2xUR3NmVDBmZw?oc=5anaheim-ducks": 1797937638.8299,
 "n:https://news.google.com/rss/articles/CBMimAFBVV95cUxNaEgtc05sV1hMT0oxTVloWnozd19wVHFFdFBPYUpzZGUzRU1fb0RhODRrM0d2dFZLcXNZbUNlYl9lSDlLRHhLbTBOZkIzRkFsR1BVencwcUZSYXo1RW03WXZfRzljWTdFZGhDRTd4N1FBdVEyVkZraEJ4R3lWbG1XSWFqaGZKcFoyV2dtRWthZWM4Z2o2YWNPSQ?oc=5": 1798608304.320428,
+"n:https://news.google.com/rss/articles/CBMimAFBVV95cUxNb0RJYVJjR2F3MVNpeXpMQ1FNY3V6NHVicVBvX045MDQzSnlsd2s5VlZiOTk5Rm5DMS1HTEdHRzRReDljeTVXX0ZJQVFMYkUwaDVIb2VQd0pZcUt0UW1MT2F3RlI0Mm9UcGRYekItWE9OdHRsM2pUY0hUcThuaE1lYUxBX1ZRTmpac0xybDJvcVJRS3hhckZEag?oc=5vienna-capitals": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHFzMjczT0E4dWJkYTdTRTRWNF9RUTdOdk1FMDRBeDd5bEFmajRBa296Rmp0VTVPMF9odHJzcVJIb3dUWTI1aTBTNVFvRXlWYVR6bE5xQkJKWHFxd1lLYktfelRmamUwNW9TXy1BVHVvNmNqUVhsVWhFTDdLM3dnWmFLeFpiWWhuQ3ZBOGFuNUJvaVFKVWQzMw?oc=5": 1797924362.896516,
 "n:https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHFzMjczT0E4dWJkYTdTRTRWNF9RUTdOdk1FMDRBeDd5bEFmajRBa296Rmp0VTVPMF9odHJzcVJIb3dUWTI1aTBTNVFvRXlWYVR6bE5xQkJKWHFxd1lLYktfelRmamUwNW9TXy1BVHVvNmNqUVhsVWhFTDdLM3dnWmFLeFpiWWhuQ3ZBOGFuNUJvaVFKVWQzMw?oc=5carolina-hurricanes": 1797919469.130772,
 "n:https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHFzMjczT0E4dWJkYTdTRTRWNF9RUTdOdk1FMDRBeDd5bEFmajRBa296Rmp0VTVPMF9odHJzcVJIb3dUWTI1aTBTNVFvRXlWYVR6bE5xQkJKWHFxd1lLYktfelRmamUwNW9TXy1BVHVvNmNqUVhsVWhFTDdLM3dnWmFLeFpiWWhuQ3ZBOGFuNUJvaVFKVWQzMw?oc=5vegas-golden-knights": 1797948340.784937,
@@ -30024,6 +30025,8 @@
 "n:https://news.google.com/rss/articles/CBMimgFBVV95cUxORTdqOHE5NjhaT0ZfUHNJQzJlenAzQ1V4V1BfbzNYUnAtcTR3WWZUeEtiWm45b1JrQlA4RWZCdnpUMnRwQlBLcVRTMzFJZlJKbEYtd0drNUFvMnpkOVBMLWxsMWdSQjNNUXdzMmNRMmhrRm9xTl90UjRjalRZVGVheG40b0hkUHJKTXE3VEZ1VnlJamFYd0loU0FB?oc=5hc-la-chaux-de-fonds": 1797952378.202492,
 "n:https://news.google.com/rss/articles/CBMimgFBVV95cUxOSFduand5ZURDOXFpS2Y3bU1iUUh4VUFNQWJVdFV5WUc4YUVWNUlGRC15WVJnY3BocWxSWjZLanZHdUwyX1NuZkdfS3hVQlVlbFdTUjFtcXN5bTJiaTFnZjdNak5aR19HSFREVkxseE55eWQ1aWdNS2xoaEJxOFNNbFpWeUhwRmg3c0NycXJoS0FNZHR1MmNrQlZR?oc=5vancouver-canucks": 1798304848.393224,
 "n:https://news.google.com/rss/articles/CBMimgFBVV95cUxOSjJHOFhxWnVUMUh2empORUxBUXBDVzhjM1I5NVpUZnYxM3FydDMzVFNlRlZ3YWlheEFidkJnVEhJdU5aRHp0dWFfTHctWmZQUEcwQjVNa1U0T3VFLXBuaUY4SnRFRk5ZQnFNSFNYTzNwcjhJYk16QkhNUWFHZ3pQaHZXOTNEM01kbF9yU21LNnREbW9QczR1NkF3?oc=5vegas-golden-knights": 1798283272.699077,
+"n:https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXFIUVczc25sTU9YZXJYSFViZTJ5SW1KQWY4NDFmVVMxVzBLQWpmNUJFWmZab1hIeVpjVWJ4SjdkMmg4UE45RVBvcVdqSHpnMkxvLWg0RlRmZWZOTnowbEd5T2FVSlBmU0pWNWt6T191Sml6dlQwT1dFMktjSTljejhLOVdWUzdCR3JybWNqVmN3TXR5VGhYYjFn?oc=5hc-pustertal": 1798665251.019941,
+"n:https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXFIUVczc25sTU9YZXJYSFViZTJ5SW1KQWY4NDFmVVMxVzBLQWpmNUJFWmZab1hIeVpjVWJ4SjdkMmg4UE45RVBvcVdqSHpnMkxvLWg0RlRmZWZOTnowbEd5T2FVSlBmU0pWNWt6T191Sml6dlQwT1dFMktjSTljejhLOVdWUzdCR3JybWNqVmN3TXR5VGhYYjFn?oc=5pioneers-vorarlberg": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMimgFBVV95cUxOTlBhOTFPVkJvZnp2MVVtbldtLXk3Wm8wTHo4WGtNVy1yMnFCYjhQR3V5VHFrbzVUM3NnRnB4Z2o4MWdiWnUzbE9BTk1JOF9JWWN5b0tiQzdtbWcwNEEydmN6XzhlNWxZUW41LWwxdXUxR21YcjBTTldMdGdaN0NydjRpT3BFaGhBUUV0WmdGTjlSNHNGQ1dqVl9R?oc=5buffalo-sabres": 1797850893.531742,
 "n:https://news.google.com/rss/articles/CBMimgFBVV95cUxOTzhSMEFRc0x2U1BYdE9EYTcyeUFIY3N1TXVoU1dJWGdTZ3JHZHNIMXZvU0JqM3NUcGppajlBWFFYRmg2RGVtd2RpamFJaWZiS2hkekpubHdUbGRSQzVITGY1bXZpQWhGZmI2SW50T0U3cDhFeG01WDRycWwzdlVyTkxVMHlTdjlJaGY1Y0N2dlpDWmRqSmx1Mmdn?oc=5ehc-kloten": 1798624874.762582,
 "n:https://news.google.com/rss/articles/CBMimgFBVV95cUxOTzhSMEFRc0x2U1BYdE9EYTcyeUFIY3N1TXVoU1dJWGdTZ3JHZHNIMXZvU0JqM3NUcGppajlBWFFYRmg2RGVtd2RpamFJaWZiS2hkekpubHdUbGRSQzVITGY1bXZpQWhGZmI2SW50T0U3cDhFeG01WDRycWwzdlVyTkxVMHlTdjlJaGY1Y0N2dlpDWmRqSmx1Mmdn?oc=5sc-bern": 1798624874.762582,
@@ -30538,6 +30541,7 @@
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxOd01IdEhSb0tEZURnU3dISnk3dDJZSEROczdveUlPaDZFYXZwQWdzY2h1VldCMjd3WG9pdnd3X1pGcnMwaG5aa2VSYThFOWo5Q2kwNjNXSEw5ZkZ2ZGoyOEIxdjl5N0FjSlFVMVdua3paX0tWMldqMDBDUEg3R1MwQ2xNYkpSLVVjak1FSGFtMkR3d0x0UzZRbzZNREFHUQ?oc=5anaheim-ducks": 1798608304.320428,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxOd3JMUTVEOWtYNHZvVW9ZelFKeUtUbDNLUThWSXRNNFEwSkhmdWxmVXUtdHJ0SVNIWFVmUXJ4eE9aZmtYQ0dwVXVNNThoM1dobkJTNVFJazlSUHpvRFpXeHJxMVZsM283VWtoQkpjcEREVWVVT1oxbklJcHFoOE40eGRYZVFOZlNkYnNveE03ZDRMWGRTVHZRNTVOMmQ2Zw?oc=5schwenninger-wild-wings": 1797786852.964717,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPLXRsbTk4cVZyN1NkODd1dkV4bnBPc1BqMWpMQUFGQlRZSU40SVlQQmh1ZENCMjc5bmpZV3EwSC1WMHRjS1VVcEQwaVdxRVJCT0ZKWjdCc3ZDNFhOalFSblpocjhOS0dvdlpjUHpYQ0JCWWM4LURJUnFKd29oYlBYamQzSklyNE5hSWtLTzg1TkJ0TlcxUWxGRW5NbDVJdw?oc=5dallas-stars": 1798661268.877097,
+"n:https://news.google.com/rss/articles/CBMingFBVV95cUxPLXRsbTk4cVZyN1NkODd1dkV4bnBPc1BqMWpMQUFGQlRZSU40SVlQQmh1ZENCMjc5bmpZV3EwSC1WMHRjS1VVcEQwaVdxRVJCT0ZKWjdCc3ZDNFhOalFSblpocjhOS0dvdlpjUHpYQ0JCWWM4LURJUnFKd29oYlBYamQzSklyNE5hSWtLTzg1TkJ0TlcxUWxGRW5NbDVJdw?oc=5ottawa-senators": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPM0hvTmVTN1pKcVpKTnlzZk53T19qYUJvVTJmWjZZSjVoYVdLMEM0UkNWU05iWmNkNUtYLW1TakdnRm44UlhoMlRMb28yUnpXd1c5ejZQV1ZmTjNWV0tPRWxMSmhsZnBORl90RlN6ZXBIaVFUWGpUY3M1NjF4M1RkVFI3dFRQcld4N1NmaGFJMmZQX2k2aG40NXNydUNoQQ?oc=5calgary-flames": 1798272391.593395,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPM0x6NlNXVnFYdnNIT0NwMVlMRkJfZUQ4RHFMQXEtWnB0YldGNjlwQmFmUlJmWlhKRXlaR3Q3NmpkM2p4OFloZU41eEhjSmwtYmtmQVNldnktM2h4Z0lNSDFVSlRyY05LNHRTdk9qTXVXY0wxTkxxem1RQUx6MXpZVjZob0FGYldxOFlGUk1Rd0JKUjl2QVhQWS1hRk1WQQ?oc=5winnipeg-jets": 1797966120.190489,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxPMkUwZHlVeDM4RzZvUFYxcW91ZTJ5bHVnWWZwNHVWNEIxcjB5YVUydlhNMi1IWXFhZjJld2hrd2x2WlpqY2lzTHFqWUwwWkp0bUx2azRaTlZmbWU0SHJld05mRGNRZHZyN0ExNGZZdVpnOGJqdEtXTFhVRWtLb25ELS1VRDdzNVkxc0hVRWY5Tm1TUW02Y2NRMG55OWZwQQ?oc=5pittsburgh-penguins": 1798596748.738974,
@@ -30630,6 +30634,7 @@
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxQaHphWjY5MXFWYi1PYmFvOHpDcnZ5czJiNjVfVk4yWkRobUVHTUMzZjROWVV2dW91dVVNX0ZLTmRiOW1jX0Ezc2paM0cwbW5VTl9oMm9tTDdBcDVXSnpEN3BCNlk2bWR0N25sNHg1TVVyaVhJZXUtbXU1dUlWNWdmNjJXSDVLV0I5dWNndkZDRE1xUVctbWRjcjMwdmU3Zw?oc=5ehc-arosa": 1798527992.393588,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxQaHphWjY5MXFWYi1PYmFvOHpDcnZ5czJiNjVfVk4yWkRobUVHTUMzZjROWVV2dW91dVVNX0ZLTmRiOW1jX0Ezc2paM0cwbW5VTl9oMm9tTDdBcDVXSnpEN3BCNlk2bWR0N25sNHg1TVVyaVhJZXUtbXU1dUlWNWdmNjJXSDVLV0I5dWNndkZDRE1xUVctbWRjcjMwdmU3Zw?oc=5ehc-chur": 1798527992.393588,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxQaHphWjY5MXFWYi1PYmFvOHpDcnZ5czJiNjVfVk4yWkRobUVHTUMzZjROWVV2dW91dVVNX0ZLTmRiOW1jX0Ezc2paM0cwbW5VTl9oMm9tTDdBcDVXSnpEN3BCNlk2bWR0N25sNHg1TVVyaVhJZXUtbXU1dUlWNWdmNjJXSDVLV0I5dWNndkZDRE1xUVctbWRjcjMwdmU3Zw?oc=5hc-thurgau": 1798556554.60759,
+"n:https://news.google.com/rss/articles/CBMingFBVV95cUxQaU0yMjJQQzRQaVZiODloN29ITUNiUFIzazUza2JScGJIcXFINVpqbjBBN19XMFozM3FyQ05RT0ZEM1FqaElKejFUeWRCdW04dVlFNnNsYlJkWjk0NHRvUDMtWjZ5QnRrN0VfcG1YQzBQZC1yd0JnVUN0ZWtWTTI0UnUwV1VpVVBBdk1RcnNHMXlrekNsYzVLcEVMUG9vQQ?oc=5los-angeles-kings": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxQanE5MngwMDJIYTdkdW9YTW9qTkNSZE1HQmFkck90UXUwMXlpeVd4Z3hVTWpDRHVReVlEY0pkd3M1Ql9EaS1pRXJ2RV85UlNKdWpVdXNlRTZNNTBoTmZsUnlFSEh6ODhQb1c3SXVmUjRMRTQ5MnB3MW1nUTF6cWhEemVRSFpxRUpMWmlBSERXaHJDeHVoWHUxTVM2ODFoZw?oc=5ehc-basel": 1798568496.837531,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxQanE5MngwMDJIYTdkdW9YTW9qTkNSZE1HQmFkck90UXUwMXlpeVd4Z3hVTWpDRHVReVlEY0pkd3M1Ql9EaS1pRXJ2RV85UlNKdWpVdXNlRTZNNTBoTmZsUnlFSEh6ODhQb1c3SXVmUjRMRTQ5MnB3MW1nUTF6cWhEemVRSFpxRUpMWmlBSERXaHJDeHVoWHUxTVM2ODFoZw?oc=5ehc-olten": 1798568496.837531,
 "n:https://news.google.com/rss/articles/CBMingFBVV95cUxQdGJDdnd0bUkxbmlqQWVqOEFPd3NSRHBRc3QxTS1RRFFHR0dDX3F5V3lya3NDVEw3VTBCMXZ5Z29fVFUwNExvRk1FT1JRb3VjQ2FMOFBIX0txLVdUNHIyOC1pdVBuendSdURMckRYWDhQS0NfUXdMam9GVTdCYnhtY2w4UFlCcDIyQ215R2xobE1OdGhqQXU1OHFGQVBoQQ?oc=5hc-milano": 1798092629.510487,
@@ -31138,6 +31143,7 @@
 "n:https://news.google.com/rss/articles/CBMiogFBVV95cUxQZUhTSE9uUzMxSy14YkhzTFlBRGs4dHVjbUdBVHhnY2JLay00M2VHbG9YUlZOMjY0VWM1QkZEWmt2UU4zVFlheWcxRHU1amtJQlR4YWh3REZ5ekhpR0NPbU5jR2ZtVUdrLXAxWlVJZ2JJempyZUEzemdfUVFXWTlWMjA1RF9hVlE3a1BnVGxmMy1DZXBnck1VaTYwOWszMHpHREE?oc=5fischtown-pinguins": 1798063869.660368,
 "n:https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkdYdUg1djUzLXZXS1U4SmtrMFhaSVp6Um9qMXhTVHBIdWZ4ZDQwT3dYZ1c0WnVDV2g0azZ5bkU4b1ZSc1VnUk4xWjdRM3Z6Nl9ZWXF4dHZ5czdNSDlFZTF2cjlHWEJYb0N4SHdsRUFSN2dzY2I4QW9JOXZaN3lXXzhVMk0xcU12b0w2WF9rNUxTbDlNTm5tQWwtaUxCQlZYb1E?oc=5new-york-islanders": 1797999072.352244,
 "n:https://news.google.com/rss/articles/CBMiogFBVV95cUxQaFQ0MDBIZGJKWnpZZ1hmTzlXRWQwT0ltN2JnN3ktRW9lZTdvNU1IVDEzLTYwN0xuaWpJd1p0UGNnaHlWbHJYaFZOc2o2UkN5SnFhMEFNWGY2dFNIa0s1dmtmV2o1Y1NTcGhhQ2gxOTFFLXdQdFF3MHNOUG5Vcmk3blNHUFFqT2M2UXh4eXRjcnZRWjJpTmNJMDZlaXNiMWVGaFE?oc=5ottawa-senators": 1798305887.565077,
+"n:https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXJmMnVSOVpzZ190allaNjlKVWtVcTNyTVV4ckF6bnNrOWYwNE9Rc2llX015cXdhQnBaNHlYZy0yV1lldkxGeTJxNHZ6aTNzS3J4cExoMHhMMWlwVWgzZEJlUEJJQ3JOeUZtMllabTcyUF9TYTZGcWdYYlFsVDFTQzFZTWFjQU9zZmpBQmotTVZlRzJmNVBZX09nREgxVU9DUlE?oc=5los-angeles-kings": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2REdVJDOExBVkFuMXdLSVpjQTNhWFVGcVE4MEVGa2pPRm1tUmh3b0JIenAyMjMyNlRURW1QZm1YVjBVM2Y0ZUs5MUZ0cHpFX0pRUUc1Z21tbjluSk1rSGo5WXByVXRyU2hqbmo2a1BPanVlcWR2ekxxSF83NWxVdGo3OGkwVXJQMlhfUkxicTY5WTJFTUY1UGlvVTRVS3JKQUE?oc=5new-jersey-devils": 1797797387.162549,
 "n:https://news.google.com/rss/articles/CBMiogFBVV95cUxQbGU0X1JvLWFEWTNHZFE5aDRpYll0enRGWHBwOXdxUlBGdTE1dm1veVZwZkJTYldCa0ZuLVM3cmRpSmhVZ0FYNXhzS195aDQtWHFlWWoyV3pmTG9GOFpZbXFDTXI5cGdOSjJNYkF2U3VRRXVQSWstdG50UkQyb0JsdEZ3cFBCOENIVE9xWmlJN3pKbG9CcXRCa1RCdk5wLVAtVVE?oc=5vegas-golden-knights": 1798403206.825771,
 "n:https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUZ5dUZFeU0zREw5WUk4ZWRpRzRINW81WGVlVWxZQmlfdkN2MUtFZ3QzZkh5V0RaTjVFbzdjV2JhODU2aHFNdzlEWlFDVXlteUI5Z3BzdzAwNXlRaEthay1udENvWDB1cDkxZjNHaUUzZzUyQXZMTW9McFVoRTZlY1JTc2hGOWRIX0Z6cTJENmxrc28tTUhTWUZxWW9DX0dnZHc?oc=5san-jose-sharks": 1798002040.950173,
@@ -31201,6 +31207,7 @@
 "n:https://news.google.com/rss/articles/CBMiowFBVV95cUxNd0VFNExUZUlUM0hmMC1BRVdPNk5GZ00ycVdvdFZWdzBHN1kxSG1YMks1U2gyZzBhLWUzTGdqNkRQZUJOelhYaUtCZ2dMTkdLQnZzOURUSGVXSThKZUM4dXlNRUhDSEZ5OGFmX3NGTk94cmdpUG01b2l5b08tSUFzVElSUWl5YjdkU2RJaGZJQ0FoVENMLWE0NFZJdjFoa3B4cVpZ?oc=5detroit-red-wings": 1797949376.834684,
 "n:https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEpQd2Zzamp3RnJpdFEzNU9VTXg2R3FmUEExY1NGUWlpV3lFUGpiU2FEQWxkdEdMWkdQWXlhSDNSb2pKcFZ6cmFFTmVveU16a3FtVHREdkJsSVNpSEc1ZE9qVjZuT2hrc2xYNTQ5eEd0ajY0UkI4NEVTZE96WTZBcWx1b3lDRklVR3dwSGcyTXpITDB4emI4UDFmMG5FU3E1b1Ew?oc=5toronto-maple-leafs": 1798193399.563098,
 "n:https://news.google.com/rss/articles/CBMiowFBVV95cUxOM044aExGcHFWNm5KUVZnU3NoTTQ4NUJrOWJpS1VIcHlpREdrRUdiTmlqeUl0VHJZQnE1NnF1LU9zdEVYRjlYRTNBeVRkamc0S0VjYi1vT05TOUZCd3NYaVlVSzRBcXdNNUNyWHlsZFZKZ09MQ1VmTm9hRzFFVWEyaWx4T1JsdWNJYTl5V2tUWG9WUmxXU1hSSGVtUy05OTBwS1J3?oc=5montreal-canadiens": 1797790486.375465,
+"n:https://news.google.com/rss/articles/CBMiowFBVV95cUxOM0RSWXpQWXp4aTFQTkxZR3F2amY5elNmVnZiWUFqQjhDa0N6bzIyZE1KWUZPT3RaNXZKX2xIbnQ0SnRMaGFaNWppcUNJZlh2cEtEVFFNbXlxREtuWWthQVdXOWR3X2xsNllGU0lETkxTNjFCYnEwUll1eUtqM2o3MDdqZjVhR1FiWVJTcGhSNVpSSjNYVXg3VGF4dnZJX3RXcUFR?oc=5": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMiowFBVV95cUxOMHBuaFJRWjJZVnJsaTJmVFBnUVdnTWdqeEFSa2VQbG5GT25mVEt2Z2tiMmVFWDZwbUdDaFAwREM1QXhMNzVmNzBpWlA0WjVSLVBpMjlDX3hJNEtMMHVNdFctUlV6ODZHcVROVUxnYVhWZ1YwbGJuZTVNeE83aFdwb1E0UDV4MUN5RnhVWTBTVHlIYWNRUVh5WENBbUxLTHp6RXVV?oc=5hcb-suedtirol": 1797793421.478193,
 "n:https://news.google.com/rss/articles/CBMiowFBVV95cUxONkd1UGZmeEh2SERkNktuNm5INzFXTExpaDNDTjFWdC1KTjVLdjZEOXhnVllJaFljYUpZb18wenU0LS1YMjZucmN4b1BndkoxVEJwZER0RUctUDh3ZGliWWxoMW5PYUo5WFFzSkpndVhrMGxlU3BMbjU1R2lzd2dmV1E4QXhzTzJOUUFuTnN0Q0cwY0tOTmhDNUtoekFQMHgxNnJB?oc=5ec-red-bull-salzburg": 1798038148.335155,
 "n:https://news.google.com/rss/articles/CBMiowFBVV95cUxONkd1UGZmeEh2SERkNktuNm5INzFXTExpaDNDTjFWdC1KTjVLdjZEOXhnVllJaFljYUpZb18wenU0LS1YMjZucmN4b1BndkoxVEJwZER0RUctUDh3ZGliWWxoMW5PYUo5WFFzSkpndVhrMGxlU3BMbjU1R2lzd2dmV1E4QXhzTzJOUUFuTnN0Q0cwY0tOTmhDNUtoekFQMHgxNnJB?oc=5hc-pustertal": 1798186715.109167,
@@ -32247,6 +32254,7 @@
 "n:https://news.google.com/rss/articles/CBMirAFBVV95cUxOVE80d0FyRnNzQlRwMnpza2haY01IVkJRZUVGcWM3TjJkaTdrV1gyZVJHbmR3YlpJQ1BzTnpnOGhvVEJhSUNfV3Uyd2U1X3RtN0wxRkdRSW1VR25tT0JuUFFYU2lGaHI2VUtaSmtyZklMU3M5UTZEb3BIRnJua1FIMXdveHl1MDhySndremgwVWJBS2tuNmpObkZqVmFyeXh3S0ZFaGxxNUFJejdl?oc=5fischtown-pinguins": 1798582235.65837,
 "n:https://news.google.com/rss/articles/CBMirAFBVV95cUxOVE9VMmlOMmRXLUZSc3U5T3pwQ0RHNXVSc3M0UFJ1S3pOLXRuOUUyOUE1cnh0aTVYZ3gtZWFQcmxnbmNNeDZzMkpKZVFib3ZVY0lWdmNNRU9XRW9VSzVPNHhIaXBrc3Vfb2sxMkhnZl92RG1MOWU4V2dMWmxzNUc5RUFwTF9RMWJ6RUpnRF9tS0ExVE9jVW8xam5XcjZ0MWlSYUVjY29WRjhEWm5u?oc=5colorado-avalanche": 1798075356.709054,
 "n:https://news.google.com/rss/articles/CBMirAFBVV95cUxOWi1EbjJMMW5taVg0eHRGQVdfeEoxeEtzYkxfd1FtN2w4eF9kYmFVOWxNdHFsZVcwSjBOTjdtQk5nOHhFNzNBUXBGQWJZMjMxZ1NUWE11N3RRNkhhQkhqSTJoZXcycGJfdUVsYVNMZzFIMWNGaFhRT2ROc3dmVnl2M251VFlpeDlvM0lIZlNjT1FOaXRVQVZ5dlRVVWZRdXlhSTl0RDNkbjlPdmM2?oc=5fischtown-pinguins": 1798269556.221763,
+"n:https://news.google.com/rss/articles/CBMirAFBVV95cUxOY3ZXOWV1cENEYU5URHY5a3E2MUtLQXhDOE11RFQyNU90YW41c2NMM1g5clJhU0l5OVh2SHZVbGJ4UWRQQlFRVHpNQmhrZkh6M1VhMEhpU0pVU2hvTXc0OWlNam9wbEJKeU9iMXdJR1Zrd20wYUtWdHR5MzN1UmhhajhwVGx4MktMb1JET1RYRjJvZm53X3VQNUFwamRIcWh0cGwxbzdKOFlCRVdV?oc=5washington-capitals": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTRkWjlMaU1ONDlRUFBoNWRuUVVsdkxQREwteTFhcmh2Ni1IT0FJWFpMdjJiNjVGbGprNTdfdzJaUmt1a3g1TW54eWh3R1lldE1sazF4eFZfMU04MjRub0g1Sk1uSV9ZZ3BLYUY5dVRUMzNicERLRlVwa3c4NjVJVTJadDhxSjFiLTRfVXpJdGo3NE9RczZOMktNM0pYVHJwWmpnRWFGU0Jhdkdm?oc=5": 1798377804.420286,
 "n:https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTRkWjlMaU1ONDlRUFBoNWRuUVVsdkxQREwteTFhcmh2Ni1IT0FJWFpMdjJiNjVGbGprNTdfdzJaUmt1a3g1TW54eWh3R1lldE1sazF4eFZfMU04MjRub0g1Sk1uSV9ZZ3BLYUY5dVRUMzNicERLRlVwa3c4NjVJVTJadDhxSjFiLTRfVXpJdGo3NE9RczZOMktNM0pYVHJwWmpnRWFGU0Jhdkdm?oc=5bietigheim-steelers": 1798377804.420286,
 "n:https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTRkWjlMaU1ONDlRUFBoNWRuUVVsdkxQREwteTFhcmh2Ni1IT0FJWFpMdjJiNjVGbGprNTdfdzJaUmt1a3g1TW54eWh3R1lldE1sazF4eFZfMU04MjRub0g1Sk1uSV9ZZ3BLYUY5dVRUMzNicERLRlVwa3c4NjVJVTJadDhxSjFiLTRfVXpJdGo3NE9RczZOMktNM0pYVHJwWmpnRWFGU0Jhdkdm?oc=5blue-devils-weiden": 1798377804.420286,
@@ -32825,6 +32833,8 @@
 "n:https://news.google.com/rss/articles/CBMiswFBVV95cUxNcnFvUnI3MmhqcmtCcXVydVF1QzU4SnlxSEN3VDFpUGVfSTRvdFpnS192ZmxTQlMyWDhZS1FQU2pXLTFxTEFybkxJeFQ1SFlQOEhLdHl5V3JrU19MTzRBb2NlYVN5YjVLckRGdF9UM3UyNHptdUZ2X29RNklReEhZT1E2cjZibTE4SU50Z2ZBSmJ3TUR4Xy02eDFsbS1ndFZFRllrdlhEdTFXVThBYy04QmFKbw?oc=5ravensburg-towerstars": 1798236305.341304,
 "n:https://news.google.com/rss/articles/CBMiswFBVV95cUxON25tckNic1RqdVZQVngzcUctTFI2YlV2Mm1IX2YxVlJraFFETGVGNzlNVl84QzdRWXRVeTRFdHBGOFZUbTNxQ0QyOUF4YlJON1EzSkJfQ0pGbTIxMXlVV0ZqNjM5eHR2UVowNEMxamw5TzlWbWlwWldFRUVKOHpaT1BwQ2JCYlAzeTg5ZTVKS0V0ZzhyeERGVy1ma1lvZno3aXVBQ1NlZnFkdHFXV0pSUm9iMNIBuwFBVV95cUxPcTBnXzd5LS0wcWdxYk1yYUt5Y3ZadWtoVnFkQlpHQU10Mi1sVElBRVVMU2J4VG9OX3Rka0pUQ0l6VDNKWUtBd0V4R0FXdjFOZHlLaHVGTV9IQzI3X3d2OExlSzlRNTM0NzlXQXhLS3ZQZWtZX0VGWTV4U3RIWC1qN3RwUkh5NEdjTV9qQk90cE9wUmFfMC1XTGpiQkYwb0dvazdNdUVSa2l4VVo3Tk53bXVpMzNrU2RNTWQ4?oc=5florida-panthers": 1798075356.709054,
 "n:https://news.google.com/rss/articles/CBMiswFBVV95cUxONVhCeGFyUkMxV2E1Q09NX2IxZXpENEtUd1lteG04dFF0NHRCQktUWGVHeWlNclJsMW9QY1lYcHotdUFiWGtvZ0h6NTZKVkxnVUFMZ3RFY0FBRXhwSzZTTndSeGFpRktzRGJkRU5NbmhIWEpXSkV5SmNqcFljMHJCMzE5b1otNDhBb29aSjgxQXl0Q0lwaXU2eldwSk81UzhGVVAwZUFrZnN4ZWwyNkZYTFZHYw?oc=5ravensburg-towerstars": 1797944441.966559,
+"n:https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ2FmYVNxLTh0SHZ0OS1vMVdXUk02eHpDNkJQbldyeFBUZUpBM2tqcEFCVTFkTFhINGNoZ2haYzUyZWlJNmJlZWlCMTdzTDNyRUtEb1c0MXBTdmFaUTBTOHpVSFJIdlo1NjhVQUM1SmVCZjJzbDZwLUpDTVd6ZWVOaUFHbGFOR3RJU1pwcElpbWQ3VTVBSXBDWjcyazV1YW9UcE04RGxZWm01cV9tSEFxLXRYcw?oc=5hc-twk-innsbruck": 1798665251.019941,
+"n:https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ2FmYVNxLTh0SHZ0OS1vMVdXUk02eHpDNkJQbldyeFBUZUpBM2tqcEFCVTFkTFhINGNoZ2haYzUyZWlJNmJlZWlCMTdzTDNyRUtEb1c0MXBTdmFaUTBTOHpVSFJIdlo1NjhVQUM1SmVCZjJzbDZwLUpDTVd6ZWVOaUFHbGFOR3RJU1pwcElpbWQ3VTVBSXBDWjcyazV1YW9UcE04RGxZWm01cV9tSEFxLXRYcw?oc=5vienna-capitals": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMiswFBVV95cUxOTThLZ2RVb0ZkaWNOWFNRQkdBWlh6S29hUkNGdTF6WkEzMVBSTUdWYU9tclpKX281VjREcVp4dTZYNnlVdHowYjJzSXI4SEwwYWN2WkN2LTJoZUl3ZGxzbVV0UFRXcnV3dXB6WFJJYjRqQV9kN2ZoWHlkbk5GN1VZSlg4NXpaQ1RYbkJvb1JjS0NabnVBYWFpLTcybjBqUUh5aU5EOGc3T25ldUNzSmo1bkRJOA?oc=5lausanne-hc": 1798060872.141849,
 "n:https://news.google.com/rss/articles/CBMiswFBVV95cUxOVjQ1WnFSZFVmWUFLdFI5V1JCZWR2Tm9lUjk3d3FxUmtDZmJ6WVdXRXprenB0Ym1JSVBkY0IzZHM1ek9wVTlfZW9Wd3dLT1lLTkJnMU9ZdjFkTkptcTJpMXpEUnVIUXExaHNfbmNLWVd4YmNjdVdwNkhCa2FnUGhNTGdnRHVEdWFpQWJnbTVMX3NpS0NhNFlSOWFwM05yX016bDB0VjJRNl81Y0p0bFppV25JNA?oc=5": 1798326152.463134,
 "n:https://news.google.com/rss/articles/CBMiswFBVV95cUxOVjQ1WnFSZFVmWUFLdFI5V1JCZWR2Tm9lUjk3d3FxUmtDZmJ6WVdXRXprenB0Ym1JSVBkY0IzZHM1ek9wVTlfZW9Wd3dLT1lLTkJnMU9ZdjFkTkptcTJpMXpEUnVIUXExaHNfbmNLWVd4YmNjdVdwNkhCa2FnUGhNTGdnRHVEdWFpQWJnbTVMX3NpS0NhNFlSOWFwM05yX016bDB0VjJRNl81Y0p0bFppV25JNA?oc=5hc-twk-innsbruck": 1798369959.773033,
@@ -33244,6 +33254,7 @@
 "n:https://news.google.com/rss/articles/CBMiugFBVV95cUxNNUE1VXYzRGVxMEIxUDdsQ0c4M2VCMVo3dk1rMVF2STRLejc5ZkhNMGlvV0x3NThyRmp4ZDNsRTRZWWk3SEpJbHpCQUVyX0ZKcDVlRFJxZXZMenJWczRYU1U4d01oMTdGMk9NME1IRkEtU3RVOS12X1R4ZXJwTmNtcHpwbUhoLXRZXzRERG5yTVNXQ1BYTmNrcGhYejZLTFo1RXFLVGNWelUwMGhGRW5JVjJEdVhaRlFrQ2c?oc=5vancouver-canucks": 1798510510.816049,
 "n:https://news.google.com/rss/articles/CBMiugFBVV95cUxNOFhXS3RrQUdoWFhyeWZtUzNNZ1ZKdnUwejRXZzd4bGxNdWJlSnFBQ1pYS1hwX3pUOW5pWTllUVoxenpjYnRTWkc4YmdhUXZ0NV9zSHdtN2N6OHRMODBPQlhRZ2Eyb242RXlXZGtabUR6LWEtV0d6ZWtwVjktdFd1RG9PdmlhYTg5aEpvZmdVa21YLUhFSjY2bmVkQTdnUGRjMG0wanJlMEZKaTFOc3A2VkpxOUpwYUtYcmc?oc=5": 1798323164.1211,
 "n:https://news.google.com/rss/articles/CBMiugFBVV95cUxNOFhXS3RrQUdoWFhyeWZtUzNNZ1ZKdnUwejRXZzd4bGxNdWJlSnFBQ1pYS1hwX3pUOW5pWTllUVoxenpjYnRTWkc4YmdhUXZ0NV9zSHdtN2N6OHRMODBPQlhRZ2Eyb242RXlXZGtabUR6LWEtV0d6ZWtwVjktdFd1RG9PdmlhYTg5aEpvZmdVa21YLUhFSjY2bmVkQTdnUGRjMG0wanJlMEZKaTFOc3A2VkpxOUpwYUtYcmc?oc=5iserlohn-roosters": 1798323164.1211,
+"n:https://news.google.com/rss/articles/CBMiugFBVV95cUxNR0RwT0ZaOGhheGl6YXl5Q2I0ZVlpLUtETVZqajEydS0tY0FYa3I5N3Q1OEx4cHJCa0w5enB5UGY2elV1bE1tRUNucVdpejVLTTQzb1d1Z3ZYVUdCYlBwV1F1SnlGVmMzS0o2eFA1UUUxZVFORWE2cWpJNFVHX29hUUc1Nkg4cTJxRVVpdUlsTjMxdVhxSTI3eF93VkVBXy12RmxqQTd5WmlST2ZNMm8zLXN6ZVhoemFCcVE?oc=5toronto-maple-leafs": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMiugFBVV95cUxNRzZBNGNMOFFkdHo0VzJSNlhLVFNPZ3hiMWNKaVdEaDFWQXBjZGFpNENDZ2FHNWMxeVFKZkhINzlKNEY3ZG5KR3VMV2NJUDRreVh0ZVR4RF9UeFdJS3NxZ3EwTlRMQl9XMFQ5N1Fqbl9RWGZIdTI2ZEl2Y3lyNHVSbnl0T3kzZTgwVWZyQ25ZTGRLRDJidHJBeDNmSld3blFzTnpxT1A0d2hxU0tSS3B0a0NDeEQ3dnBlN0E?oc=5vancouver-canucks": 1798157451.566049,
 "n:https://news.google.com/rss/articles/CBMiugFBVV95cUxNSUlqY2pDVzZZaXI5R0ktV0R5RjJ5LWNVcEcwTjJ4QzJTblg3cm44QV8tdTM4ZHcxYXhwM09hTC1mUndMR1FocWV6OXZ0emlaaHdfRGJuS01IekZmakxXeGhOQ0FHNTU2MlRuSWNkc1I1dHVEZkIySFFvbHhQRWdKalI1YnB4UUZBTHhoalRiQU5OM29nd1BxUzF2Y1M5eDdPWXEzcXBuZkV4ZzBsanRxLUdKc3JsWm5aeFE?oc=5": 1798485156.801271,
 "n:https://news.google.com/rss/articles/CBMiugFBVV95cUxNSWl1RmhRQTZYZ0g2MEJmOHI4Yk9VTVMzUjdGZEFWWW9TZXBmSzl4MWNuZ3BnZnpFbnI4OFRVSW50bFNUeGZqUEFfWVltV19XRzlkQVQ2b3NsZ3plcUtBdFpyN1pudmIzeW4wcHhQNDNQUlJtRTlwcl9IeXkxRXYzcENGS2tkdmd3VmNNV09pdTdXQ2N4aENXR0FJd09aS2tFNDZxMDg3N18wNGF3TFhlVl81NV9hSHlLNWc?oc=5buffalo-sabres": 1798161314.782588,
@@ -33876,6 +33887,7 @@
 "n:https://news.google.com/rss/articles/CBMixAFBVV95cUxOaGxQN0RySkE1ZTVpdHhXX1FJREJiQkRXb1F2SUlGdmtTRXVQbUVoWmNkWUZFX0x0WXhjcUtfRjdKek05dEx6V0QyQU5nUEVnSkVla0RCQmU5bXVJQUstU0FMWlo0amp1LTVBWDZObW8xYS1Bc0NaZHdKdlRWS3pPenJfRXlUZmhibnZINzVDbGFnUmFvLXFnVGlzWURyaE16MDJ1eThoZXlJLWlPemdoN1dxenBfTlUyV0I0SlByaWtib3Fx?oc=5ehc-freiburg": 1798326152.463134,
 "n:https://news.google.com/rss/articles/CBMixAFBVV95cUxOcE9lVGh2U1dnTjI5MjlrMzJuVFZoUlpKNzBEQ2daM3VQRENZRXRkOS1VeUwyZ2VWVnJXenRrUzJvUVp5R1Z4dHljLVdmalB0Q1Z0cnNmaFlYeDduaWg3NkF2UzJscnZhOThMcllLRUQ0ZGVITzlDenJ2X0dnXzNZY3FmbUdnVnRTU1BTYVRieEttNWJ2d2xsd0otZ3JlYWhZQ3VnbFVzeGdoampTV2lvVHM2b052VWlUMk5ubHNMNUppQ1Bw?oc=5new-jersey-devils": 1798287108.471337,
 "n:https://news.google.com/rss/articles/CBMixAFBVV95cUxOejgwbm1JcndlNE5BOUFuZklVVTVSQ1piWDR6WGNuXzF5SnVFSkNxaDdNeTNvcXp4RDBQcnN5N09IMVdMSjVvZFJoWHJoU0RqZTJEMng3cnVlVHpNeHNEZ0tSQk45X3hWbFI0Y25XNUZpRGdCa05GY0VfMXRxWllRak5ZdEVwUWo2YVJfTFZhWXVWX1UyTFBYM0RVcW0xMktCamJuSmFqZ3kxLXR5NGZVYUVTam5YZWVQNU1yQThiazRVbmJX?oc=5pioneers-vorarlberg": 1798489154.30414,
+"n:https://news.google.com/rss/articles/CBMixAFBVV95cUxPLVRxSHV4SGEwMDRQMHRUaVY2QTVUZlduYUd3NlItTFVSRV82cUp4VFMtZWlLUkpUQk94dU5fX01WYXJ0bGhhaTNLVEFBbFJSemtWQndOWEw5clhFbkVaRm1pdF9SOWdpcHNGcjF3bWVyakxnTC05TGV6UXZId1lRM2l5dUtHQkhzSlhsQXU2eHpBMHR3T1FPWmdlNWdMYjBpaXhXSl9GSmhndnBxQm9OUkh0azY0azVRMGpKbm9pZnR1Y2hS?oc=5tampa-bay-lightning": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMixAFBVV95cUxPN0NmdUVWbWFoa0oyejQwc1NwNmItazcydzZwUVFBNEFzc093ZE9zTk9wQ3dVZ0thYktkQkVDNEN5eW5aa0JoX2thZTBfZVAxbmFza1kxc1JnM3pHejNpbHd6NTRObFlDTDVqOENRRjNvQVZNdkMxN1lXRjBFMklYLXBLS0hqa29CZENZTGJGQ2ktUi1BRERfUlpjNlBYV0R1N1d6OEZBTTd5NmxRbXp4TGRFdlVIRHFwYW5vVzBBbWhOdmp4?oc=5eisbaeren-berlin": 1798578222.858444,
 "n:https://news.google.com/rss/articles/CBMixAFBVV95cUxPOTVpRmx5UjdYbDE5Wll5bl9LX3N0dnhxRzByb29nRWVLcng5WERqX3ZUMWo4alRONU9oX1Fab1A5SHg5NEtHSWhUaER6N3Fjblk4cldoQ0tFSzNTMTNHVUtkanNleG5ZS0hWcDdnM1N4aEVQU0kzamJKTlJjdWktZ3N0UlVlNHdfSWhLcVNMM2tvQ1Uxa2tyQkFRRWR0dUFoZDV0LTVZcG1KZU5wRGd4eUdHRWluWUFpMExkYm1wNlRldWF0?oc=5black-wings-linz": 1798359280.379153,
 "n:https://news.google.com/rss/articles/CBMixAFBVV95cUxPOTVpRmx5UjdYbDE5Wll5bl9LX3N0dnhxRzByb29nRWVLcng5WERqX3ZUMWo4alRONU9oX1Fab1A5SHg5NEtHSWhUaER6N3Fjblk4cldoQ0tFSzNTMTNHVUtkanNleG5ZS0hWcDdnM1N4aEVQU0kzamJKTlJjdWktZ3N0UlVlNHdfSWhLcVNMM2tvQ1Uxa2tyQkFRRWR0dUFoZDV0LTVZcG1KZU5wRGd4eUdHRWluWUFpMExkYm1wNlRldWF0?oc=5ec-red-bull-salzburg": 1798359280.379153,
@@ -33898,6 +33910,8 @@
 "n:https://news.google.com/rss/articles/CBMixAFBVV95cUxPZFMtWWwydndnUzR6RER2dTdMTnYwLUk2VjBONzhlNktRdTh2Q3hDVE9mdWVnbmZIS1VQNGU3c1F2MHE5TzRUcG5EbDVjeGRHU1JTX3lRMDVtMWJlSzE4dndIbXZoenJXdlZheTBZeE51ZEN5Z3pLX3N6TjJGOXByVlZFVTFOM1hDb3RrRHR1aFUxeTVCQjdfUEEzb082TnNGYWsydzFsSjRxSkRWSUtGdmxmeGk3UzJOMkJ2QVFCbGhHSkJT?oc=5": 1798594879.375832,
 "n:https://news.google.com/rss/articles/CBMixAFBVV95cUxPZFMtWWwydndnUzR6RER2dTdMTnYwLUk2VjBONzhlNktRdTh2Q3hDVE9mdWVnbmZIS1VQNGU3c1F2MHE5TzRUcG5EbDVjeGRHU1JTX3lRMDVtMWJlSzE4dndIbXZoenJXdlZheTBZeE51ZEN5Z3pLX3N6TjJGOXByVlZFVTFOM1hDb3RrRHR1aFUxeTVCQjdfUEEzb082TnNGYWsydzFsSjRxSkRWSUtGdmxmeGk3UzJOMkJ2QVFCbGhHSkJT?oc=5dresdner-eisloewen": 1798596748.738974,
 "n:https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFRacnJRU2t4bnZLNFowM3BEaEktcmplS0RxYndaQ3hMV3V2TEt6YS10cmZ0TlRSRXp5bjVtS2trS1BvREZPZnJqRy0xbnlBc2tjYW00MVcwaXlnUDZWYk9RUV9fVGxNb2NPbHlfVkNjMXozeDBBWnBTbDU2bjZySFBOTjhBMzlGTlZoZWNSbEptVHl6aTIzY3ByRnJ2enlyTVlBMzN4RTRlcWZxRWJsVDBEeGhHWFo5bDRxZ01SUXRkSDJ2?oc=5": 1798634770.777769,
+"n:https://news.google.com/rss/articles/CBMixAFBVV95cUxPckpDOUZVcjJlcXhZRmRpdUd6QW1qTnpVdmZsTjM5aFdweEdDM0hJU0pSSFJOZUxFTEwzZHliTXJVMlcxekk0WTVIa3d3LVVYN3MwdHpKMUhhN2M3MWpTRzZEVmFfU1UzaWRiM2tyNGJOYkItTkUzb2hkbmRidFdxVDRXS2JTN0o0bkZNQmNpWHIwbEoxLTFFd2JoOVZRLTk1Wmthc2NQZVZzYVRTZXU5cXdzNW1Hcnp0UTZqS21xUWNiUk43?oc=5dresdner-eisloewen": 1798665251.019941,
+"n:https://news.google.com/rss/articles/CBMixAFBVV95cUxPckpDOUZVcjJlcXhZRmRpdUd6QW1qTnpVdmZsTjM5aFdweEdDM0hJU0pSSFJOZUxFTEwzZHliTXJVMlcxekk0WTVIa3d3LVVYN3MwdHpKMUhhN2M3MWpTRzZEVmFfU1UzaWRiM2tyNGJOYkItTkUzb2hkbmRidFdxVDRXS2JTN0o0bkZNQmNpWHIwbEoxLTFFd2JoOVZRLTk1Wmthc2NQZVZzYVRTZXU5cXdzNW1Hcnp0UTZqS21xUWNiUk43?oc=5kassel-huskies": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMixAFBVV95cUxPdTVmNmlLVlFpbWRaVDg4dWRVcDRYTGg2MmVKbnVRY2NhNXRqd3dnN1BTTDRqSC1BNDRZVkNnWElvREQ5ZjNSbEZVRGJra2Y2SDcwSkY3UUpYd09LdnBjQmd2OXl3czNiMWRSRXBqZDY3N0NhVDJrV0JkZkwtaXFxQllzUjBCLVNBbGlaU25tcXUzZGpWdTNhNjZPcW1OTkRDQkFfRVhZT19NdW9raU1Nd29sSGcwc2dJbkRjLTRfb2JUYkpG?oc=5iserlohn-roosters": 1797908892.50581,
 "n:https://news.google.com/rss/articles/CBMixAFBVV95cUxQLTBEaXplZjR2UEltbTlWVjlWMVdoWVMxaWplQ2lVdzYzd3FPa0RIYTJyal9jVzB1R0p4dHg5VjRJdUNweDIybzJGMEhKUFBKV0xNYnZQS3JjT1R6YXo4NzNoWmxac19USHNleldKWjFmN091T3BuZHlUNHAwbXhYRGtMbkJTNm9nSXc4ZHV6d3ZWSG9BSkNPaTRMOEc0S0hlV1RiN3h5cFo4UThjSWtuYmtZLUZfWVF5UGs4cFR6Um5aRTRm?oc=5": 1798372918.878135,
 "n:https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2N4ZXAyem94QWZ3aTJGNjhUU1g3c2NMNFlUTlJXeFRudkdsZDVmVXRCVS1QalFWREd2MW8tMk5wNFg3Rmk1Z2x0MmpqTnh3MGl3YjlQdzNsdXk1Mm9LZ3QzeW9uMktjXzAzamlBUHZja2xCbEtIcGhKdWNqaDhwMExzWkVIODZ5WHZjRmtlTENNckVxN3VFdVJFRjNDaHI4NUU2UGUta05GV0NFZ2hWVG91TGJZalowRWVLWG5zeEFhaUxQ?oc=5new-jersey-devils": 1798142810.49474,
@@ -33979,6 +33993,7 @@
 "n:https://news.google.com/rss/articles/CBMixwFBVV95cUxOelFsQlFTR19wNEpFdXNjZG4yS2VHUkhfOUR3Ym9tUkVTUUI0QjFkdjd1S05CNm1ja0h3Um5hbk5ROEgyTHZKaHp2bERYS0tXM3QxREdQTnVWaElicHZ6cmdqMXpURDI0eGVoWlhGZThYaDBEWjN5MEJoOGplM3hqRkVMeDd3QW1Ddlg0aUZLX3BTX3BJbThManZZMm1ZNzFMaWZQbHlEQTBMYmVaV3hrOTV4UWxGTlN6OFluRl9sdkttVnhaVTZ3?oc=5ehc-visp": 1798372918.878135,
 "n:https://news.google.com/rss/articles/CBMixwFBVV95cUxPLVEtZkMzVFgxRmJrQ2xIRExBVW9DbWNoY0M2UUJRdldlak1vaVlCODU1WWp1ZTVraUVsWUZmYlhUNUhvcS1BY0NrV2l2X0tUX0tDWWk4ZFN6Q3dLdnNjdVZ2Vmh5TWgyYnhMbVFCWlRaN3Z3cXJvT1hwVmtHdGhUUzJyczdKMlhQNzZfcVhJM2lzb0ZZdFl0T256NEt6cTZ6N1M2MWhQb3RBR2M4MEhOWVB4RUlyUkoycXF0Q0J1TXZsRnk5WFZn?oc=5eispiraten-crimmitschau": 1798470474.345163,
 "n:https://news.google.com/rss/articles/CBMixwFBVV95cUxPMFFBSUNvVEp6VGxGdHZmbWpUQkVPdVhmY3pXZ0JEQWtJQWZfSDFWaGFacUNEMXhkZm42MHRmVGtBNXJLTk9yYUEzczlXQVBCaVQ3dU8zaThFRnFGbElqWXhDOGM0em5aWHEwblVsdjR4eU52MHRMU0UwRTZaQ19wRFBmQXdiLTB0VjUyd196dkhoN1AtUENNbDJwMVl2VmdJOGIxVkYtM0VHckRQc2dMaVVYMl9QSzR1b0FBSFBKbm9weWJicmc4?oc=5new-york-islanders": 1797898004.610458,
+"n:https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnVLVTFJTmtMNUZ0QUpjNjlQQWZCTEE1OEVkZ295LU90cGxEbGh0Q3V1cFY4T21NRnF3dEx4dGZ4TFNpZG51a3U5b2NlSEhxdUJJVU02enQ5ZVZqa1dzX21vMzZiZGNWa0p1RVdKRUFRbWpOamd0Z3RPNGFIM0loOXVnS1JHWUNzLW5QVUx1R2l4T2JYd2RzdklRb2pYRmIzTzNYOU5JTFpWc0VsalZBTWlVT1J2M3dZOHB0N3RuMHlFUVZwdFlB?oc=5kassel-huskies": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXZ6OV9PSzhjNjB3aTFqMVBqbGUzbjBqdnh4QldZU3YzNkd1am1wNTQ5b2NhdkVGcnpRQUM5VVRzTGdhRnRpWHpoSlBBTkxQTmlYdEdBbEtSTl91X1VKcHZNWmNCdWpnNWZoeTBib3RoLXhEa3c4WjdKOVNQVVFCd24tUjNSbDctUFZ2MElrQTk3TnJ1NHBfOU5nd3ZsVWd0cV91R0E2bU5iTllFTmRyN0JZOVE0LXctQ1NwRHhWZnZ6REltOVZR?oc=5": 1798628925.378861,
 "n:https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXZ6OV9PSzhjNjB3aTFqMVBqbGUzbjBqdnh4QldZU3YzNkd1am1wNTQ5b2NhdkVGcnpRQUM5VVRzTGdhRnRpWHpoSlBBTkxQTmlYdEdBbEtSTl91X1VKcHZNWmNCdWpnNWZoeTBib3RoLXhEa3c4WjdKOVNQVVFCd24tUjNSbDctUFZ2MElrQTk3TnJ1NHBfOU5nd3ZsVWd0cV91R0E2bU5iTllFTmRyN0JZOVE0LXctQ1NwRHhWZnZ6REltOVZR?oc=5ehc-freiburg": 1798628925.378861,
 "n:https://news.google.com/rss/articles/CBMixwFBVV95cUxPQXpzOU9lem9kTnhiaXBreTFmSkJ0VGcyUWQ3N29QTzRiM2tHZ182czBvTlZXOTNLMUxxOGFQX2tpdzhfQl8zOEJZTUFIY2FTUndCRk1FR2xzTloyV0FiTUp4clo4Q2trZk5WZDl4Z0ZfaFNMbDRxaVA4ZXNvWlUwcFF1VmdUWkhSdk5jUVVJSXdycnA3dmZxX3NWSm02b1ZBcFV3elBQdkg2Q0lmQUNLVENPc3FnZzg0NlJEMVp4N1pHYmMycnpj?oc=5duesseldorfer-eg": 1798107516.546093,
@@ -34000,6 +34015,7 @@
 "n:https://news.google.com/rss/articles/CBMixwFBVV95cUxPdHlqUWk0YUNGY0ZHeGJQVnJodGdvb3ROWk9KTzVJUWJtVE1CalFEWWYyLTM0ZEsySGpJbmxEUHBQUmJfdVVOel90UG85bFRha0Z3QXBpeWdoR1dfRkZveHBEcDJtaWtFblMyOGxHYm9MeXh0LUdaZmNCRWZYNzh0RmlyS3dER2w2eUs3VFRrYWIyeTdBZVg4WDg0aEVSWm9MOUxwRE13NHNQam1oWVZxUURiVVlxUVBiQ0FWMVFaekkyX2kwdnRj?oc=5washington-capitals": 1797805201.726543,
 "n:https://news.google.com/rss/articles/CBMixwFBVV95cUxQM0R2WVBqaTdVbFRLYTA2MFk4NmYwNnh1YU84UmYzdXVhb0dWUkNQZlFKaTJ4enp2TW5vc05xYUNoeERyUXFxN1hLTzJSVFA1NUZoSGtIc2k3b2JlcWJ5TWFueTBqRHlFQnFuUnZCT2Y3b2RkWXBjc3psZ0pXcmJ6VjdyV0ZDcC1GZEJzQ182YlJfY2ZINkUwNnFDdVlXdGx2b2NBaFVubW9hT29wbzlURXg4Z3E5aFp4QU1JX2RCem9jVnVpYmNF?oc=5grizzlys-wolfsburg": 1797786852.964717,
 "n:https://news.google.com/rss/articles/CBMixwFBVV95cUxQM0R2WVBqaTdVbFRLYTA2MFk4NmYwNnh1YU84UmYzdXVhb0dWUkNQZlFKaTJ4enp2TW5vc05xYUNoeERyUXFxN1hLTzJSVFA1NUZoSGtIc2k3b2JlcWJ5TWFueTBqRHlFQnFuUnZCT2Y3b2RkWXBjc3psZ0pXcmJ6VjdyV0ZDcC1GZEJzQ182YlJfY2ZINkUwNnFDdVlXdGx2b2NBaFVubW9hT29wbzlURXg4Z3E5aFp4QU1JX2RCem9jVnVpYmNF?oc=5schwenninger-wild-wings": 1797786852.964717,
+"n:https://news.google.com/rss/articles/CBMixwFBVV95cUxQSC1GdXJBbmtKUzU1NXRnRTlaWFp4MUd3NG5NQndYYi1CU0ZwZGVvUFF2RHNCTFlORmU3dllPTFZBQkxBa3k0SGZVSmpuTWxFSjBaUXVjdmVaWW1hMmI2Ykk3SmZielFNczhPZzdadnA2UnZTRVNUNURGeUR6dVdzMTF1aVRRN1F6cl9ETTJnOHh5Qm9lckZuZ0hmZF9LZ1ZxZVNQYmh2WjZlenJjb3FtSl9YejFzMmRMSVBrNFh2NUYwZUpYV2Zz0gHjAUFVX3lxTE9EVHVKUENJOFBsdHZxcU9VR204NTk3R0FoLWg3cmFQS3ZOWHYweEpjOHU5R01WblpqNjFEamRtc09EVlQ0bVlZRmN2NlNweklfaFB2dGNmb3dvTE5ibVdDREloeUFKMVVVeHlRYV9RcUZQdlpjcFQyU1RmWjB5SlpDZnp0N3pFdDJlclVoSXpISnROMzIzNkZFWWE4YUliSzJ3bll4aURQUmpDbjMxMEZqTmxnRkxRNVFPem5LMUlyajEteUg2enhKcFR0VjVuS1phNzJBR0VsU1laSGFCVWR5dnRZ?oc=5lausitzer-fuechse": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMixwFBVV95cUxQT0JMNWRnVlN3OGlLcnM4djJKUjZzZlJ2dGFwaFFRS0JPTm9nSGhPVDdDeW0wcFRGXzRINkZVWE9VRTRGOEJEWEFLVExvaFFUMGtSMENQZTBvLVZzQlNBa1p4bkNmdHAwZUpveWgtVzFoczBRT1A5c2VDLXVHM3RTN1ZMd2FaOERVVlN5bmp6b0x5SHNkSldmLUdCM3VETE8tb0VDbWVNN3plZjVyWHY0OG5iT2FoNHVNN2docEF4RURHbzJPYUNN?oc=5los-angeles-kings": 1797797387.162549,
 "n:https://news.google.com/rss/articles/CBMixwFBVV95cUxQTnU3U2tNQjE5WU1jN3FxdS1LNEhzOUZnbHpKWDFldk56YTJfcFdKdGhZOHJEM2lxY1lLUTAwLVd6aU9XOWlhNlcyaFpkczVueG1VZ2FsMFdkRHdDeFZwYlkxeWxVQUZ2eGlSWkFtUWRCdXRpSnpMb0o4LUZuenpWVXg0TjZfNnlkTUx4NGdKenhkeEh6bDFQeVFiY2xtZ0pKTG51YU4tUF9jMzRHa0IyWS1OMjFfNkRxSUVtN1ZXSHJJNDFwS3dZ?oc=5ev-zug": 1798064907.980874,
 "n:https://news.google.com/rss/articles/CBMixwFBVV95cUxQTnU3U2tNQjE5WU1jN3FxdS1LNEhzOUZnbHpKWDFldk56YTJfcFdKdGhZOHJEM2lxY1lLUTAwLVd6aU9XOWlhNlcyaFpkczVueG1VZ2FsMFdkRHdDeFZwYlkxeWxVQUZ2eGlSWkFtUWRCdXRpSnpMb0o4LUZuenpWVXg0TjZfNnlkTUx4NGdKenhkeEh6bDFQeVFiY2xtZ0pKTG51YU4tUF9jMzRHa0IyWS1OMjFfNkRxSUVtN1ZXSHJJNDFwS3dZ?oc=5sc-rapperswil-jona-lakers": 1798225627.941678,
@@ -34267,6 +34283,7 @@
 "n:https://news.google.com/rss/articles/CBMizwFBVV95cUxPXzRyZ1VSdnlqTW4wMDRUelpqNUN0R0JIbUdzQjN2LWlFNGJrMlBlM2gyTmtNbFc0Y1hZMnpzUUVDcS04M3lGbU85VU1RdlhNUkJGZW1BaFM2N1NRU2FyTEE1YjdxQlY1VkpxM0pNWVlKMWdtY3Y0R0Y2WW5lSERFOHo4NkliRzlNcUNZYlNPSHpPQ015b0JwcThCNWdHM2pyVVF4cjVUeWRjS3ItUENEd3p4ZnVDaXgzNzNkanRJeV81REhYb3BTV3Q4MzNJdk0?oc=5toronto-maple-leafs": 1798643491.085489,
 "n:https://news.google.com/rss/articles/CBMizwFBVV95cUxPa2Z4WGJCR21rb25qSU41eE9GV2Y5RzlCTFpBVlByV0ppNEVBNUJUaHZhNTZkQlhPTlUweVNycHpPMUdvVTBuVHZRWjlEUlVYMDNIeEVmY1I3c1hCb05kamlQVkttdlNNQndqZjZTR0VIWTA1NkRhaWg1eEhOSTZMTW4yclk1YjFlaWlJb2xhSnlxMzRzRHZrTDYtc0FFTkZZNlV6QXkxM0tvbkJNR3NlS0dFRnlaRkFtcW9Md01aUWE5eTJta01NVzFHQ3hzLWvSAboBQVVfeXFMUGhoUDVuZWFUQnZLc0U3UWJzRHBCSWJ4Q2REWHVnQm84aVRrYjZkdjdLRjJKMmlYcW43ay00ZkVVTmpUbXVVZ1hYNXZhNVVIanBMOVlHaUZ5WU9GWGJwQ1FTX2lxY18xQVhrMGpacGZJR2N1bXRHdFRVU1YxQlR3c3U3WHRUWHgxekh0d2pReXQ3cndyR0EzR3N1cl9yZ2tzTXlMNzQwbFBFQ3JValZzQTVzS0Z4VlMwd3Jn?oc=5florida-panthers": 1798146660.791855,
 "n:https://news.google.com/rss/articles/CBMizwFBVV95cUxPelk3d0xsd2ktdFExdHRyRVF1YzVLOUNPV2ZqbTUtR00zX1V5Q3U3ZDZMdncySWlrR0ZsbS1NaXMwWmJldzRINzN2MGNEc0Z6YXBqS0Rtbk5RN1UyNHhPbTBoN3BJbXpTREcxZWhQMlFvNU9JUm5nUXN4M04tTUhNcmxiNkFLbGRTRnRoVUJvNER1QWRHQk9xWWljamFacUduVF9oZ0M2Xzc5dTNGY1JreXFnMW1yblI0LU05eTY2a0d4cWoxRkFKejg4U1dzaGM?oc=5": 1798518414.421729,
+"n:https://news.google.com/rss/articles/CBMizwFBVV95cUxPelk3d0xsd2ktdFExdHRyRVF1YzVLOUNPV2ZqbTUtR00zX1V5Q3U3ZDZMdncySWlrR0ZsbS1NaXMwWmJldzRINzN2MGNEc0Z6YXBqS0Rtbk5RN1UyNHhPbTBoN3BJbXpTREcxZWhQMlFvNU9JUm5nUXN4M04tTUhNcmxiNkFLbGRTRnRoVUJvNER1QWRHQk9xWWljamFacUduVF9oZ0M2Xzc5dTNGY1JreXFnMW1yblI0LU05eTY2a0d4cWoxRkFKejg4U1dzaGM?oc=5kassel-huskies": 1798665251.019941,
 "n:https://news.google.com/rss/articles/CBMizwFBVV95cUxPelk3d0xsd2ktdFExdHRyRVF1YzVLOUNPV2ZqbTUtR00zX1V5Q3U3ZDZMdncySWlrR0ZsbS1NaXMwWmJldzRINzN2MGNEc0Z6YXBqS0Rtbk5RN1UyNHhPbTBoN3BJbXpTREcxZWhQMlFvNU9JUm5nUXN4M04tTUhNcmxiNkFLbGRTRnRoVUJvNER1QWRHQk9xWWljamFacUduVF9oZ0M2Xzc5dTNGY1JreXFnMW1yblI0LU05eTY2a0d4cWoxRkFKejg4U1dzaGM?oc=5starbulls-rosenheim": 1798518414.421729,
 "n:https://news.google.com/rss/articles/CBMizwFBVV95cUxQMDM0WU85M0hZVndoOEVoUkxERXpiQ25nMF96R3R2c3hWN0VmenhmUkRqZ2ZMNUQ1c2pkbkJvWmNSVlJOdjAtSWcwSTJ6M2M5TTlwcU8zZVBrWmxSSXFWS2MtM0JkVTFpSkZNMTRHUlFsOGYzV3dKdW9jM3BzdnZ4YUdhM0NLaGRUU3NaQlhMeG5fN3NXa19pQmNod1VjQzFtNFJyalJrYzBKSHBtZHdVcXRoWGd0U2ZlWnoyOVJQWklkZFItZ1hnSm1Lcm1GMFE?oc=5edmonton-oilers": 1798586125.618051,
 "n:https://news.google.com/rss/articles/CBMizwFBVV95cUxQNkJ2ZWNyYU9VRjZxQUZsb3UyZHg4Y2FFczdnbHRyVkkxZ3JmMnp2alppUGtsenVTQ3VkQ29GSW5jOTZiZGpFZlpaek50TXRhOUQ4TVlYSFo3dW1MdkpsSnVHeUxHSWJaS3NUQlBiUkhMVzBqcmJ2X0FNVHBHMFVpMzQwQTZCazAta19nZXZmM1o2VUwzXzVobGswSTdHTmJURGhMWTlDdEZaMkc4dDd1b0xsNGQxc2JRSTJ0d3NjenhTdnhNUV9PbEpuNldiSG8?oc=5vegas-golden-knights": 1798049933.145893,
@@ -34383,6 +34400,7 @@
 "n:https://www.hockey-news.info/personalnot-icehl-team-sucht-dringend-verstaerkung/": 1798628925.378861,
 "n:https://www.hockey-news.info/pioneers-head-coach-ojanen-vor-drittem-duell-mit-bozen-begegnungen-waren-hart-umkaempft/": 1797883272.244228,
 "n:https://www.hockey-news.info/pioneers-vorarlberg-besiegen-auch-den-hc-bozen/": 1797972808.05776,
+"n:https://www.hockey-news.info/pioneers-vorarlberg-besiegen-den-hc-pustertal-erneut/": 1798665251.019941,
 "n:https://www.hockey-news.info/pioneers-vorarlberg-ueberraschen-beim-kac/": 1797792485.477171,
 "n:https://www.hockey-news.info/pustertal-behaelt-gegen-graz99ers-seine-weisse-weste/": 1797969137.888858,
 "n:https://www.hockey-news.info/pustertal-startet-mit-heimerfolg-aus-der-weihnachtspause/": 1798312755.869162,
@@ -34700,6 +34718,7 @@
 "t:48 schuesse auf haie tor muenchen zu stark kec verliert zweites spiel unter kofl:koelner-haie": 1798578222.858444,
 "t:49 strafminuten pinguins verlieren ruppiges spiel nach verlaengerung buten un bi:fischtown-pinguins": 1797784608.583879,
 "t:49 strafminuten pinguins verlieren ruppiges spiel nach verlaengerung sportschau :fischtown-pinguins": 1797850893.531742,
+"t:4k washington capitals vs new york islanders live free steady:new-york-islanders": 1798665251.019941,
 "t:5 0 erfolg gegen die innsbrucker haie eishockey magazin com": 1797955271.657047,
 "t:5 0 erfolg gegen die innsbrucker haie eishockey magazin com:ec-kac": 1797970078.910487,
 "t:5 0 erfolg gegen die innsbrucker haie eishockey magazin com:vienna-capitals": 1797909916.843819,
@@ -34814,6 +34833,7 @@
 "t:adler bleiben vor weihnachten ohne punkte eishockey net:ec-vsv": 1798016651.524247,
 "t:adler bleiben vor weihnachten ohne punkte eishockey net:fehervar-av19": 1798046952.265939,
 "t:adler feiern auswaertssieg in budapest eishockey net:ec-vsv": 1797826134.319126,
+"t:adler feiern overtime sieg zum jahresabschluss ec idm waermepumpen vsv:ec-vsv": 1798665251.019941,
 "t:adler lassen beim 4 1 sieg die herzen leuchten tigers erleben bitteren abend und:straubing-tigers": 1798060872.141849,
 "t:adler mannheim beim spengler cup mit perlini und lucchini mannheimer morgen:adler-mannheim": 1798293916.216934,
 "t:adler mannheim die mannheimer eishockeycracks als teilzeitarbeiter rhein neckar :adler-mannheim": 1798427707.830038,
@@ -35560,6 +35580,7 @@
 "t:blues get past lightning in shootout sweep four game road trip nhl com:st-louis-blues": 1798009948.253246,
 "t:blues get past lightning in shootout sweep four game road trip nhl com:tampa-bay-lightning": 1798028301.163394,
 "t:blues sense vibe around city of fans excitement after sweeping road trip the hoc:st-louis-blues": 1798333988.039397,
+"t:blues sign dagenais to 3 year entry level contract nhl com:st-louis-blues": 1798665251.019941,
 "t:blues taking calls on mcmichael mctavish the fourth period:st-louis-blues": 1798218920.890004,
 "t:blues vs lightning dec 22 2026 pregame espn:tampa-bay-lightning": 1797952378.202492,
 "t:blutige nase und ein schockmoment so knackt rosenheim tabellenfuehrer duesseldor": 1797829478.987657,
@@ -35941,6 +35962,8 @@
 "t:capitals holen ehemaligen asiago topscorer matteo gennaro in die liga zurueck ei:hcb-suedtirol": 1798149602.240115,
 "t:capitals holen ehemaligen asiago topscorer matteo gennaro in die liga zurueck ei:vienna-capitals": 1798200313.643242,
 "t:capitals holen ehemaligen asiago topscorer matteo gennaro in die liga zurueck vi:vienna-capitals": 1798088771.337487,
+"t:capitals im semifinale nach 4 0 gegen znojmo serie mit 4 1 entschieden eishockey:hc-twk-innsbruck": 1798665251.019941,
+"t:capitals im semifinale nach 4 0 gegen znojmo serie mit 4 1 entschieden eishockey:vienna-capitals": 1798665251.019941,
 "t:capitals kaempfen um ersten heimsieg gegen kac seit jaenner 2023 peter linden:vienna-capitals": 1798593849.466036,
 "t:capitals look to enter holiday break on high note against maple leafs the hockey:washington-capitals": 1797805201.726543,
 "t:capitals look to slow dangerous oilers in washington knbr:washington-capitals": 1798488117.489643,
@@ -35977,6 +36000,7 @@
 "t:capitals vs blue jackets prediction odds team news and the goalie call squawka:washington-capitals": 1798284282.954687,
 "t:capitals vs islanders line combinations odds preview dec 30 inside the rink:new-york-islanders": 1798657282.737849,
 "t:capitals vs islanders line combinations odds preview dec 30 inside the rink:washington-capitals": 1798657282.737849,
+"t:capitals vs islanders live updates washington goes for fourth straight win as al:washington-capitals": 1798665251.019941,
 "t:capitals vs maple leafs tickets on sale in washington ticketnews:washington-capitals": 1798200313.643242,
 "t:capitals vs oilers live updates alex ovechkin one point shy of 1 700 entering fi:edmonton-oilers": 1798506571.072552,
 "t:capitals vs oilers live updates alex ovechkin one point shy of 1 700 entering fi:washington-capitals": 1798506571.072552,
@@ -35985,6 +36009,7 @@
 "t:caps battle with oilers nhl com:washington-capitals": 1798427707.830038,
 "t:caps blank leafs ahead of break nhl com": 1797902964.69919,
 "t:caps blank leafs ahead of break nhl com:washington-capitals": 1797895089.565962,
+"t:caps display comeback culture nhl com:washington-capitals": 1798665251.019941,
 "t:caps fall to blues 5 2 washington capitals nhl com:washington-capitals": 1797793421.478193,
 "t:caps get first look at isles nhl com": 1798594879.375832,
 "t:caps get first look at isles nhl com:washington-capitals": 1798586125.618051,
@@ -36341,6 +36366,7 @@
 "t:dallas stars 1 ottawa senators 4 1st 6 00 yahoo sports:ottawa-senators": 1798593849.466036,
 "t:dallas stars 2 montreal canadiens 3 final score results recap box score stats ya:montreal-canadiens": 1798430587.99932,
 "t:dallas stars 2026 27 nhl playoff odds and projections the new york times:dallas-stars": 1797938660.793899,
+"t:dallas stars 2026 27 nhl regular season skating stats espn:dallas-stars": 1798665251.019941,
 "t:dallas stars beat calgary flames 5 2 but lose top scorer jason robertson to inju:calgary-flames": 1798208035.838158,
 "t:dallas stars coach glen gulutzan goes off on officials over controversial overti:dallas-stars": 1798430587.99932,
 "t:dallas stars defenseman kyle burroughs goalie cal petersen clear waivers dallass:dallas-stars": 1798575310.586918,
@@ -36389,6 +36415,7 @@
 "t:daniel alfredsson appears to have been spared the axe in toronto the hockey news:ottawa-senators": 1798517367.706785,
 "t:dans daily brawl in fla trade speculation penguins embarrassed pittsburgh hockey:pittsburgh-penguins": 1798383667.518868,
 "t:dans daily superstar trade talk draft prospects to watch penguins pressure pitts:pittsburgh-penguins": 1798125072.960853,
+"t:dans daily top d man considers trade usa wins again penguins humbled pittsburgh :pittsburgh-penguins": 1798665251.019941,
 "t:dans daily unexpected cap rise goalie trade market penguins claim pittsburgh hoc:pittsburgh-penguins": 1797790486.375465,
 "t:das ausnahmetalent soll die u20 nati zum erfolg fuehren schwinge keine grossen r": 1798312755.869162,
 "t:das ausnahmetalent soll die u20 nati zum erfolg fuehren schwinge keine grossen r:ehc-biel-bienne": 1798291079.358535,
@@ -36421,6 +36448,8 @@
 "t:das sind die interessantesten spieler der liga rang 50 bis 41 watson": 1798541757.654866,
 "t:das sind die interessantesten spieler der liga rang 50 bis 41 watson:ehc-kloten": 1798542674.837853,
 "t:das sind die interessantesten spieler der liga rang 50 bis 41 watson:hc-ambri-piotta": 1798542674.837853,
+"t:das war kein feuerwerk kassel huskies verlieren zum jahresabschluss in dresden h:dresdner-eisloewen": 1798665251.019941,
+"t:das war kein feuerwerk kassel huskies verlieren zum jahresabschluss in dresden h:kassel-huskies": 1798665251.019941,
 "t:das war schwaben 2026 der grosse donau 3 fm jahresrueckblick donau 3 fm:memmingen-indians": 1798016651.524247,
 "t:das waren unsere sportmomente des jahres was war deiner watson:hc-fribourg-gotteron": 1798564293.578561,
 "t:david pagnotta shares key update on william nylander future with maple leafs mar:toronto-maple-leafs": 1798153486.82421,
@@ -36666,6 +36695,9 @@
 "t:del2 in weisswasser so schoen und stressig wird weihnachten fuer trainer kreutze:lausitzer-fuechse": 1797944441.966559,
 "t:del2 in weisswasser spaete bescherung fuechse besiegen bad nauheim mit starkem e:ec-bad-nauheim": 1798059831.165581,
 "t:del2 in weisswasser spaete bescherung fuechse besiegen bad nauheim mit starkem e:lausitzer-fuechse": 1798059831.165581,
+"t:del2 jetzt im liveticker entscheidung faellt in der overtime dritte starbulls pl": 1798665251.019941,
+"t:del2 jetzt im liveticker entscheidung faellt in der overtime dritte starbulls pl:ravensburg-towerstars": 1798665251.019941,
+"t:del2 jetzt im liveticker entscheidung faellt in der overtime dritte starbulls pl:starbulls-rosenheim": 1798665251.019941,
 "t:del2 jetzt im liveticker prestige derby zu weihnachten haelt die starbulls serie": 1798289131.585049,
 "t:del2 jetzt im liveticker prestige derby zu weihnachten haelt die starbulls serie:bietigheim-steelers": 1798290046.318425,
 "t:del2 jetzt im liveticker prestige derby zu weihnachten haelt die starbulls serie:duesseldorfer-eg": 1798290046.318425,
@@ -36881,6 +36913,7 @@
 "t:devils face their biggest test yet in the jack hughes era following the break he:new-jersey-devils": 1798210883.495196,
 "t:devils fall short to nashville predators on new jersey:new-jersey-devils": 1797881324.241283,
 "t:devils fans told to stop blaming jesper bratt for recent struggles yahoo sports:new-jersey-devils": 1798096815.367715,
+"t:devils film room jake allen and the goals that keep coming new jersey hockey now:new-jersey-devils": 1798665251.019941,
 "t:devils game 38 holiday finale lines how to watch at rangers new jersey hockey no:new-jersey-devils": 1797908892.50581,
 "t:devils game 39 holiday return lines how to watch at sabres new jersey hockey now:buffalo-sabres": 1798262843.190352,
 "t:devils game 39 holiday return lines how to watch at sabres new jersey hockey now:new-jersey-devils": 1798262843.190352,
@@ -37771,6 +37804,7 @@
 "t:eispiraten crimmitschau muessen sich mit dezimierter abwehr im penaltyschiessen :eispiraten-crimmitschau": 1798531887.193056,
 "t:eispiraten crimmitschau muessen sich mit dezimierter abwehr im penaltyschiessen :ravensburg-towerstars": 1798531887.193056,
 "t:eispiraten crimmitschau saisontrikots 2025 26 eishockey magazin com:eispiraten-crimmitschau": 1797908892.50581,
+"t:eispiraten crimmitschau starker auftritt in duesseldorf wird nicht mit punkten b:eispiraten-crimmitschau": 1798665251.019941,
 "t:eispiraten crimmitschau verlieren heimspiel gegen freiburg entscheidung faellt i:ehc-freiburg": 1798492066.987281,
 "t:eispiraten crimmitschau verlieren heimspiel gegen freiburg entscheidung faellt i:eispiraten-crimmitschau": 1798492066.987281,
 "t:eispiraten crimmitschau verspielen in 55 sekunden den moeglichen derbysieg gegen:bietigheim-steelers": 1797786852.964717,
@@ -37980,6 +38014,7 @@
 "t:faulk edvinsson score goals to lift red wings to 4 1 victory over lightning boze:detroit-red-wings": 1797819126.40185,
 "t:fc aarau scheitert mit einsprache gegen sperre von van der werff https www kicke:hc-la-chaux-de-fonds": 1797945489.998506,
 "t:fehervar av19 feiert auswaertserfolg bei olimpija ljubljana": 1798664303.969795,
+"t:fehervar av19 feiert auswaertserfolg bei olimpija ljubljana hockey news info:fehervar-av19": 1798665251.019941,
 "t:fehervar av19 vs ferencvarosi tc ergebnis 28 12 26 hockeyweb:fehervar-av19": 1798588805.540196,
 "t:fehervar holt in villach seinen vierten auswaertssieg der saison": 1797972808.05776,
 "t:fehervar holt in villach seinen vierten auswaertssieg der saison hockey news inf:ec-vsv": 1798110358.73953,
@@ -38002,6 +38037,7 @@
 "t:finnischer stuermer wird vom trainingsgast zum ehcb spieler blick": 1798099664.372183,
 "t:finnischer stuermer wird vom trainingsgast zum ehcb spieler blick:ehc-kloten": 1798268550.790836,
 "t:fire away nhl com:calgary-flames": 1798628925.378861,
+"t:first impressions for a night maple leafs looked like what we expected this year:toronto-maple-leafs": 1798665251.019941,
 "t:first shift dec 26 vs cbj nhl com:washington-capitals": 1798341780.602172,
 "t:fischtown fan faehrt mit dem fahrrad zu allen auswaertsspielen buten un binnen:fischtown-pinguins": 1797883272.244228,
 "t:fischtown pinguins bremerhaven versuessen sich das weihnachtsfest dank hauchduen:fischtown-pinguins": 1798182742.73295,
@@ -38711,6 +38747,8 @@
 "t:hc pustertal klettert in tabelle nach oben rainews:hc-pustertal": 1798324194.218881,
 "t:hc pustertal schlaegt den vsv mit 5 3 italien news:hc-pustertal": 1798315653.519498,
 "t:hc pustertal schlaegt den vsv mit 5 3 italien news:pioneers-vorarlberg": 1798315653.519498,
+"t:hc pustertal verliert bei den pioneers vorarlberg mit 2 5 italien news:hc-pustertal": 1798665251.019941,
+"t:hc pustertal verliert bei den pioneers vorarlberg mit 2 5 italien news:pioneers-vorarlberg": 1798665251.019941,
 "t:hc pustertal verliert bei ftc telekom in budapest mit 1 4 italien news:fehervar-av19": 1797787226.158748,
 "t:hc pustertal verliert bei ftc telekom in budapest mit 1 4 italien news:hc-pustertal": 1797787226.158748,
 "t:hc pustertal vsv reist als aussenseiter nach bruneck kleine zeitung:hc-pustertal": 1798304848.393224,
@@ -39073,6 +39111,7 @@
 "t:how to watch mammoth vs kings tv channel and streaming options for december 26 t:los-angeles-kings": 1798323164.1211,
 "t:how to watch mammoth vs kings tv channel and streaming options for december 26 t:utah-mammoth": 1798323164.1211,
 "t:how to watch maple leafs vs canadiens tv channel and streaming options for decem:toronto-maple-leafs": 1798330062.011357,
+"t:how to watch maple leafs vs kings tv channel and streaming options for december :los-angeles-kings": 1798665251.019941,
 "t:how to watch maple leafs vs red wings tv channel and streaming options for decem:detroit-red-wings": 1797966120.190489,
 "t:how to watch new york rangers vs detroit red wings for free tonight nj com:new-york-rangers": 1798582235.65837,
 "t:how to watch oilers vs capitals tv channel and streaming options for december 28:washington-capitals": 1798477242.79739,
@@ -39291,6 +39330,7 @@
 "t:in der ferne gemischte gefuehle bei suedtirols ihl teams sportnews bz:hc-pustertal": 1797787226.158748,
 "t:in der offensive platzen knoten deg feiert torreiche weihnachten der 5 1 heimsie:duesseldorfer-eg": 1798107516.546093,
 "t:in der offensive platzen knoten deg feiert torreiche weihnachten der 5 1 heimsie:memmingen-indians": 1798104532.657821,
+"t:in der verlaengerung beendete der kac das wiener festspiel kurier:vienna-capitals": 1798665251.019941,
 "t:in final scheduled game vs mcdavid ovechkin gets 1 700th point as capitals win e:washington-capitals": 1798524283.337244,
 "t:in front of gretzky and other hockey legends the mammoth show they can beat almo:new-jersey-devils": 1798618028.376892,
 "t:in front of gretzky and other hockey legends the mammoth show they can beat almo:utah-mammoth": 1798618028.376892,
@@ -39327,6 +39367,7 @@
 "t:insider reveals intriguing john gibson trade update amid red wings goalie logjam:detroit-red-wings": 1797881324.241283,
 "t:instant reaction maple leafs pick up a point still drop 7th straight game the le:toronto-maple-leafs": 1798347659.34745,
 "t:iowa extends point streak to seven wins 2 1 in shootout iowa wild:minnesota-wild": 1798604761.489359,
+"t:is kings kirsanov the next best defensemen in los angeles los angeles sports nat:los-angeles-kings": 1798665251.019941,
 "t:is kirby dach settling into a reliable role with detroit red wings detroit free :detroit-red-wings": 1797876404.978879,
 "t:is maple leafs head coach jim hiller concerned about his job security going into:toronto-maple-leafs": 1798031149.576055,
 "t:is this the best edmonton oilers goaltending of the connor mcdavid era firstcoas:edmonton-oilers": 1798082066.473986,
@@ -39868,6 +39909,7 @@
 "t:lausitzer fuechse drehen derby im sahnpark dresdner eisloewen verlieren mdr de:lausitzer-fuechse": 1797784608.583879,
 "t:lausitzer fuechse in bietigheim heute mit mehreren ausfaellen niederlausitz aktu:bietigheim-steelers": 1798495965.529692,
 "t:lausitzer fuechse in bietigheim heute mit mehreren ausfaellen niederlausitz aktu:lausitzer-fuechse": 1798459819.224808,
+"t:lausitzer fuechse keine punkte mehr im alten jahr saechsische zeitung:lausitzer-fuechse": 1798665251.019941,
 "t:lausitzer fuechse und starbulls rosenheim auf die kassel huskies warten zwei top": 1798187716.97734,
 "t:lausitzer fuechse und starbulls rosenheim auf die kassel huskies warten zwei top:ec-bad-nauheim": 1798233462.528937,
 "t:lausitzer fuechse und starbulls rosenheim auf die kassel huskies warten zwei top:kassel-huskies": 1798186715.109167,
@@ -40170,6 +40212,7 @@
 "t:mailand spiele neue bestimmungen fuer bozen und pustertal sportnews bz:hcb-suedtirol": 1798149602.240115,
 "t:major update as daniel alfredsson makes his return to the maple leafs bench mark:toronto-maple-leafs": 1798305887.565077,
 "t:major update on ilya sorokin injury status for the new york islanders markerzone:new-york-islanders": 1798560433.304945,
+"t:makar s game winning goal leads avalanche past blues 5 3 colorado avalanche nhl :colorado-avalanche": 1798665251.019941,
 "t:making a case for nico daws as the winnipeg jets no 1 goalie yahoo sports:winnipeg-jets": 1797876404.978879,
 "t:mal schwach mal stark die kassel huskies sind auf der suche nach bestaendigkeit ": 1797929124.909543,
 "t:mal schwach mal stark die kassel huskies sind auf der suche nach bestaendigkeit :eispiraten-crimmitschau": 1798035254.137628,
@@ -40188,6 +40231,7 @@
 "t:mammoth try to be more aggressive on visit to canucks field level media:utah-mammoth": 1797820164.144644,
 "t:mammoth try to be more aggressive on visit to canucks southern sports today:utah-mammoth": 1797819126.40185,
 "t:mammoth unveil new ball hockey facility in sandy deseret news:utah-mammoth": 1798498956.690591,
+"t:mammoth utah roots hockey telegraphherald com:utah-mammoth": 1798665251.019941,
 "t:mammoth vs kings dec 26 2026 pregame espn:los-angeles-kings": 1798201348.845041,
 "t:mammoth vs kings dec 26 2026 pregame espn:utah-mammoth": 1798200313.643242,
 "t:mammoth vs kings live score december 26 2026 fox sports:los-angeles-kings": 1798272391.593395,
@@ -40682,6 +40726,7 @@
 "t:nachtraegliche strafe und busse gegen hcd spieler blick:hc-davos": 1797794470.67179,
 "t:nachwuchs update vor dem jahreswechsel 2026 27 zsc lions:gck-lions": 1798021546.307008,
 "t:naechste hiobsbotschaft ein weiterer verletzter bei red bull salzburg hockey new:ec-red-bull-salzburg": 1797786852.964717,
+"t:naechster kac sieg in der bundeshauptstadt ec kac klagenfurt:ec-kac": 1798665251.019941,
 "t:naechster pioneers knaller shootout sieg gegen bozen laola1:black-wings-linz": 1798027239.706944,
 "t:naechster pioneers knaller shootout sieg gegen bozen laola1:ec-kac": 1798121174.815356,
 "t:naechster pioneers knaller shootout sieg gegen bozen laola1:ec-red-bull-salzburg": 1798024393.601018,
@@ -41310,6 +41355,7 @@
 "t:niemi long time sharks goalie dies at 43 san jose hockey now:san-jose-sharks": 1797793421.478193,
 "t:niemi long time sharks goalie dies at 43 yahoo sports:san-jose-sharks": 1797793421.478193,
 "t:nikita kucherov s latest admission might disqualify the vegas golden knights veg:vegas-golden-knights": 1798326152.463134,
+"t:nikita kucherov suspended trade being pursued by lightning after jon cooper inci:tampa-bay-lightning": 1798665251.019941,
 "t:nikita scherbak kehrt zu ex klub zurueck": 1798181830.140307,
 "t:nikita scherbak kehrt zu ex klub zurueck hockey news info:ec-vsv": 1798272391.593395,
 "t:niklas jentsch chh eishockey magazin com": 1797826134.319126,
@@ -41410,6 +41456,9 @@
 "t:nuts bolts back to back opens in raleigh nhl com:tampa-bay-lightning": 1798416818.56096,
 "t:nuts bolts home for the holidays nhl com:nashville-predators": 1797912398.678803,
 "t:nuts bolts home for the holidays nhl com:tampa-bay-lightning": 1797899046.920427,
+"t:nuts bolts new year s eve showdown nhl com:carolina-hurricanes": 1798665251.019941,
+"t:nuts bolts new year s eve showdown nhl com:nashville-predators": 1798665251.019941,
+"t:nuts bolts new year s eve showdown nhl com:tampa-bay-lightning": 1798665251.019941,
 "t:nuts bolts quick turnaround in tampa nhl com:tampa-bay-lightning": 1798517367.706785,
 "t:ny islanders coach pete deboer raises expectations for the team s top line playe:new-york-islanders": 1798499974.786159,
 "t:ny islanders coach shares updates on ryan pulock anthony duclair sports illustra:new-york-islanders": 1798056737.288715,
@@ -41763,6 +41812,8 @@
 "t:pioneers verlieren in ungarn deutlich eishockey net:fehervar-av19": 1797787226.158748,
 "t:pioneers verlieren in ungarn deutlich eishockey net:pioneers-vorarlberg": 1797787226.158748,
 "t:pioneers vorarlberg besiegen auch den hc bozen": 1797972808.05776,
+"t:pioneers vorarlberg besiegen den hc pustertal erneut": 1798665251.019941,
+"t:pioneers vorarlberg bezwingen pustertal trotz personalsorgen vol at:pioneers-vorarlberg": 1798665251.019941,
 "t:pioneers vorarlberg jubeln spaet gegen milano vol at:pioneers-vorarlberg": 1798356450.806337,
 "t:pioneers vorarlberg ueberraschen beim kac": 1797792485.477171,
 "t:pioneers vorarlberg wollen tabellenfuehrer bozen aergern vol at:pioneers-vorarlberg": 1797858669.844851,
@@ -41974,6 +42025,9 @@
 "t:preview blues at avalanche nhl com:anaheim-ducks": 1798502842.722876,
 "t:preview blues at avalanche nhl com:colorado-avalanche": 1798524283.337244,
 "t:preview blues at avalanche nhl com:st-louis-blues": 1798502842.722876,
+"t:preview blues at golden knights nhl com:chicago-blackhawks": 1798665251.019941,
+"t:preview blues at golden knights nhl com:st-louis-blues": 1798665251.019941,
+"t:preview blues at golden knights nhl com:vegas-golden-knights": 1798665251.019941,
 "t:preview blues at lightning nhl com:dallas-stars": 1797919469.130772,
 "t:preview blues at lightning nhl com:florida-panthers": 1797919469.130772,
 "t:preview blues at lightning nhl com:st-louis-blues": 1797919469.130772,
@@ -42526,6 +42580,7 @@
 "t:sbr vs deg 2 0 matchcenter starbulls rosenheim:duesseldorfer-eg": 1797862663.786865,
 "t:sbr vs deg 2 0 matchcenter starbulls rosenheim:starbulls-rosenheim": 1797790486.375465,
 "t:sbr vs evl 0 0 matchcenter starbulls rosenheim:ev-landshut": 1797816252.096971,
+"t:sbr vs rvt 2 3 matchcenter starbulls rosenheim:ravensburg-towerstars": 1798665251.019941,
 "t:sbr vs scb 0 1 matchcenter starbulls rosenheim:starbulls-rosenheim": 1798066850.50338,
 "t:sbr vs scb 3 1 matchcenter starbulls rosenheim:starbulls-rosenheim": 1798117233.290477,
 "t:sc bern gegen red bull mynchen lehner cup eishockey magazin com:hc-twk-innsbruck": 1798186715.109167,
@@ -42742,6 +42797,7 @@
 "t:senators legend daniel alfredsson returns behind leafs bench after leave of abse:ottawa-senators": 1798336895.097992,
 "t:senators offence goes cold in 2 1 loss to new york islanders yahoo:new-york-islanders": 1798446198.623043,
 "t:senators open top shelf tickets for stars game nhl com:ottawa-senators": 1798564293.578561,
+"t:senators penalty kill a force to be reckoned with nhl com:ottawa-senators": 1798665251.019941,
 "t:senators regroup on boxing day before heading to long island nhl com:ottawa-senators": 1798315653.519498,
 "t:senators return to play on home ice after two weeks away ottawa senators nhl com:ottawa-senators": 1798578222.858444,
 "t:senators ride four goal first period to win over stars reuters:ottawa-senators": 1798603727.377893,
@@ -42755,6 +42811,7 @@
 "t:sens nation podcast sens fans enjoying first place and a leafs meltdown for chri:ottawa-senators": 1797966120.190489,
 "t:sens preach 60 minute effort vs stars nhl com:ottawa-senators": 1798596748.738974,
 "t:sens set for final tilt of 2026 against penguins nhl com:dallas-stars": 1798661268.877097,
+"t:sens set for final tilt of 2026 against penguins nhl com:ottawa-senators": 1798665251.019941,
 "t:sensation in feldkirch so nicht hc bozen sportnews bz:hcb-suedtirol": 1797977693.700568,
 "t:sensation in feldkirch so nicht hc bozen sportnews bz:pioneers-vorarlberg": 1797977693.700568,
 "t:sensation in feldkirch so nicht hc bozen stol it:pioneers-vorarlberg": 1798147685.785853,
@@ -42968,6 +43025,7 @@
 "t:spiel der woche landshut beendet auswaertsfluch del2": 1797802335.459879,
 "t:spiel gedreht dann overtime k o kein frohes weihnachtsfest fuer eisbaeren regens:ec-bad-nauheim": 1798316675.312083,
 "t:spiel gedreht dann overtime k o kein frohes weihnachtsfest fuer eisbaeren regens:eisbaeren-regensburg": 1798316675.312083,
+"t:spieldauerstrafen lange powerplays und verlaengerung erc ingolstadt ringt iserlo:erc-ingolstadt": 1798665251.019941,
 "t:spieldetails saison 2026 2027 adler mannheim gg straubing tigers am 23 12 2026 p:adler-mannheim": 1798225627.941678,
 "t:spieldetails saison 2026 2027 adler mannheim gg straubing tigers am 23 12 2026 p:straubing-tigers": 1798208035.838158,
 "t:spieldetails saison 2026 2027 augsburger panther gg krefeld pinguine am 18 12 20:krefeld-pinguine": 1797786852.964717,
@@ -43306,6 +43364,7 @@
 "t:tampa bay lightning carolina hurricanes live game updates stats play by play yah:tampa-bay-lightning": 1798502842.722876,
 "t:tampa bay lightning community hero janet adams tampa bay 28:tampa-bay-lightning": 1798650327.699212,
 "t:tampa bay lightning community hero major general larry martin tampa bay 28:tampa-bay-lightning": 1798059831.165581,
+"t:tampa bay lightning deliver major disciplinary decision on nikita kucherov as tr:tampa-bay-lightning": 1798665251.019941,
 "t:tampa bay lightning detroit red wings dec 20 2026 nhl com:detroit-red-wings": 1797815218.803119,
 "t:tampa bay lightning detroit red wings dec 20 2026 nhl com:tampa-bay-lightning": 1797793421.478193,
 "t:tampa bay lightning detroit red wings live game updates stats play by play yahoo:detroit-red-wings": 1797804173.987338,
@@ -43833,6 +43892,7 @@
 "t:utah mammoth vs vegas golden knights box score december 03 2026 the athletic the:utah-mammoth": 1797793421.478193,
 "t:utah mammoth vs vegas golden knights box score december 03 2026 the athletic the:vegas-golden-knights": 1797793421.478193,
 "t:vadim sharifijanov new jersey devils first round pick and former vancouver canuc:vancouver-canucks": 1798564293.578561,
+"t:vaekipartas huetchenspiel die huskies haben im tor ein luxusproblem hna:kassel-huskies": 1798665251.019941,
 "t:valeri nichushkin sets blue jackets records with four assist night vs the kings :columbus-blue-jackets": 1797787226.158748,
 "t:valtteri kemilaeinen by sportfoto sale jan brueggemann eishockey magazin com:iserlohn-roosters": 1797948340.784937,
 "t:van at cgy recap nhl com:vancouver-canucks": 1798359280.379153,
@@ -44029,6 +44089,7 @@
 "t:vorhang auf fuers xmas game im kleinholz ehc olten:ehc-arosa": 1797916329.381817,
 "t:vorletztes spiel des jahres eisbaeren berlin gewinnen zwoelf tore spektakel in w:eisbaeren-berlin": 1798391531.035732,
 "t:vorn einfallslos hinten fehlerbehaftet gehen den starbulls rosenheim langsam die": 1798518414.421729,
+"t:vorn einfallslos hinten fehlerbehaftet gehen den starbulls rosenheim langsam die:kassel-huskies": 1798665251.019941,
 "t:vorn einfallslos hinten fehlerbehaftet gehen den starbulls rosenheim langsam die:starbulls-rosenheim": 1798518414.421729,
 "t:vorschau 28 30 spieltag packende duelle unterm weihnachtsbaum del2": 1797929124.909543,
 "t:vorschau 28 30 spieltag packende duelle unterm weihnachtsbaum del2:blue-devils-weiden": 1797930039.478582,
@@ -44379,6 +44440,7 @@
 "t:winter classic 2027 time tv weather and fan guide inside the rink:utah-mammoth": 1798236305.341304,
 "t:winter classic in utah should be pretty picturesque schmidt says nhl com:chicago-blackhawks": 1798445168.569404,
 "t:winter classic in utah should be pretty picturesque schmidt says nhl com:utah-mammoth": 1798449062.012262,
+"t:winter classic provides a chance for utah mammoth to show how much passion the s:utah-mammoth": 1798665251.019941,
 "t:winter classic venue coming to life mayer says nhl com": 1798511552.978405,
 "t:wir duerfen nicht auf die katastrophe warten schweizer professor fordert eine ne:ehc-visp": 1798319593.811831,
 "t:wir haben aufgehoert wundenlecken beim hcb sportnews bz:hc-pustertal": 1798020521.889657,
@@ -44462,6 +44524,7 @@
 "t:zeitplan mit tv sendern sport zwischen den jahren sportschau de:erc-ingolstadt": 1798240385.764242,
 "t:zeitplan mit tv sendern sport zwischen den jahren sportschau de:fischtown-pinguins": 1798240385.764242,
 "t:zibanejad goal helps rangers edge devils end three game skid nhl com": 1797999072.352244,
+"t:zittern in den schlussminuten 3 2 gegen crimmitschau deg verabschiedet sich mit ": 1798665251.019941,
 "t:zsc blamiert sich gegen schlusslicht ajoie gewinnt bundesrat duell blick": 1798075356.709054,
 "t:zsc blamiert sich gegen schlusslicht ajoie gewinnt bundesrat duell blick:hc-ajoie": 1798075356.709054,
 "t:zsc blamiert sich gegen schlusslicht ajoie gewinnt bundesrat duell blick:lausanne-hc": 1798075356.709054,
@@ -44563,6 +44626,7 @@
 "tr:bildet mit vorauer starkes tandem kac verlaengert vertrag mit torhueter mareks m": 1798024393.601018,
 "tr:blockbuster 3 team trade pitch including nikita kucherov has maple leafs dump wi": 1797985501.781081,
 "tr:blue jackets acquire draft pick from new jersey for d ryan murray nhl com": 1798006103.620075,
+"tr:blues sign dagenais to 3 year entry level contract nhl com": 1798665251.019941,
 "tr:bobby brink shouldn t be part of a deadline trade package hockey wilderness": 1798248130.538748,
 "tr:boston bruins and philadelphia flyers could explore pavel zacha owen tippett tra": 1798060872.141849,
 "tr:bruins have a trade asset the maple leafs badly want yahoo sports": 1798066850.50338,
@@ -44592,6 +44656,7 @@
 "tr:dallas stars sign goaltender cal petersen to two way contract dallas news": 1798477242.79739,
 "tr:dans daily brawl in fla trade speculation penguins embarrassed pittsburgh hockey": 1798383667.518868,
 "tr:dans daily superstar trade talk draft prospects to watch penguins pressure pitts": 1798125072.960853,
+"tr:dans daily top d man considers trade usa wins again penguins humbled pittsburgh ": 1798665251.019941,
 "tr:dans daily unexpected cap rise goalie trade market penguins claim pittsburgh hoc": 1797790486.375465,
 "tr:del adam payerl verlaengert bei den krefeld pinguinen westdeutsche zeitung": 1798056737.288715,
 "tr:del augsburg verlaengert mit nationalspieler wohlgemuth sport1": 1798026323.073901,
@@ -44744,6 +44809,7 @@
 "tr:nhl trade rumors philadelphia flyers defenseman rasmus ristolainen attracts inte": 1798208035.838158,
 "tr:nhl trade rumors rasmus ristolainen s potential exit from philadelphia flyers op": 1798225627.941678,
 "tr:nhltr san jose sharks making trade offers nhl trade rumors": 1797955271.657047,
+"tr:nikita kucherov suspended trade being pursued by lightning after jon cooper inci": 1798665251.019941,
 "tr:nuernberg bestaetigt transfer von matt murley eishockey magazin com": 1797904960.5747,
 "tr:nuernberg ice tigers tyler spezia verlaengert bis 2029 kaderplanungen bei den ic": 1797980567.071269,
 "tr:ny rangers have a top trade chip in nhl with matt rempe sports illustrated": 1798312755.869162,
@@ -44798,6 +44864,7 @@
 "tr:sportchef erklaert warum die 99ers diesen ex nhl star nicht holten kronen zeitun": 1798644521.165608,
 "tr:stars reportedly put kyle burroughs cal petersen on waivers dallassportsjournal ": 1798499974.786159,
 "tr:stars sign cal petersen plan waivers for texas stars loan dallas hoops journal": 1798485156.801271,
+"tr:tampa bay lightning deliver major disciplinary decision on nikita kucherov as tr": 1798665251.019941,
 "tr:the daily could mammoth want another red wings goalie montembeault among trade r": 1798129105.921803,
 "tr:three goaltenders the ottawa senators should have on their trade radar the hocke": 1798132972.494701,
 "tr:three goaltenders the ottawa senators should have on their trade radar yahoo spo": 1798150659.970631,
