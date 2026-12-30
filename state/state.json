@@ -830,8 +830,8 @@
 "t": 1798601612.719351
 },
 "NHL:2026020632": {
-"s": "live",
-"t": 1798593111.439855
+"s": "final",
+"t": 1798602669.850519
 },
 "NHL:2026020633": {
 "s": "live",
@@ -1168,7 +1168,7 @@
 "live:NHL:2026-12-29": "1587243899376894146",
 "live:NHL:2026-12-29:sig": "✅ ⚔️ Buffalo Sabres **2 : 6** Red Wings\n✅ 🐆 Florida Panthers **3 : 2** (n. V.) 🐯 Nashville Predators\n✅ Capitals **4 : 2** 🛢️ Edmonton Oilers\n✅ 🌀 Carolina Hurricanes **6 : 2** ⚡ Tampa Bay Lightning\n✅ Jets **0 : 5** Sharks\n✅ 🐳 Vancouver Canucks **2 : 3** Kings",
 "live:NHL:2026-12-30": "1587606200466284776",
-"live:NHL:2026-12-30:sig": "✅ 🇨🇦 Montréal Canadiens **3 : 4** 💣 Columbus Blue Jackets\n✅ 🏛️ Ottawa Senators **5 : 2** Stars\n✅ ⚡ Tampa Bay Lightning **4 : 5** (n. P.) 🐯 Nashville Predators\n✅ 🗽 New York Rangers **5 : 4** Red Wings\n✅ 🐧 Pittsburgh Penguins **4 : 7** 🌀 Carolina Hurricanes\n✅ 🪶 Chicago Blackhawks **2 : 5** ⚔️ Vegas Golden Knights\n⏳ Flames `02:00` Sharks\n🔴 🏔️ Colorado Avalanche **2 : 2**  `2. Drittel 13:58 Pause` Blues\n🔴 🦣 Utah Mammoth **1 : 2**  `2. Drittel 10:18 Pause` Devils\n🔴 🦑 Seattle Kraken **0 : 0**  `2. Drittel 13:09` 🟠 Philadelphia Flyers\n🔴 🦆 Anaheim Ducks **1 : 2**  `1. Drittel 13:31 Pause` 🍁 Toronto Maple Leafs",
+"live:NHL:2026-12-30:sig": "✅ 🇨🇦 Montréal Canadiens **3 : 4** 💣 Columbus Blue Jackets\n✅ 🏛️ Ottawa Senators **5 : 2** Stars\n✅ ⚡ Tampa Bay Lightning **4 : 5** (n. P.) 🐯 Nashville Predators\n✅ 🗽 New York Rangers **5 : 4** Red Wings\n✅ 🐧 Pittsburgh Penguins **4 : 7** 🌀 Carolina Hurricanes\n✅ 🪶 Chicago Blackhawks **2 : 5** ⚔️ Vegas Golden Knights\n✅ Flames **5 : 1** Sharks\n🔴 🏔️ Colorado Avalanche **2 : 2**  `2. Drittel 09:57 Pause` Blues\n🔴 🦣 Utah Mammoth **1 : 2**  `2. Drittel 06:17 Pause` Devils\n🔴 🦑 Seattle Kraken **0 : 0**  `2. Drittel 11:54` 🟠 Philadelphia Flyers\n🔴 🦆 Anaheim Ducks **1 : 2**  `1. Drittel 09:30 Pause` 🍁 Toronto Maple Leafs",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
@@ -29210,6 +29210,7 @@
 "n:https://news.google.com/rss/articles/CBMimAFBVV95cUxNU1loYVRmTjBldkVTWUtDTEdwdzc4VnlHclNvalluOGUtU0I4R2k3RFdZNXRHLVpqc1RRZTE5WXR4UFNUcThRYnNZekd6djhhMjYybGg1TkV3WXpkS2RSeWhBU0N6M3QwMTNUN0xYZDQ0Q0l0T2pjeU9jQzJwRHJGRUIzX0Y4YTNhX2tNcHVVSHpuNUUxWkg3Tw?oc=5hc-davos": 1798063869.660368,
 "n:https://news.google.com/rss/articles/CBMimAFBVV95cUxNUUIwVnl3dzBiNWpVMC1nUlZaRjh1VjBPMTE0Y1k0bHRIcXZqaUd3NmtzajhCZVV0M01GVHVjbGs0aEpwakk4QXFpam5pS09Jb01WY1pSUGxtVWtkY1BMUEtCaElsU2ZoaEltUE5WT3VpSURMYXRQbHBfZEJ5X01Pa0Q4aWJHb0dDcTc2ZmdqdmYzeFBWaUsxMw?oc=5toronto-maple-leafs": 1798315653.519498,
 "n:https://news.google.com/rss/articles/CBMimAFBVV95cUxNVUdWUE5xOTA2QmJlRFNpYjIzV21kcnpNOWg3MzFocWpLckFjYjdtQ2ZodUdmd0RVS25sUVN2VFZyZUNTeWZBdm1rRTQ4QzlnVkJZc0Jodk94elRrOV9za2xZZThJODdDVDcxQmxRdkl3Y3FmN0txREhfSjRkMUY5Njd0Q2xtMmRacUtCSVk4VGJQbUFqWXVnOQ?oc=5memmingen-indians": 1798016651.524247,
+"n:https://news.google.com/rss/articles/CBMimAFBVV95cUxNVjhvbkFYc2VIenJqdkNGZ3ExQmVnejFaRHRiUkhwZUQ1TTEwYUNkRnFRMWRROWZvUGc3cWJoLUpBVW5iSW05NEF5dk9oeUs3WlFPRUNOVU1waDNFUS14YzFKTGR5UVZiRTRtRnlrZTBDdFE1MGlQTFJMRzZWR3ZLcTdPdXVkTHVOMHViVjZKTjYwVkNiVTE0dw?oc=5": 1798602791.736646,
 "n:https://news.google.com/rss/articles/CBMimAFBVV95cUxNWFU1eWhMSWcwcDZESE52OVdNbTJFQkIzNm51YldJc2VOSUxFS1RwbEVISXQ2QnV1Qi0xNFlVcEVucUVoUFF0QTZvcEthNUtNN2hxY2JkMWdmLTBoQnNaV0dDUUVLdGhUWnV5RzBvT2l6elF2NVlCQ1NfeWRFSnUxT1NoMDVvNTR2T3Y5eWV6V1JyS2JEbVdZYQ?oc=5": 1797892093.847047,
 "n:https://news.google.com/rss/articles/CBMimAFBVV95cUxNWFU1eWhMSWcwcDZESE52OVdNbTJFQkIzNm51YldJc2VOSUxFS1RwbEVISXQ2QnV1Qi0xNFlVcEVucUVoUFF0QTZvcEthNUtNN2hxY2JkMWdmLTBoQnNaV0dDUUVLdGhUWnV5RzBvT2l6elF2NVlCQ1NfeWRFSnUxT1NoMDVvNTR2T3Y5eWV6V1JyS2JEbVdZYQ?oc=5florida-panthers": 1797891045.2201,
 "n:https://news.google.com/rss/articles/CBMimAFBVV95cUxNWFU1eWhMSWcwcDZESE52OVdNbTJFQkIzNm51YldJc2VOSUxFS1RwbEVISXQ2QnV1Qi0xNFlVcEVucUVoUFF0QTZvcEthNUtNN2hxY2JkMWdmLTBoQnNaV0dDUUVLdGhUWnV5RzBvT2l6elF2NVlCQ1NfeWRFSnUxT1NoMDVvNTR2T3Y5eWV6V1JyS2JEbVdZYQ?oc=5tampa-bay-lightning": 1797891045.2201,
@@ -37410,6 +37411,7 @@
 "t:grazer in weihnachtstrikots gegen pustertal eishockey net:graz99ers": 1797930039.478582,
 "t:grazer in weihnachtstrikots gegen pustertal eishockey net:hc-pustertal": 1797937638.8299,
 "t:grazer zweimal gegen den milano hc eishockey net:graz99ers": 1797901933.273338,
+"t:greaves makes 35 saves blue jackets hold off canadiens nhl com": 1798602791.736646,
 "t:greyhounds blueliner ottawa senators draft pick harris pangretitsch announces co:ottawa-senators": 1798006103.620075,
 "t:grievance seattle krakens roster issues force the need for serious rebuild 13new:seattle-kraken": 1798070781.929506,
 "t:grievance seattle krakens roster issues force the need for serious rebuild 9news:seattle-kraken": 1798075356.709054,
