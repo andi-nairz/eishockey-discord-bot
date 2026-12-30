@@ -826,8 +826,8 @@
 "t": 1798598402.380341
 },
 "NHL:2026020631": {
-"s": "live",
-"t": 1798592923.573793
+"s": "final",
+"t": 1798601612.719351
 },
 "NHL:2026020632": {
 "s": "live",
@@ -1168,7 +1168,7 @@
 "live:NHL:2026-12-29": "1587243899376894146",
 "live:NHL:2026-12-29:sig": "✅ ⚔️ Buffalo Sabres **2 : 6** Red Wings\n✅ 🐆 Florida Panthers **3 : 2** (n. V.) 🐯 Nashville Predators\n✅ Capitals **4 : 2** 🛢️ Edmonton Oilers\n✅ 🌀 Carolina Hurricanes **6 : 2** ⚡ Tampa Bay Lightning\n✅ Jets **0 : 5** Sharks\n✅ 🐳 Vancouver Canucks **2 : 3** Kings",
 "live:NHL:2026-12-30": "1587606200466284776",
-"live:NHL:2026-12-30:sig": "✅ 🇨🇦 Montréal Canadiens **3 : 4** 💣 Columbus Blue Jackets\n✅ 🏛️ Ottawa Senators **5 : 2** Stars\n✅ ⚡ Tampa Bay Lightning **4 : 5** (n. P.) 🐯 Nashville Predators\n✅ 🗽 New York Rangers **5 : 4** Red Wings\n✅ 🐧 Pittsburgh Penguins **4 : 7** 🌀 Carolina Hurricanes\n🔴 🪶 Chicago Blackhawks **2 : 5**  `3. Drittel 00:11` ⚔️ Vegas Golden Knights\n🔴 Flames **5 : 1**  `3. Drittel 05:20` Sharks\n🔴 🏔️ Colorado Avalanche **2 : 2**  `2. Drittel 07:46` Blues\n🔴 🦣 Utah Mammoth **1 : 2**  `2. Drittel 07:27` Devils\n🔴 🦑 Seattle Kraken **0 : 0**  `1. Drittel 03:32 Pause` 🟠 Philadelphia Flyers\n🔴 🦆 Anaheim Ducks **1 : 2**  `1. Drittel 08:10` 🍁 Toronto Maple Leafs",
+"live:NHL:2026-12-30:sig": "✅ 🇨🇦 Montréal Canadiens **3 : 4** 💣 Columbus Blue Jackets\n✅ 🏛️ Ottawa Senators **5 : 2** Stars\n✅ ⚡ Tampa Bay Lightning **4 : 5** (n. P.) 🐯 Nashville Predators\n✅ 🗽 New York Rangers **5 : 4** Red Wings\n✅ 🐧 Pittsburgh Penguins **4 : 7** 🌀 Carolina Hurricanes\n✅ 🪶 Chicago Blackhawks **2 : 5** ⚔️ Vegas Golden Knights\n🔴 Flames **5 : 1**  `3. Drittel 03:50` Sharks\n🔴 🏔️ Colorado Avalanche **2 : 2**  `2. Drittel 05:40` Blues\n🔴 🦣 Utah Mammoth **1 : 2**  `2. Drittel 04:31` Devils\n🔴 🦑 Seattle Kraken **0 : 0**  `2. Drittel 20:00` 🟠 Philadelphia Flyers\n🔴 🦆 Anaheim Ducks **1 : 2**  `1. Drittel 05:59` 🍁 Toronto Maple Leafs",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
@@ -24216,6 +24216,7 @@
 "n:https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNktTVEZpM0pXb0xUMjJTeDktVUMtWmVnZERnUDZlNG9QcFNlVFhhMXF4bmRDM3EzZFFmS2QybFhCVFh6enpVeV9pTzBYb3BlZDkwWUtucWZ1WlkzaVhKSnZ2S3ppN0ZVWlQwUEc5VkpxcXZnVUxGa0NpSnhnV0VlNXdpeTVXZmw0eTdXcFJObXYwYWk2NWZfZlRuNkV0RGJWRF9wVWEtZGZnT2twYXgzLVZXMUFXcllWb00zT0RHQWFGS2hOaU5tZkpISy1oV3IyTVE?oc=5seattle-kraken": 1798362249.175985,
 "n:https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTU9xcnhFRWtCdVV2N3JvM1BSQ25YRUpoUDE3NFJqQ252bWJYa2VaMGhvbU5Ga2dnbE4wNm5BMWRpMnFUcnlMS25fNWdKWGRJMXNZREZHX0xGSjM1MU42VkJ5QzVvWm4tRUN4bERyNEN4Yl9LMzkyaE1TLXM3ay1qVnA3M0JQeHZZR25hUUd6aElTaWNXaS1uVlVNU200ZjdpUjV3dXlFQmtIWGlKdEpSNDJxNU1kXzJ4bE1PTVJqSllrSktodk8zUnByb0IycmtBVmc?oc=5eisbaeren-berlin": 1797955271.657047,
 "n:https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTU9xcnhFRWtCdVV2N3JvM1BSQ25YRUpoUDE3NFJqQ252bWJYa2VaMGhvbU5Ga2dnbE4wNm5BMWRpMnFUcnlMS25fNWdKWGRJMXNZREZHX0xGSjM1MU42VkJ5QzVvWm4tRUN4bERyNEN4Yl9LMzkyaE1TLXM3ay1qVnA3M0JQeHZZR25hUUd6aElTaWNXaS1uVlVNU200ZjdpUjV3dXlFQmtIWGlKdEpSNDJxNU1kXzJ4bE1PTVJqSllrSktodk8zUnByb0IycmtBVmc?oc=5erc-ingolstadt": 1797991306.609297,
+"n:https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaEZBVEFrM2EwR25kTWtfamFQeE1jVVVETXJTNzhmVFhPQWhTejBadms3clFzT0tIYUlHR3Y5U2FHU3kzYVJUSl9yMEpTaEdxVmswX09VeFE2Z09YaXNzQXhTQ1lKSFVvQ2hBTkR4LURVZFYwQ25qdkF6c2hkaWN4ZmpmLTgzekFBZXBCWGFUSFRmTkxONldVM1lJTHEtdWhCLVpzc1QxbVBhVGxLNHhIUktfV1F3Z2hnLUlodjRwZWlyLTdnWnNBTFlCSWp1c2hDV0E?oc=5": 1798601857.226175,
 "n:https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaEZBVEFrM2EwR25kTWtfamFQeE1jVVVETXJTNzhmVFhPQWhTejBadms3clFzT0tIYUlHR3Y5U2FHU3kzYVJUSl9yMEpTaEdxVmswX09VeFE2Z09YaXNzQXhTQ1lKSFVvQ2hBTkR4LURVZFYwQ25qdkF6c2hkaWN4ZmpmLTgzekFBZXBCWGFUSFRmTkxONldVM1lJTHEtdWhCLVpzc1QxbVBhVGxLNHhIUktfV1F3Z2hnLUlodjRwZWlyLTdnWnNBTFlCSWp1c2hDV0E?oc=5blue-devils-weiden": 1798568496.837531,
 "n:https://news.google.com/rss/articles/CBMi0gFBVV95cUxQandrSE5sR3ZYXzlCaEYxUVpkMlN3TTZFMzJKMnZybUhNcDdmS0lmZi1rb3l2RkZqSkZwV3Y1cGhnaFlHMDFGQVpUcVc5U243MDMwaTFUZWFTUzRlMmFndFdBZkN3T2otbzZmMkIzQ2ozSTZRbEJMNmltOG1rMlZOdE5DQTFZVXFBbHM1UzlPQVpKTFVnWHJEYmkzVkFtYUpDZlhJcW9SZ25YZWlfZDlpRFRPcGJEUC1GLXl2VE9Ba1EyZlpxV0JOQ2FNWGdXQ1Q3X2c?oc=5duesseldorfer-eg": 1797786852.964717,
 "n:https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc1VFM2NVRzFjUWQ0bjVmWnNWZG96VTR4bmtySlZGbnhNeXJxOEE1dWdvWlhpUWk4TmNkdjEwenpVZ1VFUjlSWUdOWFBPcWEyOHNVMUFzX3FjWUZiZURyYVRUNnVzN2U0cDJ1TkFzcWJ2Um53SzhXN0NhVXNKRGNpWl9PVlhjbGF2aG1pQ2RwTWJiZlBNX1BicEdDM2tKQ0t5SjdLa0JtYTZGOWRkQVEyLUZXRVZjYmpkaFVERmZGb2tWMlNULS15bDB4bXRQREdXRmc?oc=5carolina-hurricanes": 1797823144.970103,
@@ -34550,6 +34551,7 @@
 "t:blue devils weiden enttaeuschen erneut dave matsos verliert die geduld mit maxim:blue-devils-weiden": 1798070781.929506,
 "t:blue devils weiden enttaeuschen erneut dave matsos verliert die geduld mit maxim:eispiraten-crimmitschau": 1798070781.929506,
 "t:blue devils weiden verpflichten neuen torhueter onetz": 1798577286.484118,
+"t:blue devils weiden verpflichten neuen trainer zukunft von matsos und nemirovsky ": 1798601857.226175,
 "t:blue devils weiden verpflichten neuen trainer zukunft von matsos und nemirovsky :blue-devils-weiden": 1798568496.837531,
 "t:blue devils weiden vor dem weihnachtsmarathon wie viel ist der derbysieg wirklic": 1797955271.657047,
 "t:blue devils weiden vor dem weihnachtsmarathon wie viel ist der derbysieg wirklic:blue-devils-weiden": 1797955271.657047,
