@@ -927,6 +927,10 @@
 "s": "live",
 "t": 1798677757.823085
 },
+"NHL:2026020640": {
+"s": "live",
+"t": 1798684589.549014
+},
 "NL:1791211": {
 "s": "final",
 "t": 1798059455.131246
@@ -1256,7 +1260,7 @@
 "live:NHL:2026-12-30": "1587606200466284776",
 "live:NHL:2026-12-30:sig": "🔴 🏝️ New York Islanders **2 : 1**  `3. Drittel 20:00` Capitals",
 "live:NHL:2026-12-31": "1587968753537253409",
-"live:NHL:2026-12-31:sig": "🔴 🐆 Florida Panthers **3 : 3**  `3. Drittel 05:43` ⚔️ Buffalo Sabres\n🔴 🐻 Boston Bruins **1 : 2**  `2. Drittel 13:17 Pause` 🛢️ Edmonton Oilers\n⏳ 🐳 Vancouver Canucks `03:30` 🦑 Seattle Kraken\n⏳ Kings `04:00` 🍁 Toronto Maple Leafs",
+"live:NHL:2026-12-31:sig": "🔴 🐆 Florida Panthers **3 : 3**  `3. Drittel 04:42` ⚔️ Buffalo Sabres\n🔴 🐻 Boston Bruins **1 : 2**  `2. Drittel 09:15 Pause` 🛢️ Edmonton Oilers\n⏳ 🐳 Vancouver Canucks `03:30` 🦑 Seattle Kraken\n⏳ Kings `04:00` 🍁 Toronto Maple Leafs",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
@@ -24401,6 +24405,7 @@
 "n:https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbTdra3R5aFZzMlFpRldSTVE0MjYyczVkVDMya2Q2dmFMbDdxZ3lWVDlvRDdHQ3lrU3JvMXR5OENjT3NNZ2ZrMnBrRmtaX042NjZXQVVQdmRlWnZrWnpoRDRINC1MWHFSRlVtWVRZM3JZcWxCOU5XM3M5elhXRDlneUswU183S05jWWlwRURLTWQ0TnNJTGwxMDhoc182ZGM4MjBVR1lRU1IySldhREZCOTZsbVY3d3oxRnMwc3BTaDc4QXpDZ0UyYWwwTlh5WFU2UWJiNHJZNjVVQngwZlhuR3hYUElJYjhSZGh5Uk40MHRMdGNudklmX2VuSQ?oc=5": 1797861602.02324,
 "n:https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbTdra3R5aFZzMlFpRldSTVE0MjYyczVkVDMya2Q2dmFMbDdxZ3lWVDlvRDdHQ3lrU3JvMXR5OENjT3NNZ2ZrMnBrRmtaX042NjZXQVVQdmRlWnZrWnpoRDRINC1MWHFSRlVtWVRZM3JZcWxCOU5XM3M5elhXRDlneUswU183S05jWWlwRURLTWQ0TnNJTGwxMDhoc182ZGM4MjBVR1lRU1IySldhREZCOTZsbVY3d3oxRnMwc3BTaDc4QXpDZ0UyYWwwTlh5WFU2UWJiNHJZNjVVQngwZlhuR3hYUElJYjhSZGh5Uk40MHRMdGNudklmX2VuSQ?oc=5grizzlys-wolfsburg": 1797822121.813511,
 "n:https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbTdra3R5aFZzMlFpRldSTVE0MjYyczVkVDMya2Q2dmFMbDdxZ3lWVDlvRDdHQ3lrU3JvMXR5OENjT3NNZ2ZrMnBrRmtaX042NjZXQVVQdmRlWnZrWnpoRDRINC1MWHFSRlVtWVRZM3JZcWxCOU5XM3M5elhXRDlneUswU183S05jWWlwRURLTWQ0TnNJTGwxMDhoc182ZGM4MjBVR1lRU1IySldhREZCOTZsbVY3d3oxRnMwc3BTaDc4QXpDZ0UyYWwwTlh5WFU2UWJiNHJZNjVVQngwZlhuR3hYUElJYjhSZGh5Uk40MHRMdGNudklmX2VuSQ?oc=5straubing-tigers": 1797822121.813511,
+"n:https://news.google.com/rss/articles/CBMi-wJBVV95cUxOR3FVRXlkVjJ6Nm5ENkdZdGlxTFB1b2todXBYeDRqakJodGVHdXI1QklhWU1xdUpld0w4S3ZMUU81UHlGVkZaaVJIOHNtcER3djB1cEpMQkZ3RkppOGhiUF9VYjlEclA2OGVGMThtaEx5M01HQTJlUS0tdVB4dU1NNGJuWmZobWVzR2toSkZKZWtrYXhhUnZtcjBZajZaRWV1NE55cjZkSzJBRzlyd0lkRk9PbWlLWkV5eVRpVzB4Q3BZRnk3MVA5NWp4UXZHRXB0djI2M3Y0eFVXYjZVMjBpcDYyZHF1eUVrNUFBX05tYnp6VjNnQkhfdmNIUWtBRVFPQXRjRExtMUluLWFsM1NTMHlaRE1BeEFHMlBfNWtTS0JLX1JnSzY0Y1FoOHM2OThLTGxNczluT0dwcU5NUGZDcmt2NzRCRk16UldscUExYUVSdWpHXzVWaEN1X3luanp0aFdDczFLSGQ4TElyV3NQc1pKWlJ6ZFRJX0Nz?oc=5": 1798684589.549014,
 "n:https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNHFPbEM5Q0xfUXMyUHpWc0dybURSVTY4REd6STNDWDBtckhiNzJiLUk0TTVBNGdGTVF5OTRSR2RCckY1UzZnSW5VZWQ1RzVuMWlkS1A4cVkzMDctaUN2SENJY19vSGJUdkwtNWVXeW13OUk2eXVsdml0WTloTkVBLTVRZEViM1FqMWJsRXVNM2s2Rkl2dXB1X0hZcG1uU2tlamo3R0dKa1JKWFllVTF3d0dTU1RaY3owWjM0VXU2RGZ1ZzJYY2NkaVdoWlJQUU45?oc=5los-angeles-kings": 1798557573.24739,
 "n:https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRDdaQXIxSjRMOW03QXlIbVk4WW85ZW0yMHVmUVlBbHN4dklMWjdINURiTUNnb0Q1Q3U3SlBjaUx2ZGZHdm5VcG5DT3ZjUVFNaElrWGt1R0hSdWdDRk5mVUZCUG9jOExGZzFoZDBzX2N4ZFgxdFAxNlRTc0dKU3VhNk5ZelluTHJEaEdVWXpQUGREdmczeG0wVmJFamxVYzdvWGdteDFMaDI4ME9xQ2NQQ2RDWUxxclBfcXZEZlNIdEFrb05aMVdEd1lHU04xTmha?oc=5": 1797975853.249147,
 "n:https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU0xDXzRqVl8zOHpaYWtYUnpsNXVpZUFZQ3ZWdlZ1LThmYmstN0NTTEFzZExnSTdTRHBuNmF0Y29WNVZibkdPLWhJdmVGcjUxU1dhMXd4QVdHT1I4ejR2b3JSWFI1eC02VV9fMWtJaHNCenhrczFGOUk1alJkOHdmNlEtazdtNHdPSWhJRDNGOFU0OEJpeFZsc25FX091VmlHdDBTaHlzVVltWUJ4NUUtSWxYS1RkbUhuRGh4eGhiWVA1Q2E4UWR1bkVBNERBZTNW?oc=5tampa-bay-lightning": 1798668179.182975,
@@ -38964,6 +38969,7 @@
 "t:grizzlys wolfsburg gegen erc ingolstadt penny del eishockey magazin com:memmingen-indians": 1797854795.166819,
 "t:grizzlys wolfsburg gegen iserlohn roosters penny del eishockey magazin com:iserlohn-roosters": 1798527992.393588,
 "t:grizzlys wolfsburg gegen lswen frankfurt penny del eishockey magazin com:grizzlys-wolfsburg": 1798542674.837853,
+"t:grizzlys wolfsburg gegen red bull mynchen penny del playoffs eishockey magazin c": 1798684589.549014,
 "t:grizzlys wolfsburg gegen schwenninger wild wings 5 1 tixio nachrichten:grizzlys-wolfsburg": 1797787226.158748,
 "t:grizzlys wolfsburg gegen straubing tigers penny del playoffs eishockey magazin c": 1797821193.203586,
 "t:grizzlys wolfsburg gegen straubing tigers penny del playoffs eishockey magazin c:grizzlys-wolfsburg": 1797826134.319126,
