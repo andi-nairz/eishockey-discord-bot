@@ -1023,6 +1023,10 @@
 "s": "live",
 "t": 1798837727.782184
 },
+"NHL:2026020654": {
+"s": "live",
+"t": 1798844866.13242
+},
 "NL:1791211": {
 "s": "final",
 "t": 1798059455.131246
@@ -1369,7 +1373,7 @@
 "live:NHL:2027-01-01": "1588331130921295974",
 "live:NHL:2027-01-01:sig": "✅ 🐯 Nashville Predators **4 : 3** (n. P.) 🐆 Florida Panthers\n✅ 🪶 Chicago Blackhawks **3 : 2** 🐻 Boston Bruins\n🔴 🦆 Anaheim Ducks **0 : 1**  `3. Drittel 17:33` Devils\n🔴 Sharks **0 : 2**  `3. Drittel 16:49` 🟠 Philadelphia Flyers",
 "live:NHL:2027-01-02": "1588693500529217566",
-"live:NHL:2027-01-02:sig": "🔴 🦆 Anaheim Ducks **0 : 1**  `3. Drittel 15:17` Devils\n🔴 Sharks **1 : 2**  `3. Drittel 12:55` 🟠 Philadelphia Flyers\n⏳ 🐧 Pittsburgh Penguins `00:00` Wild",
+"live:NHL:2027-01-02:sig": "🔴 🦆 Anaheim Ducks **1 : 1**  `3. Drittel 11:39` Devils\n🔴 Sharks **1 : 2**  `3. Drittel 10:44` 🟠 Philadelphia Flyers\n🔴 🐧 Pittsburgh Penguins **0 : 0**  `1. Drittel 19:13` Wild",
 "live:NL:2026-12-21": "1584351670639267951",
 "live:NL:2026-12-21:sig": "✅ 🐉 HC Fribourg-Gottéron **3 : 1** 🐯 SCL Tigers",
 "live:NL:2026-12-22": "1584707797386526762",
@@ -1564,8 +1568,9 @@
 "score:NHL:2026020649": "4:5",
 "score:NHL:2026020650": "3:3",
 "score:NHL:2026020651": "3:2",
-"score:NHL:2026020652": "0:1",
+"score:NHL:2026020652": "1:1",
 "score:NHL:2026020653": "1:2",
+"score:NHL:2026020654": "0:0",
 "score:NL:1791211": "5:1",
 "score:NL:1791212": "1:1",
 "score:NL:1791213": "3:1",
