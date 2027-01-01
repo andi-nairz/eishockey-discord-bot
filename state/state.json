@@ -552,8 +552,8 @@
 "t": 1797784608.583879
 },
 "ICE:1856849": {
-"s": "live",
-"t": 1798821088.569323
+"s": "final",
+"t": 1798829185.212174
 },
 "ICE:1856850": {
 "s": "final",
@@ -664,8 +664,8 @@
 "t": 1798663628.716593
 },
 "ICE:1856928": {
-"s": "live",
-"t": 1798821155.241775
+"s": "final",
+"t": 1798829185.212174
 },
 "ICE:1856930": {
 "s": "final",
@@ -1322,7 +1322,7 @@
 "live:ICE:2026-12-30": "1587606206455877667",
 "live:ICE:2026-12-30:sig": "✅ 🦅 FTC Ferencváros **1 : 2** 9️⃣ Graz99ers\n✅ 🖤 Black Wings Linz **2 : 3** (n. V.) 🦅 EC VSV\n✅ 🐉 HK Olimpija Ljubljana **2 : 5** 🔵 Fehérvár AV19\n✅ 🐂 EC Red Bull Salzburg **8 : 0** 🦈 HC TWK Innsbruck\n✅ 🏛️ Vienna Capitals **2 : 3** (n. V.) 🔴 EC KAC\n✅ 🧭 Pioneers Vorarlberg **5 : 2** 🐺 HC Pustertal\n✅ 😈 HC Milano **2 : 4** 🦊 HCB Südtirol",
 "live:ICE:2027-01-01": "1588331134989893737",
-"live:ICE:2027-01-01:sig": "🔴 9️⃣ Graz99ers **2 : 5**  `P3` 🐂 EC Red Bull Salzburg\n🔴 🦈 HC TWK Innsbruck **1 : 9**  `P3` 🖤 Black Wings Linz\n🔴 🏛️ Vienna Capitals **1 : 1**  `Verlängerung` 🔵 Fehérvár AV19\n🔴 🦅 EC VSV **1 : 1**  `live` 🦅 FTC Ferencváros\n🔴 🐺 HC Pustertal **4 : 2**  `live` 🦊 HCB Südtirol\n🔴 🔴 EC KAC **1 : 0**  `P1` 🐉 HK Olimpija Ljubljana",
+"live:ICE:2027-01-01:sig": "🔴 9️⃣ Graz99ers **2 : 5**  `P3` 🐂 EC Red Bull Salzburg\n✅ 🦈 HC TWK Innsbruck **2 : 9** 🖤 Black Wings Linz\n✅ 🏛️ Vienna Capitals **2 : 1** (n. V.) 🔵 Fehérvár AV19\n🔴 🦅 EC VSV **1 : 1**  `P3` 🦅 FTC Ferencváros\n🔴 🐺 HC Pustertal **4 : 2**  `P3` 🦊 HCB Südtirol\n🔴 🔴 EC KAC **1 : 0**  `live` 🐉 HK Olimpija Ljubljana",
 "live:NHL:2026-12-20": "1584249579363373249",
 "live:NHL:2026-12-20:sig": "✅ 🪶 Chicago Blackhawks **2 : 5** 🏛️ Ottawa Senators\n✅ 🐻 Boston Bruins **1 : 4** 🟠 Philadelphia Flyers\n🔴 Red Wings **0 : 0**  `1. Drittel 04:58 Pause` ⚡ Tampa Bay Lightning\n🔴 Jets **0 : 2**  `1. Drittel 06:28 Pause` Stars",
 "live:NHL:2026-12-21": "1584351668735054026",
@@ -1431,7 +1431,7 @@
 "score:ICE:1856843": "2:3",
 "score:ICE:1856846": "5:6",
 "score:ICE:1856847": "2:5",
-"score:ICE:1856849": "1:9",
+"score:ICE:1856849": "2:9",
 "score:ICE:1856851": "4:3",
 "score:ICE:1856852": "1:2",
 "score:ICE:1856854": "1:1",
@@ -1457,7 +1457,7 @@
 "score:ICE:1856877": "2:4",
 "score:ICE:1856878": "3:2",
 "score:ICE:1856879": "5:2",
-"score:ICE:1856928": "1:1",
+"score:ICE:1856928": "2:1",
 "score:NHL:2026020576": "1:4",
 "score:NHL:2026020578": "4:1",
 "score:NHL:2026020579": "5:2",
