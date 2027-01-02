@@ -19021,50 +19021,6 @@
 },
 "NL": {
 "day": {
-"2026-12-03": {
-"Dominik Kubalik": {
-"a": 1,
-"g": 1,
-"n": "Dominik Kubalik",
-"t": "Zug"
-},
-"Jerry Turkulainen": {
-"a": 0,
-"g": 1,
-"n": "Jerry Turkulainen",
-"t": "Ajoie"
-},
-"Kristian Tanus": {
-"a": 1,
-"g": 0,
-"n": "Kristian Tanus",
-"t": "Ajoie"
-},
-"Logan Brown": {
-"a": 1,
-"g": 0,
-"n": "Logan Brown",
-"t": "Ajoie"
-},
-"Matthew Kellenberger": {
-"a": 0,
-"g": 1,
-"n": "Matthew Kellenberger",
-"t": "Ajoie"
-},
-"Tobias Geisser": {
-"a": 1,
-"g": 0,
-"n": "Tobias Geisser",
-"t": "Zug"
-},
-"Vinzenz Rohrer": {
-"a": 1,
-"g": 1,
-"n": "Vinzenz Rohrer",
-"t": "Zug"
-}
-},
 "2026-12-04": {
 "Anton Besanidis": {
 "a": 0,
@@ -22178,6 +22134,80 @@
 "n": "Zach Sanford",
 "t": "Lugano"
 }
+},
+"2027-01-02": {
+"Benjamin Baumgartner": {
+"a": 1,
+"g": 0,
+"n": "Benjamin Baumgartner",
+"t": "Bern"
+},
+"Emil Bemstroem": {
+"a": 0,
+"g": 1,
+"n": "Emil Bemstroem",
+"t": "Bern"
+},
+"Fabian Ritzmann": {
+"a": 1,
+"g": 0,
+"n": "Fabian Ritzmann",
+"t": "Bern"
+},
+"Ian Mitchell": {
+"a": 1,
+"g": 0,
+"n": "Ian Mitchell",
+"t": "Bern"
+},
+"Jesse Puljujaervi": {
+"a": 1,
+"g": 0,
+"n": "Jesse Puljujaervi",
+"t": "Geneve-Servette"
+},
+"Marc Marchon": {
+"a": 0,
+"g": 1,
+"n": "Marc Marchon",
+"t": "Bern"
+},
+"Markus Granlund": {
+"a": 1,
+"g": 0,
+"n": "Markus Granlund",
+"t": "Geneve-Servette"
+},
+"Nic Balestra": {
+"a": 0,
+"g": 1,
+"n": "Nic Balestra",
+"t": "Bern"
+},
+"Sakari Manninen": {
+"a": 0,
+"g": 2,
+"n": "Sakari Manninen",
+"t": "Geneve-Servette"
+},
+"Sonny Milano": {
+"a": 1,
+"g": 0,
+"n": "Sonny Milano",
+"t": "Bern"
+},
+"Tristan Scherwey": {
+"a": 1,
+"g": 0,
+"n": "Tristan Scherwey",
+"t": "Bern"
+},
+"Vili Saarijaervi": {
+"a": 1,
+"g": 0,
+"n": "Vili Saarijaervi",
+"t": "Geneve-Servette"
+}
 }
 },
 "done": [
@@ -22405,7 +22435,8 @@
 "1791217",
 "1791215",
 "1791212",
-"1791221"
+"1791221",
+"1791240"
 ],
 "p": {
 "Adam Boqvist": {
@@ -22577,7 +22608,7 @@
 "t": "Davos"
 },
 "Benjamin Baumgartner": {
-"a": 11,
+"a": 12,
 "g": 8,
 "n": "Benjamin Baumgartner",
 "t": "Bern"
@@ -22914,7 +22945,7 @@
 },
 "Emil Bemstroem": {
 "a": 7,
-"g": 9,
+"g": 10,
 "n": "Emil Bemstroem",
 "t": "Bern"
 },
@@ -22961,7 +22992,7 @@
 "t": "Rapperswil-Jona Lakers"
 },
 "Fabian Ritzmann": {
-"a": 2,
+"a": 3,
 "g": 4,
 "n": "Fabian Ritzmann",
 "t": "Bern"
@@ -23069,7 +23100,7 @@
 "t": "Fribourg-Gotteron"
 },
 "Ian Mitchell": {
-"a": 22,
+"a": 23,
 "g": 1,
 "n": "Ian Mitchell",
 "t": "Bern"
@@ -23207,7 +23238,7 @@
 "t": "Lugano"
 },
 "Jesse Puljujaervi": {
-"a": 11,
+"a": 12,
 "g": 8,
 "n": "Jesse Puljujaervi",
 "t": "Geneve-Servette"
@@ -23568,7 +23599,7 @@
 },
 "Marc Marchon": {
 "a": 11,
-"g": 0,
+"g": 1,
 "n": "Marc Marchon",
 "t": "Bern"
 },
@@ -23615,7 +23646,7 @@
 "t": "Biel"
 },
 "Markus Granlund": {
-"a": 4,
+"a": 5,
 "g": 1,
 "n": "Markus Granlund",
 "t": "Geneve-Servette"
@@ -23790,7 +23821,7 @@
 },
 "Nic Balestra": {
 "a": 2,
-"g": 1,
+"g": 2,
 "n": "Nic Balestra",
 "t": "Bern"
 },
@@ -24090,7 +24121,7 @@
 },
 "Sakari Manninen": {
 "a": 11,
-"g": 8,
+"g": 10,
 "n": "Sakari Manninen",
 "t": "Geneve-Servette"
 },
@@ -24197,7 +24228,7 @@
 "t": "Fribourg-Gotteron"
 },
 "Sonny Milano": {
-"a": 6,
+"a": 7,
 "g": 1,
 "n": "Sonny Milano",
 "t": "Bern"
@@ -24341,7 +24372,7 @@
 "t": "Geneve-Servette"
 },
 "Tristan Scherwey": {
-"a": 3,
+"a": 4,
 "g": 1,
 "n": "Tristan Scherwey",
 "t": "Bern"
@@ -24383,7 +24414,7 @@
 "t": "Biel"
 },
 "Vili Saarijaervi": {
-"a": 10,
+"a": 11,
 "g": 3,
 "n": "Vili Saarijaervi",
 "t": "Geneve-Servette"
@@ -34365,6 +34396,7 @@
 "n:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb1JRXzFETmI1Sks3NmJFZ24wendfX3hNdjc3ODVZUTAybTNWRGdPbVhOOWlaU0ZEckI3NTQ3ekNpQUJjNUdCQUFaal8zUW15UlFJN3lKelJRQjE2eHhRaG5KWkZOSE1RZHNDSGNhRE55RG9zX2NFYVJvd2IxQl9hWEVsMUNpQUtFMmJoVXh3ZExOLXBqeTlnd0NVeHlxOVNlWEU1cXlfVmR6WTQ?oc=5": 1797957357.692722,
 "n:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb1JRXzFETmI1Sks3NmJFZ24wendfX3hNdjc3ODVZUTAybTNWRGdPbVhOOWlaU0ZEckI3NTQ3ekNpQUJjNUdCQUFaal8zUW15UlFJN3lKelJRQjE2eHhRaG5KWkZOSE1RZHNDSGNhRE55RG9zX2NFYVJvd2IxQl9hWEVsMUNpQUtFMmJoVXh3ZExOLXBqeTlnd0NVeHlxOVNlWEU1cXlfVmR6WTQ?oc=5geneve-servette-hc": 1797959205.550985,
 "n:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb1JRXzFETmI1Sks3NmJFZ24wendfX3hNdjc3ODVZUTAybTNWRGdPbVhOOWlaU0ZEckI3NTQ3ekNpQUJjNUdCQUFaal8zUW15UlFJN3lKelJRQjE2eHhRaG5KWkZOSE1RZHNDSGNhRE55RG9zX2NFYVJvd2IxQl9hWEVsMUNpQUtFMmJoVXh3ZExOLXBqeTlnd0NVeHlxOVNlWEU1cXlfVmR6WTQ?oc=5hc-lugano": 1797959205.550985,
+"n:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUFlcFBybkZxMm1mcUdCcG1tSUhLRWJ5RjBrTnN4SWY4Mk5jUnA5Vl91S1k0bzdQNTJuR0d2MlltYjV1bGVrWEhTTFZ2RjV3ekt4emtGeE9YMXJYNlZTUTJzZ3ZPOEJMM0dPTlIwME1Db2NSNUJtMlpDUVNsQkRUQXhQSXFvVXZ4eW5NYUFqV19aaWNqbHB6SW9Na1U1dzgtbUV5RkdFSWlMZVU?oc=5": 1798903863.05599,
 "n:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd0NIRXVOd1I5U2dWZzUwbk5uaVNfZHBFQkRQT1oyWHhsU0diQmJYZmNBano2Y2FiMGJWYkMtQms5cjhpajBRRmVHN1dSa2dzczRNLWd2Wkw5S1BJOXlFMmdZaHZ2OFNNOFEyUzBwbE9zLTVsYzJOcFJubFFzeG1ORXdIcTltbk12MDNvWF94NG5wWC1keGFOVWFIY1JaamplaGptS3EwQWZNQXM?oc=5columbus-blue-jackets": 1798600809.661706,
 "n:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdG91TGRpeDVibmQwd3Q5ZUl6UjhKaGhtU1QwYWk4ckFsVGt2U21CWWtrWjV5a2ZNa2dUbk1PVXB0bmN3b2NJU0hmTEhJOUl0eW5EZ01vMVBZWEpkVW9vQkJHQUo5T0Y1UTZOaVBkaGNUWnZWcWhsaTdrZUVtRzlZRnc1ajdYdERULW1RZXYwNWZJUDlaZ3g3eU1tYWxWRHRvQVN5dGktSlVrd2s?oc=5calgary-flames": 1798398411.855299,
 "n:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdVFRaHlhcHVqMFlsZ09hQ083bGJ5LXFYRzB4c3p0eUE4WDM0UnV3Y1RSSVdwczV0Wk5ocVdoUEdRZFJuS1ZsZ1hFc2l1OWxEaUN2TlZzaThMaXFSdmRacVdWcml0dThZcjFFX2VLY2J3eTBiVTctY21LNzVVaFZQaWs4WU9BYzNGX1VYWFU3NzJRTnBadl9jdGVFbUFsdGZsTHM1S3VrLThsSEU?oc=5duesseldorfer-eg": 1798870500.193445,
@@ -35943,6 +35975,7 @@
 "n:https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN3lNM05FdHNDaWo2NnRlZFVDM0t2Mk1nVE9tQi1XVHphZXdxU1VUSWdTSC1aMTNQdnBiQjFzM0pUVDR2SlE3Vk1DVlc3bTExMzB5eDFaTnJPMDlzbnRjcXFVUFNLRlN2aEY0QWZGWW5EU19OU1JKNWtfcUlJdVJOcGptajQ3VUhsRWRxVlRVQVpIb2pfWGhURWs3cWMySEh6YXhTdGQyZkxCVTJFOVZWZzhxNmJPQ1pLZ18w?oc=5": 1798817130.271803,
 "n:https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN3lNM05FdHNDaWo2NnRlZFVDM0t2Mk1nVE9tQi1XVHphZXdxU1VUSWdTSC1aMTNQdnBiQjFzM0pUVDR2SlE3Vk1DVlc3bTExMzB5eDFaTnJPMDlzbnRjcXFVUFNLRlN2aEY0QWZGWW5EU19OU1JKNWtfcUlJdVJOcGptajQ3VUhsRWRxVlRVQVpIb2pfWGhURWs3cWMySEh6YXhTdGQyZkxCVTJFOVZWZzhxNmJPQ1pLZ18w?oc=5duesseldorfer-eg": 1798817130.271803,
 "n:https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNUF1bUstMlpDZTVaOU94LXhnLVdDY2dkYVJBM2ZsNHRIOUNhX2I2RnJBNEZ4RFZ4bGROVzVvbHAyMnVJNE81RFgtM3BVSVdGWUNoV3JITmtaQ1hLdnItUXlVdkd1ay1EU2dUd2xfOC1XaktyaGZCSmhyWENJY0tDbTAyQWxkR2pPb2IyTTAxTFVmQ09ORGxXenhMMl9xS0h5eU5qX2pRUWF5YUFBLXpVUVVsb1BSM0ZvemU0?oc=5eisbaeren-berlin": 1798795599.208144,
+"n:https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOVZFbGQtejh1aGFzLXFOM1dwSlBfbVI2OHNhOFdzdU1Oc25UOFl2SVNvTUZFaEFVZTZhNXRuQXQtUTUxWF9LNl9meWRfbWJLWENpUDVXSlRtMkNnUUEyNENKZDFneUt5MVF5c0luU1haam9iMWZMVWNXQ056czZSSDlPWng3SHhFS0Q5dmZnaS14XzhLUTZFWGoyOUU1ZlF4STNDbXpSRmdmM0xBMm9kS1dUMEtOd1NpVHBj?oc=5": 1798903863.05599,
 "n:https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQTVzSFBDSk9XUENNYWJ4dVQ4R3Q5RGtqUkJNM1VJbktydnVzR2tmMWJlN2RmbGU5RUNvbnl4cmVZcXNCZFduVWQ2cV9RcEwtSnpJZG5sX1JZSm13bzRod0o1NDYxNlF2NXVlZU5aWkdYc1JCblJtT0E3VWdYUDlYaFVQbEhqV3Ntb0x5SzVGbFZ2cUZiV3dWM1M1YVB6RXNjQy1EVTBJd0h6c0kzaVBNVUhSajJoeHRRamp3?oc=5new-york-islanders": 1797887226.802756,
 "n:https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS3ZwbVVNLWNpeTJpR2F3blZ5RHZtdzhzZjkwSHAyQ1Brbl9jOG9XVFpLcFNTem1jQVNGQkkxQjZYeVFwUk52SWdzSXV1OEprM2M5M2IweWEzYl9vbi0tNWV5ekNJdml4bGFkUTU3TkptRmFDR21hNUxhdlZQMUdDNF9KMGhaaTVFQmhpRzhGUWlia2VxRWZfZ1NXdENZY3FoN3c1d2cyZEJZS1MwY2xrejZEWGlDc01hbmxz0gHAAUFVX3lxTE9TTTBiVXJhcnZXUUV1NVRGeTd3NHVCNm5vVDdHSi1HWWM5eklPMXhUN0pWcTdiTDhGXzFvUl9DRTZtR2ZFTWw3V3lNTEc2SHhmV3BpeV9jRFVhd3N1cHItSC1DdHFTYUVtcjRqSWxvMmV0Q0FQaFVDVDM0TE1aWWNsRGZSWUFfdUV2MFQ4U3gzbFRrV3hfeUZDN1RzSlZOckFKT2hvRXI0TkVyRElIMU5PLU9nWlZRd19uc2FGSEFQWA?oc=5columbus-blue-jackets": 1798603727.377893,
 "n:https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzBIbHBYZmoyUmRxSnM1Yi1JWWZyOEN1eEZLWGIyc2RWR2RLQ2YxTzZldEpOMWtyNmJORHM2eTVKMEM2Y0FPMHZyLTQzSjNtSnpKb21BemdfYTN3SHM1WlVuWXhPajBKMzhDaGdFOWFlSGtNbEE4WE51Vno2QnRudXQ1bzZMbGpLTV9RZWFfcjJtc3FwcWlXYmg4dzB6VWdhbF9QYnlKWWFtQU05ZEhUa0RJZ09DNWdCUkhn?oc=5utah-mammoth": 1798502842.722876,
@@ -38326,6 +38359,7 @@
 "t:bill guerin is the minnesota star tribunes sportsperson of the year star tribune:minnesota-wild": 1798200313.643242,
 "t:binnington proves doubters wrong wins stanley cup with blues nhl com:st-louis-blues": 1798288121.878104,
 "t:binnington s winter classic mask to feature two blues legends nhl com:st-louis-blues": 1798657282.737849,
+"t:bis mindestens heute abend auf platz zwei sc bern startet mit einem sieg in das ": 1798903863.05599,
 "t:bitter enttaeuscht frankfurts professor schlaegt koelns interimsloesung muenchen": 1798456964.930236,
 "t:bitter enttaeuscht frankfurts professor schlaegt koelns interimsloesung muenchen:schwenninger-wild-wings": 1798492066.987281,
 "t:bitter fuenfter ausfall bei den vienna capitals": 1798210883.495196,
@@ -44970,6 +45004,7 @@
 "t:national league am montag gotteron schlaegt langnau auch dank unterzahl speziali": 1797891045.2201,
 "t:national league am montag gotteron schlaegt langnau auch dank unterzahl speziali:scl-tigers": 1797934785.518742,
 "t:national league am morgen trainierte mischa geisser noch mit thurgau am abend si:hc-thurgau": 1798070781.929506,
+"t:national league am samstag bern startet mit einem sieg ins neue jahr srf": 1798903863.05599,
 "t:national league am samstag zug stoppt die tigers zsc gibt 5 2 vorsprung preis sr": 1797784883.775599,
 "t:national league am samstag zug stoppt die tigers zsc gibt 5 2 vorsprung preis sr:ev-zug": 1797815218.803119,
 "t:national league am samstag zug stoppt die tigers zsc gibt 5 2 vorsprung preis sr:scl-tigers": 1797861602.02324,
